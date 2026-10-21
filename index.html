@@ -70,12 +70,23 @@
     </div>
   </section>
 
-  <div class="social-links">
+  <p class="contact-invite" data-i18n="contact.invite">For research discussions or shared interests, feel free to email me at <a href="mailto:zhanghuiyao25@csu.ac.cn">zhanghuiyao25@csu.ac.cn</a> or connect on WeChat.</p>
+  <div class="social-links" id="contact" role="group" aria-label="Contact and academic links" data-i18n-aria="contact.links">
     <a class="social-btn" href="mailto:zhanghuiyao25@csu.ac.cn" data-i18n="nav.email"><span>✉️</span>Email</a>
     <a class="social-btn" href="https://scholar.google.com/citations?user=4-_ZxF8AAAAJ" target="_blank" rel="noreferrer" data-i18n="nav.scholar"><span>🎓</span>Scholar</a>
     <a class="social-btn" href="https://github.com/zhang1huiyao" target="_blank" rel="noreferrer"><span>●</span>GitHub</a>
-    <a class="social-btn" href="https://zhang1huiyao.github.io/ArgusCogito/" target="_blank" rel="noreferrer" data-i18n="nav.project"><span>🧪</span>Project</a>
+    <button class="social-btn" type="button" popovertarget="wechat-contact" aria-haspopup="dialog" data-i18n="nav.wechat"><span>💬</span>WeChat</button>
     <a class="social-btn" href="#publications" data-i18n="nav.publications"><span>📄</span>Publications</a>
+  </div>
+
+  <div class="wechat-popover" id="wechat-contact" popover role="dialog" aria-labelledby="wechat-title">
+    <div class="wechat-popover-header">
+      <h2 id="wechat-title" data-i18n="contact.wechatTitle">Connect on WeChat</h2>
+      <button class="wechat-close" type="button" popovertarget="wechat-contact" popovertargetaction="hide" aria-label="Close WeChat contact card" data-i18n-aria="contact.close" autofocus>×</button>
+    </div>
+    <img class="wechat-card-image" src="assets/contact/wechat-card.png" width="960" height="1423" alt="My WeChat contact card. Scan the QR code to add me." data-i18n-alt="contact.qrAlt" loading="lazy" decoding="async">
+    <p class="wechat-note" data-i18n="contact.note">Happy to connect over research, ideas, or shared interests. Please include a brief introduction when adding me.</p>
+    <a class="wechat-full-link" href="assets/contact/wechat-card.png" target="_blank" rel="noreferrer" data-i18n="contact.full">Open full-size QR code ↗</a>
   </div>
 
   <hr class="unseen-section-divider">

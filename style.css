@@ -113,6 +113,7 @@ hr.unseen-section-divider { border: none; margin: 0 0 var(--section-gap); }
 .profile-details-body { margin-top: 12px; line-height: 1.7; color: var(--text-muted); }
 .profile-details-body p { font-size: var(--font-sm); }
 
+.contact-invite { margin: 0 0 8px; font-size: var(--font-sm); color: var(--text-muted); line-height: 1.65; text-wrap: pretty; }
 .social-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0; }
 .social-btn {
   display: inline-flex;
@@ -130,9 +131,35 @@ hr.unseen-section-divider { border: none; margin: 0 0 var(--section-gap); }
   transition: border-color var(--transition), background var(--transition), color var(--transition);
   text-decoration: none;
   letter-spacing: .01em;
+  cursor: pointer;
 }
 .social-btn:hover { border-color: var(--accent); color: var(--accent); background: rgba(255,255,255,.9); text-decoration: none; }
 .social-btn span { width: 16px; height: 16px; display: inline-flex; align-items: center; justify-content: center; font-size: var(--font-xs); }
+
+.wechat-popover {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(320px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  padding: 16px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text);
+  background: var(--bg);
+  font-family: var(--font-serif);
+  box-shadow: 0 16px 48px rgba(26,26,26,.16);
+}
+.wechat-popover::backdrop { background: rgba(26,26,26,.24); }
+.wechat-popover-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.wechat-popover-header h2 { font-family: var(--font-hand); font-size: var(--font-paper); font-weight: 500; line-height: 1.4; }
+.wechat-close { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 44px; height: 44px; border: 0; border-radius: var(--radius-sm); background: transparent; color: var(--text-muted); font: inherit; font-size: 24px; cursor: pointer; }
+.wechat-close:hover { color: var(--accent); background: var(--tag-bg); }
+.wechat-card-image { display: block; width: 256px; max-width: 100%; height: auto; margin: 8px auto 0; border-radius: var(--radius-sm); background: #fff; }
+.wechat-note { margin-top: 8px; font-size: var(--font-xs); line-height: 1.6; color: var(--text-muted); }
+.wechat-full-link { display: inline-block; margin-top: 8px; font-family: var(--font-mono); font-size: var(--font-xs); line-height: 1.5; }
 
 .section-title {
   font-family: var(--font-hand);
