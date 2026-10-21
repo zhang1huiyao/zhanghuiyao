@@ -20,7 +20,7 @@
     'nav.scholar': '<span>🎓</span>谷歌学术',
     'nav.wechat': '<span>💬</span>微信',
     'nav.publications': '<span>📄</span>论文成果',
-    'contact.invite': '欢迎交流科研想法，也欢迎因共同的兴趣认识彼此。邮箱：<a href="mailto:zhanghuiyao25@csu.ac.cn">zhanghuiyao25@csu.ac.cn</a>，或通过微信联系我。',
+    'contact.invite': '欢迎交流科研想法，也欢迎因共同的兴趣认识彼此。邮箱：<a href="mailto:zhanghuiyao25@mails.ucas.ac.cn">zhanghuiyao25@mails.ucas.ac.cn</a>，或通过微信联系我。',
     'contact.links': '联系方式与学术链接',
     'contact.wechatTitle': '微信联系',
     'contact.close': '关闭微信联系卡片',
