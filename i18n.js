@@ -4,18 +4,34 @@
   // English remains in the HTML as a readable, search-friendly no-JS fallback.
   // Only trusted, locally authored translations are rendered as HTML below.
   const chinese = {
+    'badge.iclrCount': '2 篇',
+    'news.iclr': '🎉 <a href="#rivet">RIVET</a> 和 <a href="#terraweave">TerraWeave</a> 获 <strong>ICLR 2027</strong> 录用！',
+    'news.cvpr': '📝 <a href="#selectrelay">SelectRelay</a> 和 <a href="#geocooker">GeoCooker</a> 已投稿至 <strong>CVPR 2027</strong>。',
+    'link.figure': '方法图',
+    'venue.terraweave': '<span class="venue-name">ICLR 2027</span> · 第四作者',
+    'paper.terraweave': '工具调用成功后，下一步需要的数据仍可能缺失。TerraWeave 检查每一步是否满足后续任务的前提条件，据此训练智能体，并从同一状态出发，对比启用与停用一项技能时的结果，判断该技能是否值得保留。',
+    'figure.terraweave.alt': 'TerraWeave 根据已验证的执行状态训练策略并评估技能',
+    'figure.terraweave.open': '查看 TerraWeave 方法图原图（在新标签页打开）',
+    'venue.selectrelay': '<span class="venue-name">已投稿至 CVPR 2027</span> · 第一作者',
+    'paper.selectrelay': '给“离电线杆最近的车”换色或把它移除，编辑器都应选中同一辆车。SelectRelay 从指代分割标注中学习目标选择规则，让不同编辑操作复用同一选择，无需为每条新规则额外收集编辑图像对。',
+    'figure.selectrelay.alt': 'SelectRelay 在不同编辑操作间共享目标地址，并按操作读取图像特征',
+    'figure.selectrelay.open': '查看 SelectRelay 方法图原图（在新标签页打开）',
+    'venue.geocooker': '<span class="venue-name">已投稿至 CVPR 2027</span> · 第四作者',
+    'paper.geocooker': '训练预算有限时，下一次实验该改模型的哪一部分？GeoCooker 从小目标定位不准等具体问题出发，提出可执行的改进方案，再用实际训练和评测得到的增益引导树搜索，选择下一轮实验。',
+    'figure.geocooker.alt': 'GeoCooker 用遥感任务诊断和实测增益引导 EO-UCT 搜索',
+    'figure.geocooker.open': '查看 GeoCooker 方法图原图（在新标签页打开）',
     'name': '张晖耀',
     'tagline': '🎓 中国科学院大学硕士研究生 <span>·</span> 🧠 多模态推理 <span>·</span> 🔬 统一视觉理解与生成',
     'language.label': '页面语言',
     'about.intro': '你好，我是<strong>张晖耀</strong>，目前在<a href="https://english.ucas.ac.cn/" target="_blank" rel="noreferrer">中国科学院大学（UCAS）</a>攻读计算机技术硕士，师从李叶老师。同时，我也在<strong>清华大学 THUNLP 与启元实验室</strong>开展科研合作，由郭宗昊老师指导。此前，我曾在中国电信 TeleAI · 星辰通用人工智能实验室实习。',
-    'about.research': '我的研究主要关注<strong>多模态推理</strong>与<strong>统一视觉理解和生成</strong>。我感兴趣的是模型如何利用视觉证据作出有依据的判断，以及如何在理解、分割和图像编辑等任务中建立准确、一致的对象对应关系。',
+    'about.research': '我的研究方向是<strong>多模态推理</strong>与<strong>统一视觉理解和生成</strong>。我关注模型如何依据视觉证据作出判断，如何在不同编辑操作中选中同一个目标，以及对地观测智能体如何验证工具返回的结果。',
     'badge.eccvCount': '2 篇',
     'badge.authorRole': '一作／共同一作',
-    'badge.authorCount': '3 篇',
+    'badge.authorCount': '4 篇',
     'badge.scope': '统计下方选列论文中的第一作者或共同第一作者成果',
     'about.details': '详细介绍',
-    'about.detailResearch': '近期，我主要探索统一多模态模型中的细粒度视觉理解与可控编辑。我关注模型在回答问题、分割目标或编辑图像时，如何准确对应源图中的同一对象，并利用各项任务所需的语义与空间细节。',
-    'about.background': '此前，我围绕视觉语言模型的证据使用开展了 <strong>CROSS-Bench 与 RIVET</strong> 研究，关注视觉证据与候选答案之间的对应关系及其对模型决策的实际影响。我的研究也涉及提示条件视觉模型适配与几何感知建模，相关工作 <strong>IP-SAM</strong> 和 <strong>FGOS-Net</strong> 均被 <strong>ECCV 2026</strong> 录用。',
+    'about.detailResearch': '在 <a href="#selectrelay">SelectRelay</a> 中，我研究如何让图像编辑模型复用从分割任务中学到的目标选择规则。在对地观测方向，我们通过 <a href="#terraweave">TerraWeave</a> 和 <a href="#geocooker">GeoCooker</a> 研究智能体如何从工具执行结果中学习，以及如何依据实验结果选择下一步的模型改进方案。',
+    'about.background': '<a href="#rivet">CROSS-Bench 与 RIVET</a> 关注视觉证据是否真正影响了它所支持的候选答案。RIVET 和 TerraWeave 均获 <strong>ICLR 2027</strong> 录用。此前，我还研究了无外部提示分割（IP-SAM）与细长结构建模（FGOS-Net），两篇工作均获 <strong>ECCV 2026</strong> 录用。',
     'nav.email': '<span>✉️</span>邮箱',
     'nav.scholar': '<span>🎓</span>谷歌学术',
     'nav.wechat': '<span>💬</span>微信',
@@ -60,13 +76,13 @@
     'link.scholar': '[谷歌学术]',
     'link.paper': '论文',
     'link.projectPage': '项目主页',
-    'venue.rivet': '<span class="venue-name">arXiv 预印本，2026</span> · 第一作者 · 在审',
+    'venue.rivet': '<span class="venue-name">ICLR 2027</span> · 第一作者',
     'venue.fgos': '<span class="venue-name">ECCV 2026</span> · 第二作者',
     'venue.ipsam': '<span class="venue-name">ECCV 2026</span> · 第一作者',
     'venue.fluxamba': '<span class="venue-name">arXiv 预印本，2026</span> · 第二作者 · 在审',
     'venue.argus': '<span class="venue-name">arXiv 预印本，2025</span> · 共同第一作者 · 在审',
     'venue.grape': '<span class="venue-name" lang="en" translate="no">Computers and Electronics in Agriculture</span> · SCI Q1 · 2024',
-    'paper.rivet': '正确的视觉观测仍可能影响错误的候选答案。CROSS-Bench 通过证据失效与合法重绑定检验其作用归属；RIVET 保留证据身份和不确定性，将候选相关响应与决策更新强度分开建模。',
+    'paper.rivet': '模型即使读对了图像中的线索，也可能用它支持错误的答案。CROSS-Bench 检验当线索与候选答案的对应关系改变时，证据的影响能否随之转移。RIVET 为每个候选答案分别组合证据，并独立控制证据对判断的影响强度。',
     'paper.fgos': '常规逐行扫描会让状态传播横穿细长目标，而不是沿其走向延续。FGOS-Net 通过频率—几何解耦与几何条件扫描，保持与结构方向一致的连续传播。',
     'paper.ipsam': '针对自动部署时缺少人工提示的接口失配，IP-SAM 通过内生提示生成与背景门控，恢复 SAM2 原生的提示条件解码；实验覆盖伪装目标、显著目标与医学息肉分割。',
     'paper.fluxamba': '刚性扫描路径容易割裂弯曲地质结构。Fluxamba 结合拓扑感知的特征校正与方向敏感的上下文聚合，在行星与地球遥感影像中保持微弱线性构造的连续性。',
@@ -83,7 +99,7 @@
     'hero.barcelona': '我也很幸运，曾有机会去到巴塞罗那，走进巴萨的球场与展馆。那些曾经只能隔着屏幕看到的球衣、奖杯和熟悉的画面，如今就真实地出现在眼前。看着这些记录着岁月与荣耀的展品，那些关于足球的记忆仿佛也变得更加鲜活。这是我一直很珍惜的一段经历。',
     'hero.research': '我也希望能够像他一样，在自己热爱的领域里不断追求卓越。对我而言，这个领域是科研。我希望始终保有对新问题的好奇、对不同思路的探索，以及挑战困难问题的勇气；不只是完成一篇篇论文，更希望能够做出真正有创造力、有价值的研究。',
     'hero.aspiration': '当然，除了希望自己在专业上有所成就，我也很在意自己会成为一个怎样的人。我希望无论以后走到哪里，都能保留那份善意和责任感，认真对待身边的人，成为一个值得信赖、也让人愿意亲近的人。',
-    'footer': '© 张晖耀 &nbsp;·&nbsp; 最近更新：2026 年 10 月 &nbsp;·&nbsp; <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noreferrer">匿名访问统计</a>',
+    'footer': '© 张晖耀 &nbsp;·&nbsp; 最近更新：2026 年 12 月 &nbsp;·&nbsp; <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noreferrer">匿名访问统计</a>',
     'image.profile': '张晖耀',
     'image.ucas': '中国科学院大学校徽',
     'image.gxu': '广西大学校徽',
@@ -176,7 +192,7 @@
     document.documentElement.lang = isChinese ? 'zh-CN' : 'en';
     document.title = isChinese ? '张晖耀 | 学术主页' : englishTitle;
     if (description) description.content = isChinese
-      ? '张晖耀的个人学术主页：中国科学院大学硕士研究生，研究多模态推理、统一视觉理解与生成及提示条件视觉模型。'
+      ? '张晖耀的个人学术主页：中国科学院大学硕士研究生，研究多模态推理、统一视觉理解与生成，以及对地观测智能体。'
       : englishDescription;
 
     contentNodes.forEach(({ node, key, english }) => {
