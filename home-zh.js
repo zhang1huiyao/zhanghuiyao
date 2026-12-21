@@ -126,22 +126,37 @@ function translate(next,remember=false){
  }
 }
 newsToggle.onclick=()=>{showAll=!showAll;news();mark()};
-// Anchor text to the article visible below the navigation bars, including on language changes.
+// Only the latest navigation may correct a late font reflow. Stop as soon as the
+// reader moves on, including when a pending overview is closed or re-opened.
+let positionRevision=0;
+function releasePosition(){positionRevision++}
+for(const type of ['pointerdown','touchstart','wheel','keydown','hashchange','popstate']){
+ window.addEventListener(type,releasePosition,{capture:true,passive:true});
+}
+document.addEventListener('click',releasePosition,true);
+
+function keepPosition(node,offset){
+ const revision=++positionRevision;
+ const align=()=>{
+  if(revision!==positionRevision || !node.getClientRects().length)return;
+  const dy=node.getBoundingClientRect().top-offset;
+  if(Math.abs(dy)>.5)scrollBy({top:dy,behavior:'instant'});
+ };
+ // Reading geometry starts the new language's font requests before we sample ready.
+ align();
+ if(document.fonts?.status==='loading'){
+  document.fonts.ready.then(()=>requestAnimationFrame(align));
+ }
+}
 function switchLanguage(next){
  if(lang===next)return;
+ releasePosition();
  const topics=$('.topic-index').getBoundingClientRect(),h=$('.topline').getBoundingClientRect().bottom;
  const edge=(topics.top<=h+2&&topics.bottom>h?topics.bottom:h)+3;
  const choices=scrollY>100?all('.venue-map,.bio-more:not([hidden]) .profile-details,.group-header,.pub-item,.edu-item,.exp-item,.personal-section,#honors,#news').map(n=>({n,r:n.getBoundingClientRect()})).filter(x=>x.r.bottom>edge+24&&x.r.top<innerHeight*.66):[];
- const exact=choices.find(x=>x.r.top>=edge-4&&x.r.top<=edge+55);
- const reader=exact||choices[0];
+ const reader=choices.find(x=>x.r.top>=edge-4&&x.r.top<=edge+55)||choices[0];
  translate(next,true);
- if(reader){
-   const restore=()=>{const dy=reader.n.getBoundingClientRect().top-reader.r.top;if(Math.abs(dy)>.55)scrollBy({top:dy,behavior:'instant'})}
-   restore();
-   if(document.fonts)document.fonts.ready.then(()=>requestAnimationFrame(()=>{
-    if(lang===next&&Math.abs(reader.n.getBoundingClientRect().top-reader.r.top)<170)restore()
-   }));
- }
+ if(reader)keepPosition(reader.n,reader.r.top);
 }
 all('[data-language]').forEach(n=>n.onclick=()=>switchLanguage(n.dataset.language));
 translate(preferred());languageBar.hidden=false;newsToggle.hidden=false;
@@ -201,7 +216,7 @@ function displayProfile(show) {
   document.documentElement.classList.toggle('reading-profile',show);
 }
 function showProfile() {
-  returnPoint = { y:scrollY, width:innerWidth, language:lang, offset:overviewLink.getBoundingClientRect().top };
+  returnPoint = { y:scrollY, offset:overviewLink.getBoundingClientRect().top };
   displayProfile(true);
   if(!previewFrame){
     const url=new URL(location.href);
@@ -210,6 +225,7 @@ function showProfile() {
   }
   overviewHeading.focus({preventScroll:true});
   profile.scrollIntoView({block:'start', behavior:'instant'});
+  keepPosition(overviewHeading,overviewHeading.getBoundingClientRect().top);
   mark();
 }
 function dismissProfile() {
@@ -223,11 +239,9 @@ function dismissProfile() {
   }
   displayProfile(false);
   overviewLink.focus({preventScroll:true});
-  let top=item?.y??0;
-  if(item && top>0 && (item.width!==innerWidth || item.language!==lang)){
-    top = overviewLink.getBoundingClientRect().top + scrollY - item.offset;
-  }
-  window.scrollTo({top:Math.max(0,top),behavior:'instant'});
+  releasePosition();
+  if(item?.y>0)keepPosition(overviewLink,item.offset);
+  else window.scrollTo({top:0,behavior:'instant'});
   mark();
 }
 overviewLink.addEventListener('click',()=>profileArea.hidden ? showProfile() : dismissProfile());
@@ -256,12 +270,12 @@ function followSection(initial=false){
   if(result)result.open=true;
  }
  if(target && (previewFrame || id==='profile' || hash.endsWith('-results'))){
-  const jump=()=>{
-    if (hash !== location.hash.slice(1) || (id==='profile' && profileArea.hidden)) return;
+  const revision=++positionRevision;
+  requestAnimationFrame(()=>{
+    if(revision!==positionRevision || hash!==location.hash.slice(1) || !target.getClientRects().length)return;
     target.scrollIntoView({block:'start',behavior:'instant'});
-  };
-  requestAnimationFrame(jump);
-  if(initial&&document.fonts)document.fonts.ready.then(()=>requestAnimationFrame(jump))
+    keepPosition(target,target.getBoundingClientRect().top);
+  });
  }
 }
 followSection(true);
