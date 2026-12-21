@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    // Old language links and returning visitors should start in the right edition.
+    (() => {
+      const url = new URL(location.href);
+      const requested = url.searchParams.get('lang');
+      let lang = requested;
+      if (!lang && !url.pathname.endsWith('zh.html')) {
+        try { lang = localStorage.getItem('huiyao-homepage-language') } catch {}
+      }
+      if (lang && /^(zh|en)(-|_|$)/i.test(lang) && /^zh/i.test(lang) !== (document.documentElement.lang === 'zh-CN')) {
+        const dest = new URL(/^zh/i.test(lang) ? 'zh.html' : 'index.html', url);
+        dest.search = url.search;
+        dest.hash = url.hash;
+        location.replace(dest.href);
+      }
+    })();
+  </script>
+  <title>张晖耀 · Huiyao Zhang | 多模态推理与视觉理解和生成的统一建模</title>
+  <meta name="description" content="张晖耀，中国科学院大学硕士研究生。研究多模态推理与视觉理解和生成的统一建模，关注能力迁移、组合与跨任务泛化。">
+  
+  
+
+  <meta name="author" content="Huiyao Zhang"><meta name="theme-color" content="#ffffff"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="张晖耀 · Huiyao Zhang | 多模态推理与视觉理解和生成的统一建模"><meta name="twitter:description" content="张晖耀，中国科学院大学硕士研究生。研究多模态推理与视觉理解和生成的统一建模，关注能力迁移、组合与跨任务泛化。"><meta name="twitter:image" content="https://zhang1huiyao.github.io/zhanghuiyao/assets/share-zh.jpg"><meta name="twitter:image:alt" content="张晖耀 · Huiyao Zhang，中国科学院大学"><meta property="og:type" content="website"><meta property="og:url" content="https://zhang1huiyao.github.io/zhanghuiyao/zh.html"><meta property="og:site_name" content="Huiyao Zhang"><meta property="og:title" content="张晖耀 · Huiyao Zhang | 多模态推理与视觉理解和生成的统一建模"><meta property="og:description" content="张晖耀，中国科学院大学硕士研究生。研究多模态推理与视觉理解和生成的统一建模，关注能力迁移、组合与跨任务泛化。"><meta property="og:locale" content="zh_CN"><meta property="og:locale:alternate" content="en_US"><meta property="og:image" content="https://zhang1huiyao.github.io/zhanghuiyao/assets/share-zh.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="张晖耀 · Huiyao Zhang，中国科学院大学"><link rel="canonical" href="https://zhang1huiyao.github.io/zhanghuiyao/zh.html"><link rel="alternate" hreflang="zh-CN" href="https://zhang1huiyao.github.io/zhanghuiyao/zh.html"><link rel="alternate" hreflang="en" href="https://zhang1huiyao.github.io/zhanghuiyao/"><link rel="alternate" hreflang="x-default" href="https://zhang1huiyao.github.io/zhanghuiyao/"><link rel="icon" type="image/svg+xml" href="assets/monogram.svg"><script>if (/^https?:$/.test(location.protocol)) {
+  for (const file of document.documentElement.lang==='zh-CN' ? ['outfit','zh-sans'] : ['outfit']) {
+    const font = document.createElement('link');
+    font.rel = 'preload'; font.as = 'font'; font.crossOrigin = 'anonymous';
+    font.type = 'font/woff2'; font.href = 'assets/fonts/' + file + '.woff2';
+    document.head.append(font);
+  }
+}</script><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="research.css"><script src="home-zh.js" defer></script><script src="analytics.js" defer></script><noscript><style>.nojs-lang{display:block;margin:6px auto;text-align:center}.news-hidden[hidden]{display:grid!important}img[data-deferred]{display:none!important}</style></noscript></head>
+<body>
+<div class="container" id="top">
+  <div class="topline"><a data-i18n="header.brand" href="#top" class="brand">张晖耀 <span lang="en">Huiyao Zhang</span></a><nav class="jump" aria-label="栏目导航" data-i18n-aria="jump.label" id="chapters"><a data-i18n="chapter.about" href="#about">简介</a><a data-i18n="chapter.news" href="#news">动态</a><a data-i18n="chapter.publications" href="#publications">研究成果</a><a data-i18n="chapter.experience" href="#experience">科研经历</a><a data-i18n="chapter.education" href="#education">教育经历</a><a data-i18n="chapter.honors" href="#honors">荣誉奖励</a><a data-i18n="chapter.miscellaneous" href="#miscellaneous">科研之外</a></nav><div class="language-switch" role="group" aria-label="页面语言" data-i18n-aria="language.label" hidden>
+      <button type="button" data-language="en" lang="en" aria-pressed="false" aria-label="English">EN</button>
+      <button type="button" data-language="zh" lang="zh-CN" aria-pressed="true">中文</button>
+    </div><button hidden type="button" class="menu-toggle" aria-controls="chapters" aria-expanded="false" aria-label="章节菜单" data-i18n-aria="header.menu"><span></span></button></div>
+<noscript><a class="nojs-lang" href="index.html?lang=en" lang="en">English</a></noscript>
+<section id="about" class="intro-grid">
+ <h1 data-i18n="name">张晖耀 <small lang="en">Huiyao Zhang</small></h1>
+ <div class="bio-avatar">
+      <img src="assets/profile/huiyao-paris-wide.webp" alt="张晖耀" data-i18n-alt="image.profile" width="840" height="1050" decoding="async" fetchpriority="high">
+    </div>
+ <div class="affiliations"><div><span data-i18n="ucas.role">硕士研究生</span><a data-i18n="ucas.org" href="https://english.ucas.ac.cn/">中国科学院大学</a></div><div><span data-i18n="thu.role">科研合作</span><div data-i18n="thu.org" class="org-links"><a href="#qiyuan">清华大学</a> <a href="https://nlp.csai.tsinghua.edu.cn/" target="_blank" rel="noreferrer">THUNLP</a> 与<a href="#qiyuan">启元实验室</a></div></div></div><div class="bio-text">
+    <p class="bio-lead" data-i18n="about.research">我的研究聚焦于<strong><span class="keep">多模态推理</span></strong>和<strong><span class="keep">视觉理解与生成的统一建模</span></strong>。我关注模型<span class="keep">如何习得</span>这些<span class="keep">能力</span>，以及在<span class="keep">何种条件</span>下<span class="keep">能够</span><span class="keep">迁移</span>和<span class="keep">组合</span>已有<span class="keep">能力</span>，解决训练中<span class="keep">未见</span>的<span class="keep">问题</span>。<span class="keep">长期而言</span>，我希望探索<span class="keep">智能体</span>如何对<span class="keep">环境</span><span class="keep">建模</span>、<span class="keep">预测</span><span class="keep">行动后果</span>，并在<span class="keep">不确定条件</span>下<span class="keep">规划与决策</span>。</p>
+    <p class="bio-background" data-i18n="about.mentors">我在<a href="#tecsu"><span class="keep">中科院空间应用中心</span></a>师从<strong><span class="keep">李叶老师</span></strong>，<span class="keep">曾在</span><a href="#teleai"><span class="keep">中国电信 TeleAI</span></a> 实习，研究<span class="keep">视觉推理</span>。<span class="keep">目前</span>，我与<a href="#qiyuan"><span class="keep">清华大学</span> THUNLP 及<span class="keep">启元实验室</span></a><span class="keep">合作</span>，研究<span class="keep">遥感多模态基础模型</span>与<span class="keep">智能体</span>。</p>
+    <p class="bio-highlights" data-i18n="about.intro">我在 <a href="#iclr"><span class="keep">ICLR 2027</span></a> 和 <a href="#eccv"><span class="keep">ECCV 2026</span></a> 各有<span class="keep">两篇论文</span>获<span class="keep">录用</span>，其中<span class="keep">两篇</span>为<strong><span class="keep">第一作者论文</span></strong>。<span class="award">我曾获 <a class="honor" href="#honors"><span class="keep">2026 年</span><span class="keep">硕士研究生国家奖学金</span></a>。</span></p>
+  </div>
+ <div class="touch"><div class="social-links" id="contact" role="group" aria-label="联系方式与学术链接" data-i18n-aria="contact.links">
+    <a class="social-btn" href="mailto:zhanghuiyao25@mails.ucas.ac.cn" data-type="email">zhanghuiyao25@mails.ucas.ac.cn</a>
+    <a class="social-btn" href="https://scholar.google.com/citations?user=4-_ZxF8AAAAJ" target="_blank" rel="noreferrer" data-i18n="nav.scholar" data-type="scholar">谷歌学术</a>
+    <a class="social-btn" href="https://github.com/zhang1huiyao" target="_blank" rel="noreferrer" data-type="github">GitHub</a>
+    <button class="social-btn" type="button" popovertarget="wechat-contact" aria-haspopup="dialog" data-i18n="nav.wechat" data-type="wechat">微信</button>
+
+  </div>
+  <button type="button" hidden id="overview-link" aria-expanded="false" aria-controls="profile" data-i18n="about.open">研究概述</button>
+ </div>
+<div class="bio-more"><div id="profile" class="profile-details" role="region" aria-labelledby="overview-heading">
+        <h2 id="overview-heading" tabindex="-1" data-i18n="about.details">研究概述</h2>
+        <div class="profile-details-body"><p data-i18n="profile.perception"><strong>视觉感知与表征学习</strong>我早期在机器视觉领域研究目标定位与精细<span class="keep">分割</span>。随着<span class="keep">视觉模型</span>从单<span class="keep">任务</span><span class="keep">训练</span>走向大规模预<span class="keep">训练</span>，我开始关注通用<span class="keep">视觉表征</span>应该保留哪些信息。<span class="keep">识别</span>物体时，模型往往需要忽略<span class="keep">姿态</span>或位置的变化，而在<span class="keep">空间推理</span>和<span class="keep">图像编辑</span>中，这些变化可能恰恰决定了<span class="keep">结果</span>是否<span class="keep">正确</span>。</p><p data-i18n="profile.reasoning"><strong>多模态推理</strong>随着模型开始交替使用语言、图像和外部工具进行<span class="keep">推理</span>，不同的<span class="keep">推理路径</span>可能得到相同的<span class="keep">答案</span>。在多模态<span class="keep">后训练</span>中，仅凭最终<span class="keep">答案</span>是否<span class="keep">正确</span>，很难<span class="keep">判断</span>一条轨迹中哪些步骤值得学习。</p><p class="continuation" data-i18n="profile.learning">我通过<span class="keep">受控干预</span>，区分哪些步骤影响了模型的<span class="keep">预测</span>，哪些步骤真正改善了<span class="keep">判断</span>。我希望通过<span class="keep">过程监督</span>，让模型学会在给定的<span class="keep">计算预算</span>下，<span class="keep">判断</span>何时需要重新观察，何时可以借助语言或<span class="keep">视觉表征</span>继续<span class="keep">推演</span>。</p><p data-i18n="profile.unified"><strong>统一理解与生成</strong>统一架构让同一模型兼具<span class="keep">图像理解</span>与生成能力。我研究一类<span class="keep">任务</span>的<span class="keep">训练</span>如何影响另一类<span class="keep">任务</span>的<span class="keep">表现</span>，尤其关注模型能否<span class="keep">组合</span>分别学到的能力，解决<span class="keep">训练</span>中未见过的<span class="keep">任务</span>。评估不同的<span class="keep">表征共享</span>方式和<span class="keep">训练目标</span>时，我看重的是在<span class="keep">训练数据量</span>和<span class="keep">计算预算</span>相当的条件下，模型能否保持这种<span class="keep">泛化优势</span>。</p><p class="continuation" data-i18n="profile.interaction">在<span class="keep">推理过程</span>中，模型可以<span class="keep">生成图像</span>来检验假设，也可以在<span class="keep">隐空间</span>中<span class="keep">模拟变换</span>。我关注模型如何决定哪些<span class="keep">可能性</span>值得<span class="keep">推演</span>，以及<span class="keep">推演</span><span class="keep">结果</span>能否帮助模型<span class="keep">修正</span><span class="keep">判断</span>。</p><p data-i18n="profile.agents"><strong>世界模型与交互式智能体</strong>当<span class="keep">推演</span>的对象从静态场景变为动态环境时，<span class="keep">智能体</span>还需要考虑自身的行动会怎样改变未来的状态。我希望探索<span class="keep">智能体</span>如何借助世界模型比较不同行动可能产生的后果，再根据实际<span class="keep">观测</span><span class="keep">修正</span><span class="keep">预测</span>，逐步学会在陌生环境中调整计划。</p><button type="button" id="overview-close" hidden data-i18n="about.close">收起研究概述</button></div></div></div></section>
+  <div class="wechat-popover" id="wechat-contact" popover role="dialog" aria-labelledby="wechat-title">
+    <div class="wechat-popover-header">
+      <h2 id="wechat-title" data-i18n="contact.wechatTitle">微信联系</h2>
+      <button class="wechat-close" type="button" popovertarget="wechat-contact" popovertargetaction="hide" aria-label="关闭微信联系卡片" data-i18n-aria="contact.close" autofocus>×</button>
+    </div>
+    <img class="wechat-card-image" src="assets/contact/wechat-card.png" width="960" height="1423" alt="我的微信联系卡片，扫描二维码添加好友。" data-i18n-alt="contact.qrAlt" loading="lazy" decoding="async">
+    <p class="wechat-note" data-i18n="contact.note">欢迎交流科研想法与共同兴趣。添加时请简单介绍一下自己。</p>
+    <a class="wechat-full-link" href="assets/contact/wechat-card.png" target="_blank" rel="noreferrer" data-i18n="contact.full">查看二维码原图 ↗</a>
+  </div>
+
+  
+
+  <section id="news">
+    <div class="news-header"><h2 class="section-title" data-i18n="section.news">近期动态</h2>
+    <button class="news-toggle" id="news-toggle-btn" type="button" aria-expanded="false" aria-controls="news-list" hidden>All news ↓</button>
+    </div><div class="news-panel">
+      <ul class="news-list" id="news-list">
+        <li class="news-item"><time class="news-date" data-month="2026-12" datetime="2026-12">2026.12</time><span class="news-content" data-i18n="news.iclr"><a href="#rivet">RIVET</a> 和 <a href="#terraweave">TerraWeave</a> 获 <strong class="conf"><span class="keep">ICLR 2027</span></strong> 录用。</span></li>
+        <li class="news-item"><time class="news-date" data-month="2026-11" datetime="2026-11">2026.11</time><span class="news-content" data-i18n="news.completed">我们完成了 <a href="#selectrelay">SelectRelay</a> 和 <a href="#geocooker">GeoCooker</a> 两项研究。</span></li>
+        <li class="news-item"><time class="news-date" data-month="2026-10" datetime="2026-10">2026.10</time><span class="news-content" data-i18n="news.scholarship">我获得了 <strong><span class="keep">2026 年</span>硕士<span class="keep">研究</span>生国家奖学金</strong>。</span></li>
+        <li class="news-item"><time class="news-date" data-month="2026-09" datetime="2026-09">2026.09</time><span class="news-content" data-i18n="news.rivet">我们完成了 <a href="https://arxiv.org/abs/2610.09550" target="_blank" rel="noreferrer"><span class="keep">CROSS-Bench</span> 和 RIVET</a> 的研究工作。</span></li>
+        <li class="news-item"><time class="news-date" data-month="2026-09" datetime="2026-09">2026.09</time><span class="news-content" data-i18n="news.qiyuan">我开始与<a href="#qiyuan"><span class="keep">清华大学</span> THUNLP 和<span class="keep">启元实验室</span></a><span class="keep">合作</span>，<span class="keep">参与</span><span class="keep">遥感领域</span> SenseNova 的<span class="keep">训练与评测</span>。</span></li>
+        <li class="news-item"><time class="news-date" data-month="2026-07" datetime="2026-07">2026.07</time><span class="news-content" data-i18n="news.eccv"><a href="https://arxiv.org/abs/2603.27250" target="_blank" rel="noreferrer"><span class="keep">IP-SAM</span></a> 和 <a href="https://arxiv.org/abs/2603.28503" target="_blank" rel="noreferrer"><span class="keep">FGOS-Net</span></a> 获 <strong class="conf"><span class="keep">ECCV 2026</span></strong> 录用。</span></li>
+        <li class="news-item news-hidden" hidden=""><time class="news-date" data-month="2026-03" datetime="2026-03">2026.03</time><span class="news-content" data-i18n="news.teleai">我加入<a href="#teleai">中国电信 TeleAI <span class="keep">星辰通用人工智能实验室</span></a>，<span class="keep">开展</span><span class="keep">视觉推理</span><span class="keep">研究</span>。</span></li>
+        <li class="news-item news-hidden" hidden=""><time class="news-date" data-month="2026-03" datetime="2026-03">2026.03</time><span class="news-content" data-i18n="news.fgos">我们公开了 <a href="https://arxiv.org/abs/2603.28503" target="_blank" rel="noreferrer"><span class="keep">FGOS-Net</span></a>，<span class="keep">研究</span>面向细长结构的状态空间<span class="keep">模型</span>。</span></li>
+        <li class="news-item news-hidden" hidden=""><time class="news-date" data-month="2026-01" datetime="2026-01">2026.01</time><span class="news-content" data-i18n="news.fluxamba">我们公开了 <a href="https://arxiv.org/abs/2601.17288" target="_blank" rel="noreferrer">Fluxamba</a>，用于地质线性构造<span class="keep">分割</span>。</span></li>
+        <li class="news-item news-hidden" hidden=""><time class="news-date" data-month="2025-08" datetime="2025-08">2025.08</time><span class="news-content" data-i18n="news.argus">我们公开了 <a href="https://arxiv.org/abs/2508.18050" target="_blank" rel="noreferrer">ArgusCogito</a>，<span class="keep">一个</span>跨模态思维链推理框架。</span></li>
+        <li class="news-item news-hidden" hidden=""><time class="news-date" data-month="2024-01" datetime="2024-01">2024.01</time><span class="news-content" data-i18n="news.grape"><strong><span class="keep">YOLOv8-GP</span></strong> 发表于 <strong>Computers and Electronics in Agriculture</strong>（<strong>SCI Q1</strong>）。</span></li>
+      </ul>
+      </div>
+  </section>
+
+  
+
+  <section id="publications" aria-labelledby="research-title">
+    <div class="section-heading">
+      <h2 class="section-title" data-i18n="section.publications" id="research-title">研究成果</h2>
+      <p class="venue-map" data-i18n="research.count"><span class="unit" tabindex="-1" id="iclr"><b>ICLR 2027</b><span class="count">× 2</span><a href="#rivet">RIVET</a><a href="#terraweave">TerraWeave</a></span><span class="unit" tabindex="-1" id="eccv"><b>ECCV 2026</b><span class="count">× 2</span><a href="#ipsam">IP-SAM</a><a href="#fgos">FGOS-Net</a></span></p>
+      <a class="section-head-link" href="https://scholar.google.com/citations?user=4-_ZxF8AAAAJ" target="_blank" rel="noreferrer" data-i18n="link.scholar">谷歌学术 ↗</a>
+    </div>
+
+    
+
+<div class="topic-index" role="navigation" aria-label="按研究主题浏览" data-i18n-aria="topics.nav"><a class="topic-link" href="#featured" aria-label="代表性工作，共 2 篇" data-i18n-aria="topic.aria.featured"><span data-i18n="topic.link.featured" class="topic-long">代表作</span><span data-i18n="topic.short.featured" class="topic-short">代表作</span><small>2</small></a><a class="topic-link" href="#agents" aria-label="多模态推理与智能体，共 3 篇" data-i18n-aria="topic.aria.agents"><span data-i18n="topic.link.agents" class="topic-long"><span class="keep">推理</span>与<span class="keep">智能体</span></span><span data-i18n="topic.short.agents" class="topic-short"><span class="keep">推理</span>与<span class="keep">智能体</span></span><small>3</small></a><a class="topic-link" href="#perception" aria-label="视觉感知，共 4 篇" data-i18n-aria="topic.aria.perception"><span data-i18n="topic.link.perception" class="topic-long">视觉感知</span><span data-i18n="topic.short.perception" class="topic-short">视觉感知</span><small>4</small></a></div><div class="research-group" id="featured" role="group" aria-labelledby="heading-featured"><h3 data-i18n="topic.title.featured" id="heading-featured" class="visually-hidden">代表性工作</h3><ul class="pub-list lead-papers">
+      <li class="pub-item" id="rivet" data-preprint-date="2026-10-07" data-tier="lead" data-name="RIVET" data-status="accepted">
+        <div class="paper-meta"><span class="focus-line" data-i18n="topic.lead.rivet">多模态推理</span><b lang="en" translate="no">RIVET</b><div class="pub-venue" data-i18n="venue.rivet"><span class="venue-name"><span class="keep">ICLR 2027</span></span> · 第一作者</div></div>
+          <p class="pub-desc" data-i18n="study.rivet.summary">更高的准确率并不意味着模型能更好地利用视觉证据。当线索转而支持另一答案时，模型未必会相应调整置信度。RIVET 按候选答案组织证据，独立控制更新幅度。在 <span class="keep">CROSS-Bench</span> 的 <span class="keep">5,600 道测试题</span>上，四个冻结骨干模型的准确率较各自无辅助证据的基线平均提高了 <b><span class="keep">5.70 个百分点</span></b>。</p>
+          <div class="feature-title"><h4 class="pub-title" lang="en" translate="no"><a href="https://arxiv.org/abs/2610.09550" target="_blank" rel="noreferrer"><span class="keep">Visual Evidence</span> Under <span class="keep">Cross-Examination</span>: Evaluating <span class="keep">and Controlling</span> <span class="keep">Decision-Level</span> <span class="meaning">Evidence Use</span> in <span class="keep">Vision-Language</span> Models</a></h4>
+          <div class="pub-authors" lang="en" translate="no"><span class="author-name"><span class="self">Huiyao Zhang</span><span>,</span></span> <span class="author-name">Jin Bai<span>,</span></span> <span class="author-name">Zilong Su<span>,</span></span> <span class="author-name">Rui Guo<span>,</span></span> <span class="author-name">Chaofan Qin<span>,</span></span> <span class="author-name">Jinze Lv<span>,</span></span> <span class="author-name">Wenhui Yu<span>,</span></span> <span class="author-name">Hongfei Wang<span>,</span></span> <span class="author-name">Ye Li</span></div>
+          </div><a class="pub-thumb" href="assets/figures/rivet-model.png" target="_blank" rel="noreferrer" aria-label="查看 RIVET 模型结构大图" data-i18n-aria="figure.rivet.open" aria-haspopup="dialog"><img src="assets/figures/rivet-model-960.webp" alt="论文图 3：RIVET 模型结构" data-i18n-alt="figure.rivet.alt" loading="lazy" decoding="async" width="1600" height="900" srcset="assets/figures/rivet-model-960.webp 960w, assets/figures/rivet-model-1600.webp 1600w" sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px"></a>
+        <div class="pub-actions"><details class="finding"><summary data-i18n="study.rivet.more">实验细节</summary><p class="reading" data-i18n="study.rivet.read"><span class="finding-line"><strong>准确率与证据利用。</strong>CROSS-Bench 包含 2.8 万个决策问题。我们用配对实验使线索失效，或改变线索所支持的答案。归一化效应转移得分衡量线索的影响随之转移的程度。在 960 个干预评测样本上，无约束融合的准确率高于 RIVET（84.58% 对 83.33%）。分别在各自符合条件的样本上计算时，其归一化效应转移得分却更低（0.072 对 0.651）。</span><span class="finding-line"><strong>等容量对照。</strong>在预测证据、模型容量及训练条件一致时，分别在原始线索对各自有帮助的样本上评估，融合基线得分为 <strong>0.512</strong>（547 例），RIVET 为 <strong>0.651</strong>（521 例），见预印本 <span class="keep">arXiv v2</span> 表 1b。</span><span class="finding-line"><strong>共同样本。</strong>会议稿在两种方法都受益的 489 个样本上报告的得分分别为 <strong>0.526</strong> 和 <strong>0.643</strong>。上方准确率增幅则来自完整测试集，各骨干模型分别与自己的无辅助证据基线比较，见表 2a。</span></p></details><div class="pub-links"><a class="pub-link" href="https://arxiv.org/pdf/2610.09550" target="_blank" rel="noreferrer" data-i18n="link.paper">论文</a><a class="pub-link" href="https://arxiv.org/abs/2610.09550" target="_blank" rel="noreferrer">arXiv</a></div>
+          
+        </div></li>
+      <li class="pub-item" id="selectrelay" data-tier="lead" data-name="SelectRelay" data-status="manuscript">
+        <div class="paper-meta"><span class="focus-line" data-i18n="topic.lead.selectrelay">统一理解与生成</span><b lang="en" translate="no">SelectRelay</b><div class="pub-venue" data-i18n="venue.selectrelay"><span class="venue-name">研究手稿，2026</span> · 第一作者</div></div>
+          <p class="pub-desc" data-i18n="study.selectrelay.summary">SelectRelay 研究统一模型的组合泛化。它将从指代分割中学到的目标选择规则与已有的图像编辑能力组合。无需为新规则增加配对编辑样本，BAGEL 上换色、材质替换、图案替换和移除四项独立编辑均成功的目标占比从 <b><span class="keep">19.6% 提高至 29.7%</span></b>。</p>
+          <div class="feature-title"><h4 class="pub-title" lang="en" translate="no">From Perception to Image Editing: <span class="keep">Learning Reusable</span> Object Selection</h4>
+          <div class="pub-authors" lang="en" translate="no"><span class="author-name"><span class="self">Huiyao Zhang</span><span>,</span></span> <span class="author-name">Jiale Qin<span>,</span></span> <span class="author-name">Jinze Lv<span>,</span></span> <span class="author-name">Jin Bai<span>,</span></span> <span class="author-name">Zixuan Shu<span>,</span></span> <span class="author-name">Junxiang Wang<span>,</span></span> <span class="author-name">Jian Liang<span>,</span></span> <span class="author-name">Rui Guo<span>,</span></span> <span class="author-name">Wenhui Yu<span>,</span></span> <span class="author-name">Zilong Su<span>,</span></span> <span class="author-name">Hongfei Wang<span>,</span></span> <span class="author-name">Ye Li</span></div>
+          </div><a class="pub-thumb" href="assets/figures/selectrelay-overview.png" target="_blank" rel="noreferrer" aria-label="放大 SelectRelay 图 1" data-i18n-aria="figure.selectrelay.open" aria-haspopup="dialog"><img alt="SelectRelay 图 1。模型从掩码中学习选择规则，在新场景中选中同一辆车，分别完成换色和移除。" data-i18n-alt="figure.selectrelay.alt" loading="lazy" decoding="async" width="1600" height="900" fetchpriority="low" data-deferred="assets/figures/selectrelay-overview-960.webp" data-candidates="assets/figures/selectrelay-overview-960.webp 960w, assets/figures/selectrelay-overview-1600.webp 1600w" data-sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="><noscript><img src="assets/figures/selectrelay-overview-960.webp" alt="SelectRelay 图 1。模型从掩码中学习选择规则，在新场景中选中同一辆车，分别完成换色和移除。" data-i18n-alt="figure.selectrelay.alt" loading="lazy" decoding="async" width="1600" height="900" srcset="assets/figures/selectrelay-overview-960.webp 960w, assets/figures/selectrelay-overview-1600.webp 1600w" sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" fetchpriority="low"></noscript></a>
+        <div class="pub-actions"><details class="finding"><summary data-i18n="study.selectrelay.more">实验细节</summary><p class="reading" data-i18n="study.selectrelay.read">四项编辑分别为换色、材质替换、图案替换和移除。每次编辑均从原图独立开始，且须保留与编辑无关的内容。在相同初始权重和训练数据下，BAGEL 的单次编辑成功率从 <span class="keep">64.2% 提高至 70.7%</span>。为原生编辑器额外提供 <span class="keep">512 对</span>新规则的编辑样本后，单次成功率为 70.3%，四项均成功的目标占比为 <strong>26.0%</strong>，仍低于未增加样本的 SelectRelay（<strong>29.7%</strong>）。在 OmniGen2 上，四项均成功的目标占比从 <span class="keep">10.1% 提高至 16.8%</span>。</p></details></div></li>
+      </ul>
+  </div><div class="research-group" id="agents" role="group" aria-labelledby="heading-agents"><div class="group-header"><h3 data-i18n="topic.title.agents" id="heading-agents"><span class="keep">多模态推理</span>与<span class="keep">智能体</span></h3><span data-i18n="group.agents.note" class="group-focus">工具调用、实验反馈与策略学习</span></div><ul class="pub-list more-papers"><li class="pub-item" id="terraweave" data-tier="standard" data-name="TerraWeave" data-status="accepted">
+        <div class="paper-meta"><div class="pub-venue" data-i18n="venue.terraweave"><span class="venue-name"><span class="keep">ICLR 2027</span></span> · 第四作者</div></div>
+          <h4 class="pub-title" lang="en" translate="no"><a href="https://openreview.net/forum?id=b70mkDXPZs" target="_blank" rel="noreferrer">TerraWeave: Grounding <span class="keep">Policy-Skill</span> <span class="keep">Co-Evolution</span> through <span class="keep">Verified Execution</span> for Earth Observation Agents</a></h4>
+          <div class="pub-authors" lang="en" translate="no"><span class="author-name">Jin Bai<span>,</span></span> <span class="author-name">Bingxian Wu<span>,</span></span> <span class="author-name">Zhounan Yu<span>,</span></span> <span class="author-name"><span class="self">Huiyao Zhang</span><span>,</span></span> <span class="author-name">Tang Liu<span>,</span></span> <span class="author-name">Zonghao Guo<span>,</span></span> <span class="author-name">Maosong Sun</span></div>
+          <a class="pub-thumb" href="assets/figures/terraweave-model.png" target="_blank" rel="noreferrer" aria-label="查看 TerraWeave 方法图大图" data-i18n-aria="figure.terraweave.open" aria-haspopup="dialog"><img alt="TerraWeave 根据已验证的执行状态训练策略并评估技能" data-i18n-alt="figure.terraweave.alt" loading="lazy" decoding="async" width="1600" height="900" fetchpriority="low" data-deferred="assets/figures/terraweave-model-960.webp" data-candidates="assets/figures/terraweave-model-960.webp 960w, assets/figures/terraweave-model-1600.webp 1600w" data-sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="><noscript><img src="assets/figures/terraweave-model-960.webp" alt="TerraWeave 根据已验证的执行状态训练策略并评估技能" data-i18n-alt="figure.terraweave.alt" loading="lazy" decoding="async" width="1600" height="900" srcset="assets/figures/terraweave-model-960.webp 960w, assets/figures/terraweave-model-1600.webp 1600w" sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" fetchpriority="low"></noscript></a>
+        <p class="pub-desc" data-i18n="study.terraweave.summary">TerraWeave 根据执行状态核验后续步骤的依赖条件是否满足，据此分配动作奖励并筛选可复用技能，使遥感智能体的策略与技能协同演化。在 OpenEarthAgent 的 <span class="keep">1,169 项</span>任务上，答案得分较 ReSkill 提高了 <b><span class="keep">2.26 个百分点</span></b>。</p><div class="pub-actions"><details class="finding"><summary data-i18n="study.terraweave.more">实验结果</summary><p class="reading" data-i18n="study.terraweave.read">我们冻结策略，从相同的执行状态出发，分别启用和关闭候选技能，以估计其增量贡献。在策略训练采样预算一致时，TerraWeave 的答案得分和生成工具执行得分分别为 50.37% 和 77.01%，ReSkill 分别为 48.11% 和 74.25%。推理时关闭技能库，训练后的策略仍取得 49.19% 的答案得分。</p></details><div class="pub-links"><a class="pub-link" href="https://openreview.net/forum?id=b70mkDXPZs" target="_blank" rel="noreferrer">OpenReview</a></div>
+          
+        </div></li>
+      <li class="pub-item" id="geocooker" data-tier="standard" data-name="GeoCooker" data-status="preprint">
+        <div class="paper-meta"><div class="pub-venue" data-i18n="venue.geocooker"><span class="venue-name">arXiv 预印本，2026</span> · 第四作者</div></div>
+          <h4 class="pub-title" lang="en" translate="no"><a href="https://arxiv.org/abs/2612.23801" target="_blank" rel="noreferrer">GeoCooker: <span class="keep">Gain-Aware</span> <span class="keep">Recipe Search</span> for Remote Sensing <span class="keep">Vision Models</span></a></h4>
+          <div class="pub-authors" lang="en" translate="no"><span class="author-name">Jin Bai<span>,</span></span> <span class="author-name">Bingxian Wu<span>,</span></span> <span class="author-name">Zhounan Yu<span>,</span></span> <span class="author-name"><span class="self">Huiyao Zhang</span><span>,</span></span> <span class="author-name">Yidan Zhang<span>,</span></span> <span class="author-name">Tang Liu<span>,</span></span> <span class="author-name">Maosong Sun<span>,</span></span> <span class="author-name">Zonghao Guo</span></div>
+          <a class="pub-thumb" href="assets/figures/geocooker-model.png" target="_blank" rel="noreferrer" aria-label="查看 GeoCooker 方法图大图" data-i18n-aria="figure.geocooker.open" aria-haspopup="dialog"><img alt="GeoCooker 用遥感任务诊断和实测增益引导 EO-UCT 搜索" data-i18n-alt="figure.geocooker.alt" loading="lazy" decoding="async" width="1600" height="900" fetchpriority="low" data-deferred="assets/figures/geocooker-model-960.webp" data-candidates="assets/figures/geocooker-model-960.webp 960w, assets/figures/geocooker-model-1600.webp 1600w" data-sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="><noscript><img src="assets/figures/geocooker-model-960.webp" alt="GeoCooker 用遥感任务诊断和实测增益引导 EO-UCT 搜索" data-i18n-alt="figure.geocooker.alt" loading="lazy" decoding="async" width="1600" height="900" srcset="assets/figures/geocooker-model-960.webp 960w, assets/figures/geocooker-model-1600.webp 1600w" sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" fetchpriority="low"></noscript></a>
+        <p class="pub-desc" data-i18n="study.geocooker.summary">GeoCooker 根据检测误差和实测增益引导树搜索，在 <span class="keep">DOTA-v2.0</span> 上将 mAP 提高了 <span class="keep">3.76 个百分点</span>。在 HRSC2016 开发集上首次超过 <span class="keep">73% AP</span> 时，相比 <span class="keep">Greedy LLM</span>，GeoCooker 的 NPU 时数减少了 <b>79%</b>。</p><div class="pub-actions"><details class="finding"><summary data-i18n="study.geocooker.more">实验结果</summary><p class="reading" data-i18n="study.geocooker.read">以 <span class="keep">YOLO26n-OBB</span> 为起点，GeoCooker 根据定位偏差与漏检提出改进方案。在 0.50 至 0.95 的 IoU 阈值范围内，<span class="keep">DOTA-v2.0</span> 上的 mAP 从 38.98% 提高至 42.74%，HRSC2016 上的 AP 从 69.94% 提高至 74.88%。在 HRSC2016 开发集上首次超过 73% AP，GeoCooker 与 Greedy LLM 分别使用了 3.29 和 15.76 个 NPU 小时。</p></details><div class="pub-links"><a class="pub-link" data-i18n="link.paper" href="https://arxiv.org/pdf/2612.23801" target="_blank" rel="noreferrer">论文</a><a class="pub-link" href="https://arxiv.org/abs/2612.23801" target="_blank" rel="noreferrer">arXiv</a></div>
+          
+        </div></li>
+      <li class="pub-item" data-publication-date="2025-08-25" id="argus" data-tier="standard" data-name="ArgusCogito" data-status="preprint">
+        <div class="paper-meta"><div class="pub-venue" data-i18n="venue.argus"><span class="venue-name">arXiv 预印本，2025</span> · 共同第一作者</div></div>
+          <h4 class="pub-title" lang="en" translate="no"><a href="https://arxiv.org/abs/2508.18050" target="_blank" rel="noreferrer">ArgusCogito: <span class="keep">Chain-of-Thought</span> for <span class="keep">Cross-Modal</span> Synergy and Omnidirectional Reasoning in Camouflaged Object Segmentation</a></h4>
+          <div class="pub-authors" lang="en" translate="no"><span class="author-name">Jianwen Tan<span>,</span></span> <span class="author-name"><span class="self">Huiyao Zhang</span><span>,</span></span> <span class="author-name">Rui Xiong<span>,</span></span> <span class="author-name">Han Zhou<span>,</span></span> <span class="author-name">Hongfei Wang<span>,</span></span> <span class="author-name">Ye Li</span></div>
+          <a class="pub-thumb" href="assets/figures/arguscogito-model.png" target="_blank" rel="noreferrer" aria-label="查看 ArgusCogito 模型结构大图" data-i18n-aria="figure.argus.open" aria-haspopup="dialog"><img alt="ArgusCogito 跨模态推理框架" data-i18n-alt="figure.argus.alt" loading="lazy" decoding="async" width="1600" height="900" fetchpriority="low" data-deferred="assets/figures/arguscogito-model-960.webp" data-candidates="assets/figures/arguscogito-model-960.webp 960w, assets/figures/arguscogito-model-1600.webp 1600w" data-sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="><noscript><img src="assets/figures/arguscogito-model-960.webp" alt="ArgusCogito 跨模态推理框架" data-i18n-alt="figure.argus.alt" loading="lazy" decoding="async" width="1600" height="900" srcset="assets/figures/arguscogito-model-960.webp 960w, assets/figures/arguscogito-model-1600.webp 1600w" sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" fetchpriority="low"></noscript></a>
+        <p class="pub-desc" data-i18n="study.argus.summary">ArgusCogito 融合颜色、深度与语义信息，利用 <span class="keep">SAM 2</span> 预测的掩码迭代优化点提示，以改善伪装目标的分割边界。在 Kvasir 息肉分割的零样本评测中，自适应 Fβ 达到 <b>0.725</b>。</p>
+          <div class="pub-actions"><div class="pub-links"><a class="pub-link" href="https://arxiv.org/pdf/2508.18050" target="_blank" rel="noreferrer" data-i18n="link.paper">论文</a><a class="pub-link" href="https://zhang1huiyao.github.io/ArgusCogito/" target="_blank" rel="noreferrer" data-i18n="link.projectPage">项目主页</a><a data-i18n="link.code" class="pub-link" href="https://github.com/FlyFlySheep/ArgusCogito" target="_blank" rel="noreferrer">代码</a></div>
+        </div></li>
+      </ul></div><div class="research-group" id="perception" role="group" aria-labelledby="heading-perception"><div class="group-header"><h3 data-i18n="topic.title.perception" id="heading-perception">视觉感知</h3><span data-i18n="group.perception.note" class="group-focus">精细分割、几何结构与目标定位</span></div><ul class="pub-list more-papers"><li class="pub-item" data-publication-date="2026-03-28" id="ipsam" data-tier="standard" data-name="IP-SAM" data-status="published">
+        <div class="paper-meta"><div class="pub-venue" data-i18n="venue.ipsam"><span class="venue-name"><span class="keep">ECCV 2026</span></span> · 第一作者</div></div>
+          <h4 class="pub-title" lang="en" translate="no"><a href="https://arxiv.org/abs/2603.27250" target="_blank" rel="noreferrer"><span class="keep">IP-SAM</span>: Rethinking <span class="keep">Prompt-Conditioned</span> Segmentation for <span class="keep">Prompt-Absent</span> Deployment</a></h4>
+          <div class="pub-authors" lang="en" translate="no"><span class="author-name"><span class="self">Huiyao Zhang</span><span>,</span></span> <span class="author-name">Jin Bai<span>,</span></span> <span class="author-name">Rui Guo<span>,</span></span> <span class="author-name">JianWen Tan<span>,</span></span> <span class="author-name">HongFei Wang<span>,</span></span> <span class="author-name">Ye Li</span></div>
+          <a class="pub-thumb" href="assets/figures/ipsam-model.png" target="_blank" rel="noreferrer" aria-label="查看 IP-SAM 模型结构大图" data-i18n-aria="figure.ipsam.open" aria-haspopup="dialog"><img alt="IP-SAM 模型结构" data-i18n-alt="figure.ipsam.alt" loading="lazy" decoding="async" width="1600" height="900" fetchpriority="low" data-deferred="assets/figures/ipsam-model-960.webp" data-candidates="assets/figures/ipsam-model-960.webp 960w, assets/figures/ipsam-model-1600.webp 1600w" data-sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="><noscript><img src="assets/figures/ipsam-model-960.webp" alt="IP-SAM 模型结构" data-i18n-alt="figure.ipsam.alt" loading="lazy" decoding="async" width="1600" height="900" srcset="assets/figures/ipsam-model-960.webp 960w, assets/figures/ipsam-model-1600.webp 1600w" sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" fetchpriority="low"></noscript></a>
+        <p class="pub-desc" data-i18n="study.ipsam.summary">IP-SAM 从图像中自动学习前景与背景提示，保留并冻结原有的提示编码器，使 <span class="keep">SAM 2</span> 能够在无人工提示的条件下完成分割。仅使用 <span class="keep">Kvasir-SEG</span> 训练时，模型在 <span class="keep">CVC-ClinicDB</span> 上的平均 Dice 系数达到 <b>0.840</b>。</p>
+          <div class="pub-actions"><div class="pub-links"><a class="pub-link" href="https://arxiv.org/pdf/2603.27250" target="_blank" rel="noreferrer" data-i18n="link.paper">论文</a><a class="pub-link" href="https://arxiv.org/abs/2603.27250" target="_blank" rel="noreferrer">arXiv</a><a data-i18n="link.projectPage" class="pub-link" href="https://zhang1huiyao.github.io/IP-SAM/" target="_blank" rel="noreferrer">项目主页</a><a class="pub-link" href="https://doi.org/10.1007/978-3-032-37553-7_2" target="_blank" rel="noreferrer">DOI</a><a class="pub-link" href="assets/citations/ipsam.bib" download>BibTeX</a></div>
+        </div></li>
+      <li class="pub-item" data-publication-date="2026-03-30" id="fgos" data-tier="early" data-name="FGOS-Net" data-status="published">
+        <div class="paper-meta"><b>FGOS-Net</b><div class="pub-venue" data-i18n="venue.fgos"><span class="venue-name"><span class="keep">ECCV 2026</span></span> · 第二作者</div></div>
+          <h4 class="pub-title" lang="en" translate="no"><a href="https://arxiv.org/abs/2603.28503" target="_blank" rel="noreferrer">Bridging the Geometry Mismatch: <span class="keep">Frequency-Aware</span> Anisotropic Serialization for <span class="keep">Thin-Structure</span> SSMs</a></h4>
+          <div class="pub-authors" lang="en" translate="no"><span class="author-name">Jin Bai<span>,</span></span> <span class="author-name"><span class="self">Huiyao Zhang</span><span>,</span></span> <span class="author-name">Qi Wen<span>,</span></span> <span class="author-name">Ningyang Li<span>,</span></span> <span class="author-name">Shengyang Li<span>,</span></span> <span class="author-name">Atta ur Rahman<span>,</span></span> <span class="author-name">Xiaolin Tian</span></div>
+          <a class="pub-thumb" href="assets/figures/fgosnet-model.png" target="_blank" rel="noreferrer" aria-label="查看 FGOS-Net 模型结构大图" data-i18n-aria="figure.fgos.open" aria-haspopup="dialog"><img alt="FGOS-Net 模型结构" data-i18n-alt="figure.fgos.alt" loading="lazy" decoding="async" width="1600" height="900" fetchpriority="low" data-deferred="assets/figures/fgosnet-model-960.webp" data-candidates="assets/figures/fgosnet-model-960.webp 960w, assets/figures/fgosnet-model-1600.webp 1600w" data-sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="><noscript><img src="assets/figures/fgosnet-model-960.webp" alt="FGOS-Net 模型结构" data-i18n-alt="figure.fgos.alt" loading="lazy" decoding="async" width="1600" height="900" srcset="assets/figures/fgosnet-model-960.webp 960w, assets/figures/fgosnet-model-1600.webp 1600w" sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" fetchpriority="low"></noscript></a>
+        <p class="pub-desc" data-i18n="study.fgos.summary">逐行序列化可能使细长曲线上的相邻像素在序列中相距很远。FGOS-Net 根据各频带的局部几何结构调整状态空间模型的扫描方向。在 <span class="keep">Massachusetts Roads</span> 上，clDice 达到 <b>80.86%</b>，较 SCSegamba 提高了 <span class="keep">7.46 个百分点</span>。</p>
+          <div class="pub-actions"><div class="pub-links"><a class="pub-link" href="https://arxiv.org/pdf/2603.28503" target="_blank" rel="noreferrer" data-i18n="link.paper">论文</a><a class="pub-link" href="https://arxiv.org/abs/2603.28503" target="_blank" rel="noreferrer">arXiv</a><a class="pub-link" href="https://doi.org/10.1007/978-3-032-37369-4_28" target="_blank" rel="noreferrer">DOI</a><a class="pub-link" href="https://github.com/kbaijin/FGOS-Net" target="_blank" rel="noreferrer" data-i18n="link.code">代码</a><a class="pub-link" href="assets/citations/fgos.bib" download>BibTeX</a></div>
+        </div></li>
+      <li class="pub-item" data-publication-date="2026-01-24" id="fluxamba" data-tier="early" data-name="Fluxamba" data-status="preprint">
+        <div class="paper-meta"><div class="pub-venue" data-i18n="venue.fluxamba"><span class="venue-name">arXiv 预印本，2026</span> · 第二作者</div></div>
+          <h4 class="pub-title" lang="en" translate="no"><a href="https://arxiv.org/abs/2601.17288" target="_blank" rel="noreferrer">Fluxamba: <span class="keep">Topology-Aware</span> Anisotropic <span class="keep">State Space Models</span> for Geological Lineament Segmentation in <span class="keep">Multi-Source</span> Remote Sensing</a></h4>
+          <div class="pub-authors" lang="en" translate="no"><span class="author-name">Jin Bai<span>,</span></span> <span class="author-name"><span class="self">Huiyao Zhang</span><span>,</span></span> <span class="author-name">Qi Wen<span>,</span></span> <span class="author-name">Shengyang Li<span>,</span></span> <span class="author-name">Xiaolin Tian<span>,</span></span> <span class="author-name">Atta ur Rahman</span></div>
+          <a class="pub-thumb" href="assets/figures/fluxamba-model.png" target="_blank" rel="noreferrer" aria-label="查看 Fluxamba 模型结构大图" data-i18n-aria="figure.fluxamba.open" aria-haspopup="dialog"><img alt="Fluxamba 模型结构" data-i18n-alt="figure.fluxamba.alt" loading="lazy" decoding="async" width="1600" height="900" fetchpriority="low" data-deferred="assets/figures/fluxamba-model-960.webp" data-candidates="assets/figures/fluxamba-model-960.webp 960w, assets/figures/fluxamba-model-1600.webp 1600w" data-sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="><noscript><img src="assets/figures/fluxamba-model-960.webp" alt="Fluxamba 模型结构" data-i18n-alt="figure.fluxamba.alt" loading="lazy" decoding="async" width="1600" height="900" srcset="assets/figures/fluxamba-model-960.webp 960w, assets/figures/fluxamba-model-1600.webp 1600w" sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" fetchpriority="low"></noscript></a>
+        <p class="pub-desc" data-i18n="study.fluxamba.summary">Fluxamba 沿局部走向聚合特征，在月表与地球遥感影像中保持微弱地质线状构造的连续性。模型参数量为 <span class="keep">339 万</span>，在 <span class="keep">LROC-Lineament</span> 上的 F1 达到 <b>89.22%</b>。</p>
+          <div class="pub-actions"><div class="pub-links"><a class="pub-link" href="https://arxiv.org/pdf/2601.17288" target="_blank" rel="noreferrer" data-i18n="link.paper">论文</a><a class="pub-link" href="https://arxiv.org/abs/2601.17288" target="_blank" rel="noreferrer">arXiv</a></div>
+        </div></li>
+      <li class="pub-item" data-publication-date="2024-01-15" id="grape" data-tier="early" data-name="YOLOv8-GP" data-status="published">
+        <div class="paper-meta"><b>YOLOv8-GP</b><div class="pub-venue" data-i18n="venue.grape"><span class="venue-name" lang="en" translate="no">Computers and Electronics in Agriculture</span> <span class="venue-info"><span class="meta-separator">· </span><span class="keep">SCI Q1 · 2024</span></span></div></div>
+          <h4 class="pub-title" lang="en" translate="no"><a href="https://doi.org/10.1016/j.compag.2024.108612" target="_blank" rel="noreferrer">Efficient and lightweight grape and <span class="keep">picking point</span> synchronous detection model based on <span class="keep">key point</span> detection</a></h4>
+          <div class="pub-authors" lang="en" translate="no"><span class="author-name">Jiqing Chen<span>,</span></span> <span class="author-name">Aoqiang Ma<span>,</span></span> <span class="author-name">Lixiang Huang<span>,</span></span> <span class="author-name">Hongwei Li<span>,</span></span> <span class="author-name"><span class="self">Huiyao Zhang</span><span>,</span></span> <span class="author-name">Yang Huang<span>,</span></span> <span class="author-name">Tongtong Zhu</span></div>
+          <a class="pub-thumb" href="assets/figures/grape-model.png" target="_blank" rel="noreferrer" aria-label="查看 YOLOv8-GP 模型结构大图" data-i18n-aria="figure.grape.open" aria-haspopup="dialog"><img alt="YOLOv8-GP 葡萄果串与采摘点检测结构" data-i18n-alt="figure.grape.alt" loading="lazy" decoding="async" width="1600" height="900" fetchpriority="low" data-deferred="assets/figures/grape-model-960.webp" data-candidates="assets/figures/grape-model-960.webp 960w, assets/figures/grape-model-1600.webp 1600w" data-sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="><noscript><img src="assets/figures/grape-model-960.webp" alt="YOLOv8-GP 葡萄果串与采摘点检测结构" data-i18n-alt="figure.grape.alt" loading="lazy" decoding="async" width="1600" height="900" srcset="assets/figures/grape-model-960.webp 960w, assets/figures/grape-model-1600.webp 1600w" sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" fetchpriority="low"></noscript></a>
+        <p class="pub-desc" data-i18n="study.grape.summary">面向机器人采摘，YOLOv8-GP 在一次前向计算中同时完成果串检测与采摘点定位。与 <span class="keep">YOLOv8n-Pose</span> 相比，模型参数量减少了 47.7%，果串检测 AP50 从 <b><span class="keep">86.4% 提高至 89.7%</span></b>。</p>
+          <div class="pub-actions"><div class="pub-links"><a class="pub-link" href="https://doi.org/10.1016/j.compag.2024.108612" target="_blank" rel="noreferrer" data-i18n="link.paper">论文</a><a class="pub-link" href="assets/citations/grape.bib" download>BibTeX</a></div>
+        </div></li>
+    </ul></div></section>
+
+  
+
+  <section id="experience">
+    <h2 class="section-title" data-i18n="section.experience">科研与实习经历</h2>
+    <ul class="exp-list">
+      <li class="exp-item" id="qiyuan">
+        <div class="exp-period"><time datetime="2026-09">2026.09</time><span>—</span><span data-i18n="date.present">至今</span></div>
+        <img class="exp-logo" src="assets/logos/tsinghua-96.webp" alt="清华大学校徽" data-i18n-alt="image.tsinghua" width="720" height="720" srcset="assets/logos/tsinghua-96.webp 96w, assets/logos/tsinghua-168.webp 168w" sizes="(max-width: 660px) 48px, 60px" decoding="async" loading="lazy" fetchpriority="low">
+        <div class="exp-content">
+          <div class="org" data-i18n="experience.qiyuan"><span class="keep">清华大学</span> THUNLP 与<span class="keep">启元实验室</span></div>
+          <div class="role" data-i18n="experience.qiyuanRole"><span class="role-main"><strong>科研合作</strong></span><span class="role-extra"><span class="keep">郭宗昊老师</span>指导</span></div>
+          <div class="experience-desc"><p data-i18n="experience.qiyuanResearch"><strong>遥感多模态模型。</strong>我在启元实验室研究通用多模态模型如何适应地球观测任务。团队使用自行准备的数据训练了遥感版 <strong>SenseNova</strong>，计划将该模型开源。我参与了模型训练与评测，覆盖项目中的全部遥感下游任务。我还比较了 <span class="keep">SenseNova-Vision</span>、BAGEL 和 Cheers 在指代分割中的掩码生成表现，评估了 <span class="keep">SenseNova-Vision</span> 的跨数据集泛化能力。</p><p data-i18n="experience.qiyuanMethods"><strong>遥感智能体。</strong>我目前在智能体组参与轨迹蒸馏，研究哪些多步工具调用轨迹适合作为地理空间任务的训练示范。我对执行轨迹进行采样，逐步比对原始影像、裁剪区域与工具输出，区分<span class="keep">识别错误</span>、<span class="keep">观测不足</span>与<span class="keep">推理错误</span>。</p></div></div>
+      </li>
+      <li class="exp-item" id="teleai">
+        <div class="exp-period"><time datetime="2026-03">2026.03</time><span>—</span><time datetime="2026-09">2026.09</time></div>
+        <img class="exp-logo" src="assets/logos/teleai-96.webp" alt="中国电信 TeleAI 标识" data-i18n-alt="image.teleai" width="720" height="720" srcset="assets/logos/teleai-96.webp 96w, assets/logos/teleai-168.webp 168w" sizes="(max-width: 660px) 48px, 60px" decoding="async" loading="lazy" fetchpriority="low">
+        <div class="exp-content">
+          <div class="org" data-i18n="experience.teleai"><span class="role-main">中国电信 TeleAI</span><span class="role-extra"><span class="keep">星辰通用人工智能实验室</span></span></div>
+          <div class="role" data-i18n="experience.teleaiRole"><span class="role-main"><strong>视觉理解研发中心<span class="keep">研究</span><span class="keep">实习</span>生</strong></span><span class="role-extra"><span class="keep">王楚轶老师</span>指导</span></div>
+          <div class="experience-desc"><p data-i18n="experience.teleaiResearch">我在实习期间研究视觉推理与多模态后训练，为 <span class="keep">CROSS-Bench</span> 设计了配对反事实实验，检验模型能否忽略无关线索，以及当线索转而支持另一答案时，模型能否相应调整判断。</p><p data-i18n="experience.teleaiMethods">我开发了 <a href="#rivet">RIVET</a>，通过控制视觉输入、模型容量和训练条件，检验按候选答案组织视觉信息对决策的影响，并在 <span class="keep">Qwen2.5-VL</span>、<span class="keep">InternVL3.5</span> 等四个冻结骨干模型上<span class="keep">验证了该方法</span>。</p></div></div>
+      </li>
+      <li class="exp-item" id="tecsu">
+        <div class="exp-period"><time datetime="2025-09">2025.09</time><span>—</span><span data-i18n="date.present">至今</span></div>
+        <img class="exp-logo" src="assets/logos/tecsu-96.webp" alt="中国科学院空间应用工程与技术中心标识" data-i18n-alt="image.tecsu" width="720" height="720" srcset="assets/logos/tecsu-96.webp 96w, assets/logos/tecsu-168.webp 168w" sizes="(max-width: 660px) 48px, 60px" decoding="async" loading="lazy" fetchpriority="low">
+        <div class="exp-content">
+          <div class="org" data-i18n="experience.tecsu">中国科学院空间应用工程与技术中心</div>
+          <div class="role" data-i18n="experience.tecsuRole"><span class="role-main"><strong>硕士<span class="keep">研究</span>生</strong></span><span class="role-extra"><span class="keep">李叶老师</span>指导</span></div>
+          <div class="experience-desc"><p data-i18n="experience.tecsuResearch"><strong>统一多模态模型。</strong>我在所内自主开展了 <a href="#selectrelay">SelectRelay</a> 研究，探索模型在分割任务中学到的目标选择能力能否泛化到不同的编辑操作。我设计了跨操作共享的目标表征，并通过注意力路由让模型按编辑类型读取原图特征。在 BAGEL 和 OmniGen2 上，我完成了模型适配、LoRA 微调与对照实验，并开展了<span class="keep">百卡规模</span>的分布式训练与推理。</p><p data-i18n="experience.planar"><strong>视觉感知与科学成像。</strong>我在 <a href="#ipsam"><span class="keep">IP-SAM</span></a> 中研究如何自动生成空间提示，在 <a href="#fgos"><span class="keep">FGOS-Net</span></a> 中研究如何保持细长结构的连通性。针对神舟二十号涡虫再生实验显微影像中的气泡和环状干扰，我开发了 <strong><span class="keep">Planar-SAM</span></strong>，结合前景与背景双路自动提示和多尺度边界精炼提取虫体轮廓，用于定量分析再生过程中的<span class="keep">形态变化</span>。</p></div></div>
+      </li>
+    </ul>
+  </section>
+
+  
+
+  <section id="education">
+    <h2 class="section-title" data-i18n="section.education">教育经历</h2>
+    <ul class="edu-list">
+      <li class="edu-item">
+        <div class="edu-years"><time datetime="2025-09">2025.09</time><span>—</span><time datetime="2028-06">2028.06</time></div>
+        <img class="edu-logo" src="assets/logos/ucas-96.webp" alt="中国科学院大学校徽" data-i18n-alt="image.ucas" width="720" height="720" srcset="assets/logos/ucas-96.webp 96w, assets/logos/ucas-168.webp 168w" sizes="(max-width: 660px) 48px, 60px" decoding="async" loading="lazy" fetchpriority="low">
+        <div class="edu-content">
+          <div class="school" data-i18n="education.ucas"><span class="keep">中国科学院大学</span>（UCAS）</div>
+          <div class="dept" data-i18n="education.masters"><span class="role-main">计算机技术硕士<span class="keep">研究生</span></span><span class="role-extra">李叶老师指导</span></div>
+          
+          <div class="degree" data-i18n="education.mastersFocus"><span class="keep">培养单位</span>为<a href="#tecsu">中国科学院空间应用工程与技术中心</a>。</div>
+        </div>
+      </li>
+      <li class="edu-item">
+        <div class="edu-years"><time datetime="2021-09">2021.09</time><span>—</span><time datetime="2025-06">2025.06</time></div>
+        <img class="edu-logo" src="assets/logos/gxu-96.webp" alt="广西大学校徽" data-i18n-alt="image.gxu" width="720" height="720" srcset="assets/logos/gxu-96.webp 96w, assets/logos/gxu-168.webp 168w" sizes="(max-width: 660px) 48px, 60px" decoding="async" loading="lazy" fetchpriority="low">
+        <div class="edu-content">
+          <div class="school" data-i18n="education.gxu">广西大学</div>
+          <div class="dept" data-i18n="education.bachelors"><span class="role-main">工学学士（机械电子工程）</span><span class="role-extra"><span class="keep">陈继清老师</span>指导</span></div>
+          <div class="degree" data-i18n="education.bachelorsFocus">专业排名<strong><span class="keep">前 5%</span></strong>。本科阶段研究<span class="keep">机器视觉</span>，结合目标检测与<span class="keep">关键点定位</span>，实现<a href="#grape"><span class="keep">机器人采摘</span></a>中的果串识别与<span class="keep">采摘点定位</span>。</div>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  
+
+  <section id="honors" aria-labelledby="awards-title"><h2 data-i18n="section.honors" id="awards-title" class="section-title">荣誉与奖励</h2><div class="awards"><div><h3 data-i18n="awards.scholarships">奖学金与个人荣誉</h3><ul><li><span class="yr">2026</span><span data-i18n="awards.scholarships0">硕士<span class="keep">研究生国家奖学金</span></span></li><li><span class="yr">2025–26</span><span data-i18n="awards.scholarships1">中国科学院大学三好学生</span></li><li><span class="yr">2025</span><span data-i18n="awards.scholarships2">广西大学优秀毕业生</span></li><li><span class="yr">2024</span><span data-i18n="awards.scholarships3">广西壮族自治区人民政府奖学金</span></li><li><span class="yr">2023</span><span data-i18n="awards.scholarships4">国家励志奖学金</span></li></ul></div><div><h3 data-i18n="awards.teams"><span class="keep">论文</span>与<span class="keep">团队奖项</span></h3><ul><li><span class="yr">2026</span><span data-i18n="awards.teams0">IPICE 最佳<span class="keep">论文</span>奖 · MouseAgent <small>第三作者</small></span></li><li><span class="yr">2024</span><span data-i18n="awards.teams1">国际基因工程机器大赛<span class="keep">（iGEM）铜奖</span> <small>学生负责人</small></span></li><li><span class="yr">2023–24</span><span data-i18n="awards.teams2">中国国际大学生创新大赛 · <span class="keep">全国铜奖两项</span></span></li><li><span class="yr">2023</span><span data-i18n="awards.teams3">“挑战杯”全国大学生课外学术<span class="keep">科技作品竞赛</span><span class="keep"> · 全国银奖</span></span></li><li><span class="yr">2023</span><span data-i18n="awards.teams4">全国大学生节能减排<span class="keep">社会实践</span>与<span class="keep">科技竞赛</span><span class="keep"> · 全国三等奖</span></span></li></ul></div></div><div class="meeting" id="activities"><h3 data-i18n="event.caption">学术交流</h3><div data-i18n="event.poster" class="meeting-label"><b><span class="keep">ECCV 2026</span></b> · 瑞典马尔默 · 2026 年 9 月</div><p data-i18n="event.text">我以第一作者身份在主会海报环节展示了 <a href="#ipsam"><span class="keep">IP-SAM</span></a>，与同行讨论了自动提示的设计、实验结果及方法的适用范围。</p></div></section>
+  <section id="miscellaneous" class="personal-section" aria-labelledby="life-title">
+    <h2 class="section-title" id="life-title" data-i18n="section.life">科研之外</h2>
+    <div class="personal-prose">
+      <p data-i18n="life.tea">一壶茶常常能陪我度过一个下午。有时我写代码，琢磨手头还没想明白的<span class="keep">问题</span>，有时就读书、看电影，或者追几集动漫。遇到喜欢的作品，里面的人物和情节会在脑海里停留很久。</p>
+      <p data-i18n="life.running">我喜欢在晚上戴着耳机去跑步。迎着风跑一阵，呼吸和脚步渐渐合上了节拍，我总会想起《强风吹拂》里的那些画面。平时还会打篮球、羽毛球、乒乓球，踢足球，偶尔和朋友打几局台球。</p>
+      <p data-i18n="life.weekends">天气好的周末，我喜欢和朋友去颐和园，沿着湖边慢慢走，边聊边拍照。晚上也会约着打几局游戏。《王者荣耀》我玩得挺认真，每个赛季都会打到 50 星以上，也喜欢《CS2》和《鸣潮》。</p>
+      
+      
+    </div>
+    <!-- Personal photographs can follow these notes when they are provided. -->
+  </section>
+
+  
+
+  <section id="inspiration" class="personal-section" aria-labelledby="inspiration-title">
+    <h2 class="section-title" id="inspiration-title" data-i18n="section.hero">我的英雄 · Lionel Messi</h2>
+    <div class="personal-prose inspiration-intro">
+      <p data-i18n="hero.admiration">看梅西踢球这么多年，我还是常常猜不到他下一脚会把球传到哪里。我喜欢他在球场上的想象力，也敬佩他对足球始终如一的热爱，以及他对队友的责任感和对身边人的温柔。</p>
+      <p data-i18n="hero.barcelona">在巴塞罗那，我走进了巴萨的球场和展馆。站在那些球衣与奖杯前，我会想起很多年前隔着屏幕看过的比赛。那些熟悉的瞬间一下子变得很近，这也是那次旅行中我最珍惜的记忆。</p>
+      <p data-i18n="hero.research">我希望自己做研究时也能一直保有好奇心，愿意花时间和一个难题较劲，做出真正有创造力的工作。我也希望自己是个善良、可靠的人，让一起工作和生活的朋友感到踏实。</p>
+      
+    </div><div class="messi-gallery">
+      <figure class="messi-photo">
+        <a href="assets/photos/messi-beginnings-full.webp" target="_blank" rel="noreferrer" aria-label="查看梅西与罗纳尔迪尼奥的完整照片（在新标签页打开）" data-i18n-aria="photo.beginnings.open">
+          <img src="assets/photos/messi-beginnings-400.webp" width="1194" height="1800" alt="年轻的梅西在罗纳尔迪尼奥背上庆祝" data-i18n-alt="photo.beginnings.alt" loading="lazy" decoding="async" style="object-position: 50% 28%" srcset="assets/photos/messi-beginnings-400.webp 400w, assets/photos/messi-beginnings-720.webp 720w" sizes="(max-width: 660px) 48vw, (max-width: 1000px) 32vw, 312px" fetchpriority="low">
+        </a>
+      </figure>
+      <figure class="messi-photo">
+        <a href="assets/photos/messi-lights-full.webp" target="_blank" rel="noreferrer" aria-label="查看球场灯光下的梅西原图（在新标签页打开）" data-i18n-aria="photo.lights.open">
+          <img src="assets/photos/messi-lights-400.webp" width="1800" height="1125" alt="灯光下的梅西与远处的看台" data-i18n-alt="photo.lights.alt" loading="lazy" decoding="async" srcset="assets/photos/messi-lights-400.webp 400w, assets/photos/messi-lights-720.webp 720w" sizes="(max-width: 660px) 48vw, (max-width: 1000px) 32vw, 312px" fetchpriority="low">
+        </a>
+      </figure>
+      <figure class="messi-photo">
+        <a href="assets/photos/messi-long-road-full.webp" target="_blank" rel="noreferrer" aria-label="查看梅西走过世界杯奖杯的原图（在新标签页打开）" data-i18n-aria="photo.road.open">
+          <img src="assets/photos/messi-long-road-400.webp" width="1800" height="1200" alt="梅西从世界杯奖杯旁走过" data-i18n-alt="photo.road.alt" loading="lazy" decoding="async" style="object-position: 52% 50%" srcset="assets/photos/messi-long-road-400.webp 400w, assets/photos/messi-long-road-720.webp 720w" sizes="(max-width: 660px) 48vw, (max-width: 1000px) 32vw, 312px" fetchpriority="low">
+        </a>
+      </figure>
+      <figure class="messi-photo">
+        <a href="assets/photos/messi-together-full.webp" target="_blank" rel="noreferrer" aria-label="查看苏亚雷斯、内马尔与梅西的原图（在新标签页打开）" data-i18n-aria="photo.together.open">
+          <img src="assets/photos/messi-together-400.webp" width="1800" height="1357" alt="苏亚雷斯、内马尔与梅西并肩庆祝" data-i18n-alt="photo.together.alt" loading="lazy" decoding="async" srcset="assets/photos/messi-together-400.webp 400w, assets/photos/messi-together-720.webp 720w" sizes="(max-width: 660px) 48vw, (max-width: 1000px) 32vw, 312px" fetchpriority="low">
+        </a>
+      </figure>
+      <figure class="messi-photo">
+        <a href="assets/photos/messi-ten-jersey-full.webp" target="_blank" rel="noreferrer" aria-label="查看梅西举起十号球衣的原图（在新标签页打开）" data-i18n-aria="photo.ten.open">
+          <img src="assets/photos/messi-ten-jersey-400.webp" width="1200" height="675" alt="梅西举起巴塞罗那十号球衣" data-i18n-alt="photo.ten.alt" loading="lazy" decoding="async" srcset="assets/photos/messi-ten-jersey-400.webp 400w, assets/photos/messi-ten-jersey-720.webp 720w" sizes="(max-width: 660px) 48vw, (max-width: 1000px) 32vw, 312px" fetchpriority="low">
+        </a>
+      </figure>
+      <figure class="messi-photo">
+        <a href="assets/photos/messi-joy-full.webp" target="_blank" rel="noreferrer" aria-label="查看梅西微笑的原图（在新标签页打开）" data-i18n-aria="photo.joy.open">
+          <img src="assets/photos/messi-joy-400.webp" width="1067" height="1139" alt="身穿阿根廷训练服微笑的梅西" data-i18n-alt="photo.joy.alt" loading="lazy" decoding="async" style="object-position: 50% 24%" srcset="assets/photos/messi-joy-400.webp 400w, assets/photos/messi-joy-720.webp 720w" sizes="(max-width: 660px) 48vw, (max-width: 1000px) 32vw, 312px" fetchpriority="low">
+        </a>
+      </figure>
+      
+      
+      
+    <figure class="messi-photo personal-photo">
+        <a href="assets/photos/huiyao-barcelona-crest-full.webp" target="_blank" rel="noreferrer" aria-label="查看我与巴塞罗那队徽的合影（在新标签页打开）" data-i18n-aria="photo.crest.open">
+          <img src="assets/photos/huiyao-barcelona-crest-400.webp" width="1350" height="1800" alt="我站在巴塞罗那队徽旁" data-i18n-alt="photo.crest.alt" loading="lazy" decoding="async" style="object-position: 50% 95%" srcset="assets/photos/huiyao-barcelona-crest-400.webp 400w, assets/photos/huiyao-barcelona-crest-720.webp 720w" sizes="(max-width: 660px) 48vw, (max-width: 1000px) 32vw, 312px" fetchpriority="low">
+        </a>
+      </figure>
+<figure class="messi-photo personal-photo">
+        <a href="assets/photos/huiyao-messi-exhibition-full.webp" target="_blank" rel="noreferrer" aria-label="查看我在梅西展区的完整照片（在新标签页打开）" data-i18n-aria="photo.exhibition.open">
+          <img src="assets/photos/huiyao-messi-exhibition-400.webp" width="1800" height="1350" alt="我在梅西展区观看奖杯与球衣" data-i18n-alt="photo.exhibition.alt" loading="lazy" decoding="async" srcset="assets/photos/huiyao-messi-exhibition-400.webp 400w, assets/photos/huiyao-messi-exhibition-720.webp 720w" sizes="(max-width: 660px) 48vw, (max-width: 1000px) 32vw, 312px" fetchpriority="low">
+        </a>
+      </figure>
+<figure class="messi-photo personal-photo">
+        <a href="assets/photos/huiyao-trophy-hall-full.webp" target="_blank" rel="noreferrer" aria-label="查看我在奖杯展厅的完整照片（在新标签页打开）" data-i18n-aria="photo.trophies.open">
+          <img src="assets/photos/huiyao-trophy-hall-400.webp" width="1350" height="1800" alt="我在巴塞罗那奖杯展厅的留影" data-i18n-alt="photo.trophies.alt" loading="lazy" decoding="async" style="object-position: 50% 85%" srcset="assets/photos/huiyao-trophy-hall-400.webp 400w, assets/photos/huiyao-trophy-hall-720.webp 720w" sizes="(max-width: 660px) 48vw, (max-width: 1000px) 32vw, 312px" fetchpriority="low">
+        </a>
+      </figure></div>
+  </section>
+
+  <footer class="site-footer"><a href="#top"><span data-i18n="jump.top">返回顶部 ↑</span></a>
+    <p data-i18n="footer"><span>© 张晖耀</span><span>更新于 2026 年 12 月</span><a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noreferrer">匿名访问统计</a></p>
+  </footer>
+</div>
+
+<p class="visually-hidden" id="language-status" role="status" aria-live="polite"></p>
+<dialog id="paper-zoom" aria-labelledby="figure-caption">
+  <header><strong id="figure-caption"></strong><button type="button" class="magnify" data-i18n="fig.zoom" aria-pressed="false">缩放</button><button type="button" class="dismiss" data-i18n="fig.close">关闭</button><a class="original" target="_blank" rel="noreferrer" data-i18n="fig.source">大图 ↗</a></header>
+  <div class="image-area" tabindex="0"><img alt="" decoding="async"></div>
+</dialog>
+</body></html>

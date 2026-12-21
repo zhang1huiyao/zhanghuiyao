@@ -6,7 +6,8 @@
   const homepagePaths = new Set([
     '/zhanghuiyao',
     '/zhanghuiyao/',
-    '/zhanghuiyao/index.html'
+    '/zhanghuiyao/index.html',
+    '/zhanghuiyao/zh.html'
   ]);
   if (location.protocol !== 'https:' ||
       location.host !== 'zhang1huiyao.github.io' ||

@@ -1,72 +1,67 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Huiyao Zhang | Personal Homepage</title>
-  <meta name="description" content="Personal academic homepage of Huiyao Zhang, a master's student at UCAS studying multimodal reasoning, image editing, and Earth observation agents.">
-  <link rel="stylesheet" href="style.css?v=20261021-contact">
-  <script src="i18n.js?v=20261220-research" defer></script>
-  <script src="analytics.js?v=20261021" defer></script>
-  <noscript><style>.news-hidden { display: flex; }</style></noscript>
-</head>
+  <script>
+    // Old language links and returning visitors should start in the right edition.
+    (() => {
+      const url = new URL(location.href);
+      const requested = url.searchParams.get('lang');
+      let lang = requested;
+      if (!lang && !url.pathname.endsWith('zh.html')) {
+        try { lang = localStorage.getItem('huiyao-homepage-language') } catch {}
+      }
+      if (lang && /^(zh|en)(-|_|$)/i.test(lang) && /^zh/i.test(lang) !== (document.documentElement.lang === 'zh-CN')) {
+        const dest = new URL(/^zh/i.test(lang) ? 'zh.html' : 'index.html', url);
+        dest.search = url.search;
+        dest.hash = url.hash;
+        location.replace(dest.href);
+      }
+    })();
+  </script>
+  <title>Huiyao Zhang · 张晖耀 | Multimodal Reasoning and Unified Visual Understanding and Generation</title>
+  <meta name="description" content="Huiyao Zhang, University of Chinese Academy of Sciences. Multimodal reasoning, unified visual understanding and generation, and how skills transfer and combine across tasks.">
+  
+  
+
+  <meta name="author" content="Huiyao Zhang"><meta name="theme-color" content="#ffffff"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Huiyao Zhang · 张晖耀 | Multimodal Reasoning and Unified Visual Understanding and Generation"><meta name="twitter:description" content="Huiyao Zhang, University of Chinese Academy of Sciences. Multimodal reasoning, unified visual understanding and generation, and how skills transfer and combine across tasks."><meta name="twitter:image" content="https://zhang1huiyao.github.io/zhanghuiyao/assets/share-en.jpg"><meta name="twitter:image:alt" content="Huiyao Zhang · 张晖耀, University of Chinese Academy of Sciences"><meta property="og:type" content="website"><meta property="og:url" content="https://zhang1huiyao.github.io/zhanghuiyao/"><meta property="og:site_name" content="Huiyao Zhang"><meta property="og:title" content="Huiyao Zhang · 张晖耀 | Multimodal Reasoning and Unified Visual Understanding and Generation"><meta property="og:description" content="Huiyao Zhang, University of Chinese Academy of Sciences. Multimodal reasoning, unified visual understanding and generation, and how skills transfer and combine across tasks."><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:image" content="https://zhang1huiyao.github.io/zhanghuiyao/assets/share-en.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="Huiyao Zhang · 张晖耀, University of Chinese Academy of Sciences"><link rel="canonical" href="https://zhang1huiyao.github.io/zhanghuiyao/"><link rel="alternate" hreflang="zh-CN" href="https://zhang1huiyao.github.io/zhanghuiyao/zh.html"><link rel="alternate" hreflang="en" href="https://zhang1huiyao.github.io/zhanghuiyao/"><link rel="alternate" hreflang="x-default" href="https://zhang1huiyao.github.io/zhanghuiyao/"><link rel="icon" type="image/svg+xml" href="assets/monogram.svg"><script>if (/^https?:$/.test(location.protocol)) {
+  for (const file of document.documentElement.lang==='zh-CN' ? ['outfit','zh-sans'] : ['outfit']) {
+    const font = document.createElement('link');
+    font.rel = 'preload'; font.as = 'font'; font.crossOrigin = 'anonymous';
+    font.type = 'font/woff2'; font.href = 'assets/fonts/' + file + '.woff2';
+    document.head.append(font);
+  }
+}</script><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="research.css"><script src="home.js" defer></script><script src="analytics.js" defer></script><noscript><style>.nojs-lang{display:block;margin:6px auto;text-align:center}.news-hidden[hidden]{display:grid!important}img[data-deferred]{display:none!important}</style></noscript></head>
 <body>
-<div class="container">
-  <header class="site-header">
-    <div class="language-switch" role="group" aria-label="Page language" data-i18n-aria="language.label" hidden>
-      <button type="button" data-language="en" lang="en" aria-pressed="true">English</button>
+<div class="container" id="top">
+  <div class="topline"><a data-i18n="header.brand" href="#top" class="brand">Huiyao Zhang <span lang="zh-CN">张晖耀</span></a><nav class="jump" aria-label="Sections" data-i18n-aria="jump.label" id="chapters"><a data-i18n="chapter.about" href="#about">About</a><a data-i18n="chapter.news" href="#news">News</a><a data-i18n="chapter.publications" href="#publications">Research</a><a data-i18n="chapter.experience" href="#experience">Experience</a><a data-i18n="chapter.education" href="#education">Education</a><a data-i18n="chapter.honors" href="#honors">Honors</a><a data-i18n="chapter.miscellaneous" href="#miscellaneous">Beyond Research</a></nav><div class="language-switch" role="group" aria-label="Page language" data-i18n-aria="language.label" hidden>
+      <button type="button" data-language="en" lang="en" aria-pressed="true" aria-label="English">EN</button>
       <button type="button" data-language="zh" lang="zh-CN" aria-pressed="false">中文</button>
+    </div><button hidden type="button" class="menu-toggle" aria-controls="chapters" aria-expanded="false" aria-label="Section menu" data-i18n-aria="header.menu"><span></span></button></div>
+<noscript><a class="nojs-lang" href="zh.html" lang="zh-CN">中文</a></noscript>
+<section id="about" class="intro-grid">
+ <h1 data-i18n="name">Huiyao Zhang <small lang="zh-CN">张晖耀</small></h1>
+ <div class="bio-avatar">
+      <img src="assets/profile/huiyao-paris-wide.webp" alt="Huiyao Zhang" data-i18n-alt="image.profile" width="840" height="1050" decoding="async" fetchpriority="high">
     </div>
-    <h1 data-i18n="name">Huiyao Zhang</h1>
-    <p class="tagline" data-i18n="tagline">
-      🎓 Master's Student at UCAS
-      <span>·</span>
-      🧠 Multimodal Reasoning
-      <span>·</span>
-      🔬 Unified Vision Understanding &amp; Generation
-    </p>
-  </header>
-
-  <hr class="unseen-section-divider">
-
-  <section class="bio-section" id="about">
-    <div class="bio-avatar">
-      <img src="assets/profile/huiyao-zhang.png" alt="Huiyao Zhang" data-i18n-alt="image.profile">
-    </div>
-    <div class="bio-text">
-      <p data-i18n="about.intro">
-        Hi! I am <strong>Huiyao Zhang (张晖耀)</strong>, a Master's student in Computer
-        Technology at the <a href="https://english.ucas.ac.cn/" target="_blank" rel="noreferrer">University of Chinese Academy of Sciences (UCAS)</a>,
-        supervised by Prof. Ye Li. I collaborate with <strong>THUNLP &amp; QIYUAN Lab, Tsinghua University</strong>,
-        mentored by Zonghao Guo. Previously, I interned at TeleAI's Xingchen AGI Lab.
-      </p>
-      <p data-i18n="about.research">I study <strong>multimodal reasoning</strong> and <strong>unified visual understanding and generation</strong>. I’m interested in how models use visual evidence to choose an answer, keep track of the same object across edits, and verify the results of tools in Earth observation tasks.</p>
-
-      <div class="bio-badges">
-        <span class="stat-badge"><span class="stat-label">ICLR 2027</span><span class="stat-value stat-blue" data-i18n="badge.iclrCount">2 Papers</span></span>
-        <span class="stat-badge"><span class="stat-label">ECCV 2026</span><span class="stat-value stat-dark" data-i18n="badge.eccvCount">2 Papers</span></span>
-        <span class="stat-badge" title="First- or co-first-author papers in the selected list below" data-i18n-title="badge.scope"><span class="stat-label" data-i18n="badge.authorRole">First / Co-first</span><span class="stat-value stat-blue" data-i18n="badge.authorCount">4 Papers</span></span>
-      </div>
-
-      <details class="profile-details">
-        <summary data-i18n="about.details">Detailed Profile</summary>
-        <div class="profile-details-body">
-          <p data-i18n="about.detailResearch">In <a href="#selectrelay">SelectRelay</a>, I study whether learning to locate an object can teach an editor which object to change. In Earth observation, our work on <a href="#terraweave">TerraWeave</a> and <a href="#geocooker">GeoCooker</a> explores how agents can learn from tool outputs and how experimental results can guide the next change to a vision model.</p>
-          <p data-i18n="about.background"><a href="#rivet">CROSS-Bench and RIVET</a> examine whether a model uses visual evidence to support the right answer candidate. RIVET and TerraWeave were accepted at <strong>ICLR 2027</strong>. My earlier work on prompt-free segmentation (IP-SAM) and thin structures (FGOS-Net) appeared at <strong>ECCV 2026</strong>.</p>
-        </div>
-      </details>
-    </div>
-  </section>
-
-  <p class="contact-invite" data-i18n="contact.invite">For research discussions or shared interests, feel free to email me at <a href="mailto:zhanghuiyao25@mails.ucas.ac.cn">zhanghuiyao25@mails.ucas.ac.cn</a> or connect on WeChat.</p>
-  <div class="social-links" id="contact" role="group" aria-label="Contact and academic links" data-i18n-aria="contact.links">
-    <a class="social-btn" href="mailto:zhanghuiyao25@mails.ucas.ac.cn" data-i18n="nav.email"><span>✉️</span>Email</a>
-    <a class="social-btn" href="https://scholar.google.com/citations?user=4-_ZxF8AAAAJ" target="_blank" rel="noreferrer" data-i18n="nav.scholar"><span>🎓</span>Scholar</a>
-    <a class="social-btn" href="https://github.com/zhang1huiyao" target="_blank" rel="noreferrer"><span>●</span>GitHub</a>
-    <button class="social-btn" type="button" popovertarget="wechat-contact" aria-haspopup="dialog" data-i18n="nav.wechat"><span>💬</span>WeChat</button>
-    <a class="social-btn" href="#publications" data-i18n="nav.publications"><span>📄</span>Publications</a>
+ <div class="affiliations"><div><span data-i18n="ucas.role">Master’s student</span><a data-i18n="ucas.org" href="https://english.ucas.ac.cn/"><span class="full-school">University of Chinese Academy of Sciences</span><span class="short-school">UCAS</span></a></div><div><span data-i18n="thu.role">Research collaboration</span><div data-i18n="thu.org" class="org-links"><a href="https://nlp.csai.tsinghua.edu.cn/" target="_blank" rel="noreferrer">THUNLP</a> &amp; <a href="#qiyuan">QIYUAN Lab</a><span class="full-prefix">, <a href="#qiyuan">Tsinghua<span class="uni-tail"> University</span></a></span></div></div></div><div class="bio-text">
+    <p class="bio-lead" data-i18n="about.research">I study <strong><span class="keep">multimodal reasoning</span></strong> and <strong>unified visual understanding and generation</strong>. I am particularly interested in how models learn these abilities and when they can transfer and combine them to solve unfamiliar tasks. My long-term goal is to build agents that model their environment, anticipate the consequences of their actions, and <span class="keep">plan under uncertainty</span>.</p>
+    <p class="bio-background" data-i18n="about.mentors">I am advised by <strong><span class="keep">Prof. Ye Li</span></strong> at the <a href="#tecsu">Chinese Academy of Sciences</a>. I studied visual reasoning as an intern at <a href="#teleai">TeleAI</a> and now work with <a href="#qiyuan">THUNLP and <span class="keep">QIYUAN Lab</span></a> at Tsinghua on multimodal foundation models and agents for <span class="keep">Earth observation</span>.</p>
+    <p class="bio-highlights" data-i18n="about.intro">I have authored four papers accepted at <a href="#iclr"><span class="keep">ICLR 2027</span></a> and <a href="#eccv"><span class="keep">ECCV 2026</span></a>, including one <strong><span class="keep">first-author paper</span></strong> at each conference. <span class="keep">I received</span> the <a class="honor" href="#honors"><span class="keep">2026 National Scholarship</span> for <span class="keep">Master’s Students</span></a>.</p>
   </div>
+ <div class="touch"><div class="social-links" id="contact" role="group" aria-label="Contact and academic links" data-i18n-aria="contact.links">
+    <a class="social-btn" href="mailto:zhanghuiyao25@mails.ucas.ac.cn" data-type="email">zhanghuiyao25@mails.ucas.ac.cn</a>
+    <a class="social-btn" href="https://scholar.google.com/citations?user=4-_ZxF8AAAAJ" target="_blank" rel="noreferrer" data-i18n="nav.scholar" data-type="scholar">Scholar</a>
+    <a class="social-btn" href="https://github.com/zhang1huiyao" target="_blank" rel="noreferrer" data-type="github">GitHub</a>
+    <button class="social-btn" type="button" popovertarget="wechat-contact" aria-haspopup="dialog" data-i18n="nav.wechat" data-type="wechat">WeChat</button>
 
+  </div>
+  <button type="button" hidden id="overview-link" aria-expanded="false" aria-controls="profile" data-i18n="about.open">Research Overview</button>
+ </div>
+<div class="bio-more"><div id="profile" class="profile-details" role="region" aria-labelledby="overview-heading">
+        <h2 id="overview-heading" tabindex="-1" data-i18n="about.details">Research Overview</h2>
+        <div class="profile-details-body"><p data-i18n="profile.perception"><strong>Visual Perception and Representation Learning</strong>My early work in machine vision focused on object localization and fine-grained segmentation. As the field moved from task-specific models to large-scale visual pretraining, I became interested in what a visual representation should preserve. Changes in pose or position may be irrelevant to object recognition, yet the same changes can determine whether a model infers a spatial relation or edits an image correctly.</p><p data-i18n="profile.reasoning"><strong>Multimodal Reasoning</strong>As models learn to interleave language, images, and tool use, very different reasoning paths can lead to the same answer. This poses a challenge for multimodal post-training. A correct answer alone tells us little about which steps a model should learn to repeat.</p><p class="continuation" data-i18n="profile.learning">I use controlled interventions to distinguish steps that change a prediction from those that improve it. I study how process supervision can help a model decide when to gather more information, reason in language, or transform a visual representation within a fixed inference budget.</p><p data-i18n="profile.unified"><strong>Unified Understanding and Generation</strong>Shared architectures allow a single model to understand and generate images. I study when training on one task improves performance on another. One test is whether a model can combine skills in ways it has never seen during training. To understand how shared representations and training objectives affect this ability, I look for gains that persist when training data and compute are held constant.</p><p class="continuation" data-i18n="profile.interaction">At inference time, a model can generate an image to test a hypothesis or simulate a transformation in latent space. I am interested in how the model decides which possibilities to explore and whether it uses the results to revise its judgment.</p><p data-i18n="profile.agents"><strong>World Models and Interactive Agents</strong>For an agent planning its next move, the question is how the scene would evolve under different actions. I want to understand how agents use world models to compare possible futures, revise their predictions as new observations arrive, and adapt their plans in unfamiliar environments.</p><button type="button" id="overview-close" hidden data-i18n="about.close">Collapse overview</button></div></div></div></section>
   <div class="wechat-popover" id="wechat-contact" popover role="dialog" aria-labelledby="wechat-title">
     <div class="wechat-popover-header">
       <h2 id="wechat-title" data-i18n="contact.wechatTitle">Connect on WeChat</h2>
@@ -77,271 +72,257 @@
     <a class="wechat-full-link" href="assets/contact/wechat-card.png" target="_blank" rel="noreferrer" data-i18n="contact.full">Open full-size QR code ↗</a>
   </div>
 
-  <hr class="unseen-section-divider">
+  
 
   <section id="news">
-    <h2 class="section-title" data-i18n="section.news">News</h2>
-    <div class="news-panel">
+    <div class="news-header"><h2 class="section-title" data-i18n="section.news">News</h2>
+    <button class="news-toggle" id="news-toggle-btn" type="button" aria-expanded="false" aria-controls="news-list" hidden>All news ↓</button>
+    </div><div class="news-panel">
       <ul class="news-list" id="news-list">
-        <li class="news-item"><span class="news-date" data-month="2026-12">12/2026</span><span class="news-content" data-i18n="news.iclr">🎉 <a href="#rivet">RIVET</a> and <a href="#terraweave">TerraWeave</a> were accepted at <strong>ICLR 2027</strong>!</span></li>
-        <li class="news-item"><span class="news-date" data-month="2026-11">11/2026</span><span class="news-content" data-i18n="news.completed">📝 We completed our work on <a href="#selectrelay">SelectRelay</a> and <a href="#geocooker">GeoCooker</a>.</span></li>
-        <li class="news-item"><span class="news-date" data-month="2026-10">10/2026</span><span class="news-content" data-i18n="news.scholarship">🎓 I was awarded the <strong>2026 National Scholarship for Master's Students</strong>!</span></li>
-        <li class="news-item"><span class="news-date" data-month="2026-10">10/2026</span><span class="news-content" data-i18n="news.rivet">🎉 We released <a href="https://arxiv.org/abs/2610.09550" target="_blank" rel="noreferrer">CROSS-Bench and RIVET</a> for candidate-bound visual evidence use.</span></li>
-        <li class="news-item"><span class="news-date" data-month="2026-09">09/2026</span><span class="news-content" data-i18n="news.qiyuan">🔬 I joined <strong>THUNLP &amp; QIYUAN Lab, Tsinghua University</strong> for research collaboration on unified visual understanding and generation.</span></li>
-        <li class="news-item"><span class="news-date" data-month="2026-07">07/2026</span><span class="news-content" data-i18n="news.eccv">🎉 <a href="https://arxiv.org/abs/2603.27250" target="_blank" rel="noreferrer">IP-SAM</a> and <a href="https://arxiv.org/abs/2603.28503" target="_blank" rel="noreferrer">FGOS-Net</a> were accepted to <strong>ECCV 2026</strong>!</span></li>
-        <li class="news-item news-hidden"><span class="news-date" data-month="2026-03">03/2026</span><span class="news-content" data-i18n="news.teleai">🧑‍💻 I joined the <strong>Visual Understanding R&amp;D Center</strong> at <strong>TeleAI's Xingchen AGI Lab</strong> as an intern, focusing on multimodal reasoning and MLLM post-training.</span></li>
-        <li class="news-item news-hidden"><span class="news-date" data-month="2026-03">03/2026</span><span class="news-content" data-i18n="news.fgos">🎉 We released <a href="https://arxiv.org/abs/2603.28503" target="_blank" rel="noreferrer">FGOS-Net</a> for thin-structure SSMs.</span></li>
-        <li class="news-item news-hidden"><span class="news-date" data-month="2026-01">01/2026</span><span class="news-content" data-i18n="news.fluxamba">🎉 We released <a href="https://arxiv.org/abs/2601.17288" target="_blank" rel="noreferrer">Fluxamba</a> for geological lineament segmentation.</span></li>
-        <li class="news-item news-hidden"><span class="news-date" data-month="2025-08">08/2025</span><span class="news-content" data-i18n="news.argus">🎉 We released <a href="https://arxiv.org/abs/2508.18050" target="_blank" rel="noreferrer">ArgusCogito</a>, a multimodal chain-of-thought framework.</span></li>
-        <li class="news-item news-hidden"><span class="news-date" data-month="2024-01">01/2024</span><span class="news-content" data-i18n="news.grape">🍇 <strong>YOLOv8-GP</strong> was published in <strong>Computers and Electronics in Agriculture</strong> (<strong>SCI Q1</strong>).</span></li>
+        <li class="news-item"><time class="news-date" data-month="2026-12" datetime="2026-12">12/2026</time><span class="news-content" data-i18n="news.iclr"><a href="#rivet">RIVET</a> and <a href="#terraweave">TerraWeave</a> were accepted at <strong class="conf"><span class="keep">ICLR 2027</span></strong>.</span></li>
+        <li class="news-item"><time class="news-date" data-month="2026-11" datetime="2026-11">11/2026</time><span class="news-content" data-i18n="news.completed">We completed our work on <a href="#selectrelay">SelectRelay</a> and <a href="#geocooker">GeoCooker</a>.</span></li>
+        <li class="news-item"><time class="news-date" data-month="2026-10" datetime="2026-10">10/2026</time><span class="news-content" data-i18n="news.scholarship">I received the <strong>2026 National Scholarship for Master’s Students</strong>.</span></li>
+        <li class="news-item"><time class="news-date" data-month="2026-09" datetime="2026-09">09/2026</time><span class="news-content" data-i18n="news.rivet">We completed <a href="https://arxiv.org/abs/2610.09550" target="_blank" rel="noreferrer"><span class="keep">CROSS-Bench</span> and RIVET</a>.</span></li>
+        <li class="news-item"><time class="news-date" data-month="2026-09" datetime="2026-09">09/2026</time><span class="news-content" data-i18n="news.qiyuan">I began working with <a href="#qiyuan">THUNLP and <span class="keep">QIYUAN Lab</span></a> at Tsinghua on SenseNova for <span class="keep">remote sensing</span>.</span></li>
+        <li class="news-item"><time class="news-date" data-month="2026-07" datetime="2026-07">07/2026</time><span class="news-content" data-i18n="news.eccv"><a href="https://arxiv.org/abs/2603.27250" target="_blank" rel="noreferrer"><span class="keep">IP-SAM</span></a> and <a href="https://arxiv.org/abs/2603.28503" target="_blank" rel="noreferrer"><span class="keep">FGOS-Net</span></a> were accepted at <strong class="conf"><span class="keep">ECCV 2026</span></strong>.</span></li>
+        <li class="news-item news-hidden" hidden=""><time class="news-date" data-month="2026-03" datetime="2026-03">03/2026</time><span class="news-content" data-i18n="news.teleai">I joined <a href="#teleai">TeleAI’s <span class="keep">Xingchen AGI Lab</span></a> as a research intern in visual reasoning.</span></li>
+        <li class="news-item news-hidden" hidden=""><time class="news-date" data-month="2026-03" datetime="2026-03">03/2026</time><span class="news-content" data-i18n="news.fgos">We released <a href="https://arxiv.org/abs/2603.28503" target="_blank" rel="noreferrer"><span class="keep">FGOS-Net</span></a> for thin-structure segmentation with state space models.</span></li>
+        <li class="news-item news-hidden" hidden=""><time class="news-date" data-month="2026-01" datetime="2026-01">01/2026</time><span class="news-content" data-i18n="news.fluxamba">We released <a href="https://arxiv.org/abs/2601.17288" target="_blank" rel="noreferrer">Fluxamba</a> for geological lineament segmentation.</span></li>
+        <li class="news-item news-hidden" hidden=""><time class="news-date" data-month="2025-08" datetime="2025-08">08/2025</time><span class="news-content" data-i18n="news.argus">We released <a href="https://arxiv.org/abs/2508.18050" target="_blank" rel="noreferrer">ArgusCogito</a>, a multimodal <span class="keep">chain-of-thought</span> framework.</span></li>
+        <li class="news-item news-hidden" hidden=""><time class="news-date" data-month="2024-01" datetime="2024-01">01/2024</time><span class="news-content" data-i18n="news.grape"><strong><span class="keep">YOLOv8-GP</span></strong> was published in <strong>Computers and Electronics in Agriculture</strong> (<strong>SCI Q1</strong>).</span></li>
       </ul>
-      <button class="news-toggle" id="news-toggle-btn" type="button" aria-expanded="false" aria-controls="news-list" hidden>Show more ▾</button>
-    </div>
+      </div>
   </section>
 
-  <hr class="unseen-section-divider">
+  
+
+  <section id="publications" aria-labelledby="research-title">
+    <div class="section-heading">
+      <h2 class="section-title" data-i18n="section.publications" id="research-title">Research</h2>
+      <p class="venue-map" data-i18n="research.count"><span class="unit" tabindex="-1" id="iclr"><b>ICLR 2027</b><span class="count">× 2</span><a href="#rivet">RIVET</a><a href="#terraweave">TerraWeave</a></span><span class="unit" tabindex="-1" id="eccv"><b>ECCV 2026</b><span class="count">× 2</span><a href="#ipsam">IP-SAM</a><a href="#fgos">FGOS-Net</a></span></p>
+      <a class="section-head-link" href="https://scholar.google.com/citations?user=4-_ZxF8AAAAJ" target="_blank" rel="noreferrer" data-i18n="link.scholar">Google Scholar ↗</a>
+    </div>
+
+    
+
+<div class="topic-index" role="navigation" aria-label="Browse research by topic" data-i18n-aria="topics.nav"><a class="topic-link" href="#featured" aria-label="Selected work, 2 papers" data-i18n-aria="topic.aria.featured"><span data-i18n="topic.link.featured" class="topic-long">Selected Work</span><span data-i18n="topic.short.featured" class="topic-short">Selected</span><small>2</small></a><a class="topic-link" href="#agents" aria-label="Multimodal Reasoning and Agents, 3 papers" data-i18n-aria="topic.aria.agents"><span data-i18n="topic.link.agents" class="topic-long">Reasoning &amp; Agents</span><span data-i18n="topic.short.agents" class="topic-short">Reasoning &amp; Agents</span><small>3</small></a><a class="topic-link" href="#perception" aria-label="Visual Perception, 4 papers" data-i18n-aria="topic.aria.perception"><span data-i18n="topic.link.perception" class="topic-long">Visual Perception</span><span data-i18n="topic.short.perception" class="topic-short">Perception</span><small>4</small></a></div><div class="research-group" id="featured" role="group" aria-labelledby="heading-featured"><h3 data-i18n="topic.title.featured" id="heading-featured" class="visually-hidden">Selected Work</h3><ul class="pub-list lead-papers">
+      <li class="pub-item" id="rivet" data-preprint-date="2026-10-07" data-tier="lead" data-name="RIVET" data-status="accepted">
+        <div class="paper-meta"><span class="focus-line" data-i18n="topic.lead.rivet">Multimodal Reasoning</span><b lang="en" translate="no">RIVET</b><div class="pub-venue" data-i18n="venue.rivet"><span class="venue-name"><span class="keep">ICLR 2027</span></span> · <span class="keep">First author</span></div></div>
+          <p class="pub-desc" data-i18n="study.rivet.summary">Higher accuracy can mask a failure to update confidence when visual evidence shifts to favor another answer. RIVET groups cues by candidate answer and controls the size of each update. On 5,600 <span class="keep">CROSS-Bench</span> questions, four frozen backbones gained <b><span class="keep">5.70 percentage points</span></b> in mean accuracy over their baselines without <span class="keep">auxiliary evidence</span>.</p>
+          <div class="feature-title"><h4 class="pub-title" lang="en" translate="no"><a href="https://arxiv.org/abs/2610.09550" target="_blank" rel="noreferrer"><span class="keep">Visual Evidence</span> Under <span class="keep">Cross-Examination</span>: Evaluating <span class="keep">and Controlling</span> <span class="keep">Decision-Level</span> <span class="meaning">Evidence Use</span> in <span class="keep">Vision-Language</span> Models</a></h4>
+          <div class="pub-authors" lang="en" translate="no"><span class="author-name"><span class="self">Huiyao Zhang</span><span>,</span></span> <span class="author-name">Jin Bai<span>,</span></span> <span class="author-name">Zilong Su<span>,</span></span> <span class="author-name">Rui Guo<span>,</span></span> <span class="author-name">Chaofan Qin<span>,</span></span> <span class="author-name">Jinze Lv<span>,</span></span> <span class="author-name">Wenhui Yu<span>,</span></span> <span class="author-name">Hongfei Wang<span>,</span></span> <span class="author-name">Ye Li</span></div>
+          </div><a class="pub-thumb" href="assets/figures/rivet-model.png" target="_blank" rel="noreferrer" aria-label="Open full-size RIVET architecture" data-i18n-aria="figure.rivet.open" aria-haspopup="dialog"><img src="assets/figures/rivet-model-960.webp" alt="RIVET model architecture from Figure 3 of the paper" data-i18n-alt="figure.rivet.alt" loading="lazy" decoding="async" width="1600" height="900" srcset="assets/figures/rivet-model-960.webp 960w, assets/figures/rivet-model-1600.webp 1600w" sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px"></a>
+        <div class="pub-actions"><details class="finding"><summary data-i18n="study.rivet.more">Study details</summary><p class="reading" data-i18n="study.rivet.read"><span class="finding-line"><strong>Accuracy and evidence use.</strong> CROSS-Bench contains 28,000 decision problems. In paired tests we made a cue irrelevant or changed which answer it supported. Normalized effect transfer measures how much of the cue’s influence shifts to that answer. On the 960-case intervention set, unconstrained fusion was more accurate than RIVET (84.58% vs. 83.33%). Yet its normalized effect transfer was lower (0.072 vs. 0.651), measured on each method’s own eligible cases.</span><span class="finding-line"><strong>Matched comparison.</strong> With the same predicted evidence, capacity, and training, the fusion baseline scored <strong>0.512</strong> on 547 cases and RIVET <strong>0.651</strong> on 521. Each method was scored where the original cue helped it (arXiv v2, Table 1b).</span><span class="finding-line"><strong>Shared cases.</strong> On the 489 cases where both benefited, the scores were <strong>0.526</strong> and <strong>0.643</strong> (conference manuscript). The average accuracy gain above uses the full test set and a separate baseline for each backbone (Table 2a).</span></p></details><div class="pub-links"><a class="pub-link" href="https://arxiv.org/pdf/2610.09550" target="_blank" rel="noreferrer" data-i18n="link.paper">Paper</a><a class="pub-link" href="https://arxiv.org/abs/2610.09550" target="_blank" rel="noreferrer">arXiv</a></div>
+          
+        </div></li>
+      <li class="pub-item" id="selectrelay" data-tier="lead" data-name="SelectRelay" data-status="manuscript">
+        <div class="paper-meta"><span class="focus-line" data-i18n="topic.lead.selectrelay">Unified Understanding and Generation</span><b lang="en" translate="no">SelectRelay</b><div class="pub-venue" data-i18n="venue.selectrelay"><span class="venue-name">Manuscript, 2026</span> · <span class="keep">First author</span></div></div>
+          <p class="pub-desc" data-i18n="study.selectrelay.summary">SelectRelay combines object selection rules learned from segmentation masks with editing skills learned from image pairs. It lets an editor apply a new rule across multiple operations without new editing pairs for that rule. On BAGEL, the share of targets for which all four edits succeeded rose from <b><span class="keep">19.6% to 29.7%</span></b>.</p>
+          <div class="feature-title"><h4 class="pub-title" lang="en" translate="no">From Perception to Image Editing: <span class="keep">Learning Reusable</span> Object Selection</h4>
+          <div class="pub-authors" lang="en" translate="no"><span class="author-name"><span class="self">Huiyao Zhang</span><span>,</span></span> <span class="author-name">Jiale Qin<span>,</span></span> <span class="author-name">Jinze Lv<span>,</span></span> <span class="author-name">Jin Bai<span>,</span></span> <span class="author-name">Zixuan Shu<span>,</span></span> <span class="author-name">Junxiang Wang<span>,</span></span> <span class="author-name">Jian Liang<span>,</span></span> <span class="author-name">Rui Guo<span>,</span></span> <span class="author-name">Wenhui Yu<span>,</span></span> <span class="author-name">Zilong Su<span>,</span></span> <span class="author-name">Hongfei Wang<span>,</span></span> <span class="author-name">Ye Li</span></div>
+          </div><a class="pub-thumb" href="assets/figures/selectrelay-overview.png" target="_blank" rel="noreferrer" aria-label="Enlarge SelectRelay Figure 1" data-i18n-aria="figure.selectrelay.open" aria-haspopup="dialog"><img alt="SelectRelay Figure 1. Learning a selection rule from masks, selecting a car in a new scene, and reusing that selection for recoloring and removal." data-i18n-alt="figure.selectrelay.alt" loading="lazy" decoding="async" width="1600" height="900" fetchpriority="low" data-deferred="assets/figures/selectrelay-overview-960.webp" data-candidates="assets/figures/selectrelay-overview-960.webp 960w, assets/figures/selectrelay-overview-1600.webp 1600w" data-sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="><noscript><img src="assets/figures/selectrelay-overview-960.webp" alt="SelectRelay Figure 1. Learning a selection rule from masks, selecting a car in a new scene, and reusing that selection for recoloring and removal." data-i18n-alt="figure.selectrelay.alt" loading="lazy" decoding="async" width="1600" height="900" srcset="assets/figures/selectrelay-overview-960.webp 960w, assets/figures/selectrelay-overview-1600.webp 1600w" sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" fetchpriority="low"></noscript></a>
+        <div class="pub-actions"><details class="finding"><summary data-i18n="study.selectrelay.more">Study details</summary><p class="reading" data-i18n="study.selectrelay.read">Each target is tested independently on recoloring, material replacement, pattern replacement, and removal. Each edit starts from the original image and must preserve unrelated content. With matched initial weights and training data, success per request on BAGEL rose from <span class="keep">64.2% to 70.7%</span>. With 512 additional editing pairs for the new rules, the native editor reached 70.3% per request and succeeded on all four edits for <strong>26.0%</strong> of targets, compared with <strong>29.7%</strong> for SelectRelay without those pairs. On OmniGen2, the proportion of targets passing all four edits rose from <span class="keep">10.1% to 16.8%</span>.</p></details></div></li>
+      </ul>
+  </div><div class="research-group" id="agents" role="group" aria-labelledby="heading-agents"><div class="group-header"><h3 data-i18n="topic.title.agents" id="heading-agents">Multimodal Reasoning &amp; Agents</h3><span data-i18n="group.agents.note" class="group-focus">Tool use, experimental feedback, and policy learning</span></div><ul class="pub-list more-papers"><li class="pub-item" id="terraweave" data-tier="standard" data-name="TerraWeave" data-status="accepted">
+        <div class="paper-meta"><div class="pub-venue" data-i18n="venue.terraweave"><span class="venue-name"><span class="keep">ICLR 2027</span></span> · <span class="keep">Fourth author</span></div></div>
+          <h4 class="pub-title" lang="en" translate="no"><a href="https://openreview.net/forum?id=b70mkDXPZs" target="_blank" rel="noreferrer">TerraWeave: Grounding <span class="keep">Policy-Skill</span> <span class="keep">Co-Evolution</span> through <span class="keep">Verified Execution</span> for Earth Observation Agents</a></h4>
+          <div class="pub-authors" lang="en" translate="no"><span class="author-name">Jin Bai<span>,</span></span> <span class="author-name">Bingxian Wu<span>,</span></span> <span class="author-name">Zhounan Yu<span>,</span></span> <span class="author-name"><span class="self">Huiyao Zhang</span><span>,</span></span> <span class="author-name">Tang Liu<span>,</span></span> <span class="author-name">Zonghao Guo<span>,</span></span> <span class="author-name">Maosong Sun</span></div>
+          <a class="pub-thumb" href="assets/figures/terraweave-model.png" target="_blank" rel="noreferrer" aria-label="Open the full-size TerraWeave figure" data-i18n-aria="figure.terraweave.open" aria-haspopup="dialog"><img alt="TerraWeave links verified execution states to policy learning and skill evaluation" data-i18n-alt="figure.terraweave.alt" loading="lazy" decoding="async" width="1600" height="900" fetchpriority="low" data-deferred="assets/figures/terraweave-model-960.webp" data-candidates="assets/figures/terraweave-model-960.webp 960w, assets/figures/terraweave-model-1600.webp 1600w" data-sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="><noscript><img src="assets/figures/terraweave-model-960.webp" alt="TerraWeave links verified execution states to policy learning and skill evaluation" data-i18n-alt="figure.terraweave.alt" loading="lazy" decoding="async" width="1600" height="900" srcset="assets/figures/terraweave-model-960.webp 960w, assets/figures/terraweave-model-1600.webp 1600w" sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" fetchpriority="low"></noscript></a>
+        <p class="pub-desc" data-i18n="study.terraweave.summary">TerraWeave jointly trains policies and refines reusable skills for Earth observation agents. It credits actions that satisfy verified prerequisites for later steps. On <span class="keep">1,169 OpenEarthAgent tasks</span>, its answer score exceeded ReSkill’s by <b><span class="keep">2.26 percentage points</span></b>.</p><div class="pub-actions"><details class="finding"><summary data-i18n="study.terraweave.more">Results</summary><p class="reading" data-i18n="study.terraweave.read">We estimated the contribution of each skill by freezing the policy and running it from the same execution state with and without the skill. With matched rollout budgets for policy training, TerraWeave scored 50.37% on answer quality and 77.01% on generation tool execution, compared with 48.11% and 74.25% for ReSkill. With the skill bank disabled at inference, the trained policy retained an answer score of 49.19%.</p></details><div class="pub-links"><a class="pub-link" href="https://openreview.net/forum?id=b70mkDXPZs" target="_blank" rel="noreferrer">OpenReview</a></div>
+          
+        </div></li>
+      <li class="pub-item" id="geocooker" data-tier="standard" data-name="GeoCooker" data-status="preprint">
+        <div class="paper-meta"><div class="pub-venue" data-i18n="venue.geocooker"><span class="venue-name">arXiv preprint, 2026</span> · <span class="keep">Fourth author</span></div></div>
+          <h4 class="pub-title" lang="en" translate="no"><a href="https://arxiv.org/abs/2612.23801" target="_blank" rel="noreferrer">GeoCooker: <span class="keep">Gain-Aware</span> <span class="keep">Recipe Search</span> for Remote Sensing <span class="keep">Vision Models</span></a></h4>
+          <div class="pub-authors" lang="en" translate="no"><span class="author-name">Jin Bai<span>,</span></span> <span class="author-name">Bingxian Wu<span>,</span></span> <span class="author-name">Zhounan Yu<span>,</span></span> <span class="author-name"><span class="self">Huiyao Zhang</span><span>,</span></span> <span class="author-name">Yidan Zhang<span>,</span></span> <span class="author-name">Tang Liu<span>,</span></span> <span class="author-name">Maosong Sun<span>,</span></span> <span class="author-name">Zonghao Guo</span></div>
+          <a class="pub-thumb" href="assets/figures/geocooker-model.png" target="_blank" rel="noreferrer" aria-label="Open the full-size GeoCooker figure" data-i18n-aria="figure.geocooker.open" aria-haspopup="dialog"><img alt="GeoCooker uses remote sensing diagnostics and measured gains to guide EO-UCT search" data-i18n-alt="figure.geocooker.alt" loading="lazy" decoding="async" width="1600" height="900" fetchpriority="low" data-deferred="assets/figures/geocooker-model-960.webp" data-candidates="assets/figures/geocooker-model-960.webp 960w, assets/figures/geocooker-model-1600.webp 1600w" data-sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="><noscript><img src="assets/figures/geocooker-model-960.webp" alt="GeoCooker uses remote sensing diagnostics and measured gains to guide EO-UCT search" data-i18n-alt="figure.geocooker.alt" loading="lazy" decoding="async" width="1600" height="900" srcset="assets/figures/geocooker-model-960.webp 960w, assets/figures/geocooker-model-1600.webp 1600w" sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" fetchpriority="low"></noscript></a>
+        <p class="pub-desc" data-i18n="study.geocooker.summary">GeoCooker uses detection errors and measured gains to guide a tree search over model changes. It raised mAP on <span class="keep">DOTA-v2.0</span> by 3.76 percentage points and first exceeded 73% AP on the HRSC2016 development set using <b><span class="keep">79% fewer NPU-hours</span></b> than Greedy LLM.</p><div class="pub-actions"><details class="finding"><summary data-i18n="study.geocooker.more">Results</summary><p class="reading" data-i18n="study.geocooker.read">Starting from <span class="keep">YOLO26n-OBB</span>, GeoCooker proposes model changes based on localization errors and missed detections. Across IoU thresholds from 0.50 to 0.95, mAP on <span class="keep">DOTA-v2.0</span> rose from 38.98% to 42.74% and AP on HRSC2016 from 69.94% to 74.88%. GeoCooker first exceeded 73% development AP in <span class="keep">3.29 NPU-hours</span>, compared with <span class="keep">15.76 NPU-hours</span> for Greedy LLM.</p></details><div class="pub-links"><a class="pub-link" data-i18n="link.paper" href="https://arxiv.org/pdf/2612.23801" target="_blank" rel="noreferrer">Paper</a><a class="pub-link" href="https://arxiv.org/abs/2612.23801" target="_blank" rel="noreferrer">arXiv</a></div>
+          
+        </div></li>
+      <li class="pub-item" data-publication-date="2025-08-25" id="argus" data-tier="standard" data-name="ArgusCogito" data-status="preprint">
+        <div class="paper-meta"><div class="pub-venue" data-i18n="venue.argus"><span class="venue-name">arXiv preprint, 2025</span> · <span class="keep">Co-first author</span></div></div>
+          <h4 class="pub-title" lang="en" translate="no"><a href="https://arxiv.org/abs/2508.18050" target="_blank" rel="noreferrer">ArgusCogito: <span class="keep">Chain-of-Thought</span> for <span class="keep">Cross-Modal</span> Synergy and Omnidirectional Reasoning in Camouflaged Object Segmentation</a></h4>
+          <div class="pub-authors" lang="en" translate="no"><span class="author-name">Jianwen Tan<span>,</span></span> <span class="author-name"><span class="self">Huiyao Zhang</span><span>,</span></span> <span class="author-name">Rui Xiong<span>,</span></span> <span class="author-name">Han Zhou<span>,</span></span> <span class="author-name">Hongfei Wang<span>,</span></span> <span class="author-name">Ye Li</span></div>
+          <a class="pub-thumb" href="assets/figures/arguscogito-model.png" target="_blank" rel="noreferrer" aria-label="Open full-size ArgusCogito architecture" data-i18n-aria="figure.argus.open" aria-haspopup="dialog"><img alt="ArgusCogito reasoning framework" data-i18n-alt="figure.argus.alt" loading="lazy" decoding="async" width="1600" height="900" fetchpriority="low" data-deferred="assets/figures/arguscogito-model-960.webp" data-candidates="assets/figures/arguscogito-model-960.webp 960w, assets/figures/arguscogito-model-1600.webp 1600w" data-sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="><noscript><img src="assets/figures/arguscogito-model-960.webp" alt="ArgusCogito reasoning framework" data-i18n-alt="figure.argus.alt" loading="lazy" decoding="async" width="1600" height="900" srcset="assets/figures/arguscogito-model-960.webp 960w, assets/figures/arguscogito-model-1600.webp 1600w" sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" fetchpriority="low"></noscript></a>
+        <p class="pub-desc" data-i18n="study.argus.summary">ArgusCogito integrates color, depth, and semantic cues to segment camouflaged objects. It refines point prompts iteratively using masks predicted by <span class="keep">SAM 2</span>. In zero-shot evaluation on Kvasir, it achieved an adaptive <span class="keep">Fβ</span> of <b>0.725</b>.</p>
+          <div class="pub-actions"><div class="pub-links"><a class="pub-link" href="https://arxiv.org/pdf/2508.18050" target="_blank" rel="noreferrer" data-i18n="link.paper">Paper</a><a class="pub-link" href="https://zhang1huiyao.github.io/ArgusCogito/" target="_blank" rel="noreferrer" data-i18n="link.projectPage">Project Page</a><a data-i18n="link.code" class="pub-link" href="https://github.com/FlyFlySheep/ArgusCogito" target="_blank" rel="noreferrer">Code</a></div>
+        </div></li>
+      </ul></div><div class="research-group" id="perception" role="group" aria-labelledby="heading-perception"><div class="group-header"><h3 data-i18n="topic.title.perception" id="heading-perception">Visual Perception</h3><span data-i18n="group.perception.note" class="group-focus">Segmentation, geometric structure, and localization</span></div><ul class="pub-list more-papers"><li class="pub-item" data-publication-date="2026-03-28" id="ipsam" data-tier="standard" data-name="IP-SAM" data-status="published">
+        <div class="paper-meta"><div class="pub-venue" data-i18n="venue.ipsam"><span class="venue-name"><span class="keep">ECCV 2026</span></span> · <span class="keep">First author</span></div></div>
+          <h4 class="pub-title" lang="en" translate="no"><a href="https://arxiv.org/abs/2603.27250" target="_blank" rel="noreferrer"><span class="keep">IP-SAM</span>: Rethinking <span class="keep">Prompt-Conditioned</span> Segmentation for <span class="keep">Prompt-Absent</span> Deployment</a></h4>
+          <div class="pub-authors" lang="en" translate="no"><span class="author-name"><span class="self">Huiyao Zhang</span><span>,</span></span> <span class="author-name">Jin Bai<span>,</span></span> <span class="author-name">Rui Guo<span>,</span></span> <span class="author-name">JianWen Tan<span>,</span></span> <span class="author-name">HongFei Wang<span>,</span></span> <span class="author-name">Ye Li</span></div>
+          <a class="pub-thumb" href="assets/figures/ipsam-model.png" target="_blank" rel="noreferrer" aria-label="Open full-size IP-SAM architecture" data-i18n-aria="figure.ipsam.open" aria-haspopup="dialog"><img alt="IP-SAM model architecture" data-i18n-alt="figure.ipsam.alt" loading="lazy" decoding="async" width="1600" height="900" fetchpriority="low" data-deferred="assets/figures/ipsam-model-960.webp" data-candidates="assets/figures/ipsam-model-960.webp 960w, assets/figures/ipsam-model-1600.webp 1600w" data-sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="><noscript><img src="assets/figures/ipsam-model-960.webp" alt="IP-SAM model architecture" data-i18n-alt="figure.ipsam.alt" loading="lazy" decoding="async" width="1600" height="900" srcset="assets/figures/ipsam-model-960.webp 960w, assets/figures/ipsam-model-1600.webp 1600w" sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" fetchpriority="low"></noscript></a>
+        <p class="pub-desc" data-i18n="study.ipsam.summary">IP-SAM enables <span class="keep">SAM 2</span> to segment images without manual prompts. It learns foreground and background prompts from the image while keeping the original prompt encoder frozen. Trained only on <span class="keep">Kvasir-SEG</span>, it achieved a mean Dice score of <b>0.840</b> on <span class="keep">CVC-ClinicDB</span>.</p>
+          <div class="pub-actions"><div class="pub-links"><a class="pub-link" href="https://arxiv.org/pdf/2603.27250" target="_blank" rel="noreferrer" data-i18n="link.paper">Paper</a><a class="pub-link" href="https://arxiv.org/abs/2603.27250" target="_blank" rel="noreferrer">arXiv</a><a data-i18n="link.projectPage" class="pub-link" href="https://zhang1huiyao.github.io/IP-SAM/" target="_blank" rel="noreferrer">Project Page</a><a class="pub-link" href="https://doi.org/10.1007/978-3-032-37553-7_2" target="_blank" rel="noreferrer">DOI</a><a class="pub-link" href="assets/citations/ipsam.bib" download>BibTeX</a></div>
+        </div></li>
+      <li class="pub-item" data-publication-date="2026-03-30" id="fgos" data-tier="early" data-name="FGOS-Net" data-status="published">
+        <div class="paper-meta"><b>FGOS-Net</b><div class="pub-venue" data-i18n="venue.fgos"><span class="venue-name"><span class="keep">ECCV 2026</span></span> · <span class="keep">Second author</span></div></div>
+          <h4 class="pub-title" lang="en" translate="no"><a href="https://arxiv.org/abs/2603.28503" target="_blank" rel="noreferrer">Bridging the Geometry Mismatch: <span class="keep">Frequency-Aware</span> Anisotropic Serialization for <span class="keep">Thin-Structure</span> SSMs</a></h4>
+          <div class="pub-authors" lang="en" translate="no"><span class="author-name">Jin Bai<span>,</span></span> <span class="author-name"><span class="self">Huiyao Zhang</span><span>,</span></span> <span class="author-name">Qi Wen<span>,</span></span> <span class="author-name">Ningyang Li<span>,</span></span> <span class="author-name">Shengyang Li<span>,</span></span> <span class="author-name">Atta ur Rahman<span>,</span></span> <span class="author-name">Xiaolin Tian</span></div>
+          <a class="pub-thumb" href="assets/figures/fgosnet-model.png" target="_blank" rel="noreferrer" aria-label="Open full-size FGOS-Net architecture" data-i18n-aria="figure.fgos.open" aria-haspopup="dialog"><img alt="FGOS-Net model architecture" data-i18n-alt="figure.fgos.alt" loading="lazy" decoding="async" width="1600" height="900" fetchpriority="low" data-deferred="assets/figures/fgosnet-model-960.webp" data-candidates="assets/figures/fgosnet-model-960.webp 960w, assets/figures/fgosnet-model-1600.webp 1600w" data-sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="><noscript><img src="assets/figures/fgosnet-model-960.webp" alt="FGOS-Net model architecture" data-i18n-alt="figure.fgos.alt" loading="lazy" decoding="async" width="1600" height="900" srcset="assets/figures/fgosnet-model-960.webp 960w, assets/figures/fgosnet-model-1600.webp 1600w" sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" fetchpriority="low"></noscript></a>
+        <p class="pub-desc" data-i18n="study.fgos.summary">Row-wise serialization can separate neighboring pixels along thin, curved structures. FGOS-Net adapts the scan direction of a state space model to local geometry in each frequency band. On <span class="keep">Massachusetts Roads</span>, it achieved <b><span class="keep">80.86% clDice</span></b>, <span class="keep">7.46 percentage points</span> above SCSegamba.</p>
+          <div class="pub-actions"><div class="pub-links"><a class="pub-link" href="https://arxiv.org/pdf/2603.28503" target="_blank" rel="noreferrer" data-i18n="link.paper">Paper</a><a class="pub-link" href="https://arxiv.org/abs/2603.28503" target="_blank" rel="noreferrer">arXiv</a><a class="pub-link" href="https://doi.org/10.1007/978-3-032-37369-4_28" target="_blank" rel="noreferrer">DOI</a><a class="pub-link" href="https://github.com/kbaijin/FGOS-Net" target="_blank" rel="noreferrer" data-i18n="link.code">Code</a><a class="pub-link" href="assets/citations/fgos.bib" download>BibTeX</a></div>
+        </div></li>
+      <li class="pub-item" data-publication-date="2026-01-24" id="fluxamba" data-tier="early" data-name="Fluxamba" data-status="preprint">
+        <div class="paper-meta"><div class="pub-venue" data-i18n="venue.fluxamba"><span class="venue-name">arXiv preprint, 2026</span> · <span class="keep">Second author</span></div></div>
+          <h4 class="pub-title" lang="en" translate="no"><a href="https://arxiv.org/abs/2601.17288" target="_blank" rel="noreferrer">Fluxamba: <span class="keep">Topology-Aware</span> Anisotropic <span class="keep">State Space Models</span> for Geological Lineament Segmentation in <span class="keep">Multi-Source</span> Remote Sensing</a></h4>
+          <div class="pub-authors" lang="en" translate="no"><span class="author-name">Jin Bai<span>,</span></span> <span class="author-name"><span class="self">Huiyao Zhang</span><span>,</span></span> <span class="author-name">Qi Wen<span>,</span></span> <span class="author-name">Shengyang Li<span>,</span></span> <span class="author-name">Xiaolin Tian<span>,</span></span> <span class="author-name">Atta ur Rahman</span></div>
+          <a class="pub-thumb" href="assets/figures/fluxamba-model.png" target="_blank" rel="noreferrer" aria-label="Open full-size Fluxamba architecture" data-i18n-aria="figure.fluxamba.open" aria-haspopup="dialog"><img alt="Fluxamba model architecture" data-i18n-alt="figure.fluxamba.alt" loading="lazy" decoding="async" width="1600" height="900" fetchpriority="low" data-deferred="assets/figures/fluxamba-model-960.webp" data-candidates="assets/figures/fluxamba-model-960.webp 960w, assets/figures/fluxamba-model-1600.webp 1600w" data-sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="><noscript><img src="assets/figures/fluxamba-model-960.webp" alt="Fluxamba model architecture" data-i18n-alt="figure.fluxamba.alt" loading="lazy" decoding="async" width="1600" height="900" srcset="assets/figures/fluxamba-model-960.webp 960w, assets/figures/fluxamba-model-1600.webp 1600w" sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" fetchpriority="low"></noscript></a>
+        <p class="pub-desc" data-i18n="study.fluxamba.summary">Fluxamba aggregates features along local orientations to preserve the continuity of faint geological lineaments in lunar and terrestrial imagery. With <span class="keep">3.39 million parameters</span>, it achieved an F1 score of <b>89.22%</b> on <span class="keep">LROC-Lineament</span>.</p>
+          <div class="pub-actions"><div class="pub-links"><a class="pub-link" href="https://arxiv.org/pdf/2601.17288" target="_blank" rel="noreferrer" data-i18n="link.paper">Paper</a><a class="pub-link" href="https://arxiv.org/abs/2601.17288" target="_blank" rel="noreferrer">arXiv</a></div>
+        </div></li>
+      <li class="pub-item" data-publication-date="2024-01-15" id="grape" data-tier="early" data-name="YOLOv8-GP" data-status="published">
+        <div class="paper-meta"><b>YOLOv8-GP</b><div class="pub-venue" data-i18n="venue.grape"><span class="venue-name">Computers and Electronics in Agriculture</span> <span class="venue-info"><span class="meta-separator">· </span><span class="keep">SCI Q1 · 2024</span></span></div></div>
+          <h4 class="pub-title" lang="en" translate="no"><a href="https://doi.org/10.1016/j.compag.2024.108612" target="_blank" rel="noreferrer">Efficient and lightweight grape and <span class="keep">picking point</span> synchronous detection model based on <span class="keep">key point</span> detection</a></h4>
+          <div class="pub-authors" lang="en" translate="no"><span class="author-name">Jiqing Chen<span>,</span></span> <span class="author-name">Aoqiang Ma<span>,</span></span> <span class="author-name">Lixiang Huang<span>,</span></span> <span class="author-name">Hongwei Li<span>,</span></span> <span class="author-name"><span class="self">Huiyao Zhang</span><span>,</span></span> <span class="author-name">Yang Huang<span>,</span></span> <span class="author-name">Tongtong Zhu</span></div>
+          <a class="pub-thumb" href="assets/figures/grape-model.png" target="_blank" rel="noreferrer" aria-label="Open full-size YOLOv8-GP architecture" data-i18n-aria="figure.grape.open" aria-haspopup="dialog"><img alt="YOLOv8-GP grape and picking-point detection architecture" data-i18n-alt="figure.grape.alt" loading="lazy" decoding="async" width="1600" height="900" fetchpriority="low" data-deferred="assets/figures/grape-model-960.webp" data-candidates="assets/figures/grape-model-960.webp 960w, assets/figures/grape-model-1600.webp 1600w" data-sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="><noscript><img src="assets/figures/grape-model-960.webp" alt="YOLOv8-GP grape and picking-point detection architecture" data-i18n-alt="figure.grape.alt" loading="lazy" decoding="async" width="1600" height="900" srcset="assets/figures/grape-model-960.webp 960w, assets/figures/grape-model-1600.webp 1600w" sizes="(max-width: 660px) calc(100vw - 34px), (max-width: 839px) calc(40vw - 23px), (max-width: 1159px) calc(45.65vw - 16px), 514px" fetchpriority="low"></noscript></a>
+        <p class="pub-desc" data-i18n="study.grape.summary">YOLOv8-GP jointly detects grape clusters and localizes cutting points for robotic harvesting in a single forward pass. Relative to <span class="keep">YOLOv8n-Pose</span>, it reduced the parameter count by 47.7% and improved cluster detection AP50 from <b><span class="keep">86.4% to 89.7%</span></b>.</p>
+          <div class="pub-actions"><div class="pub-links"><a class="pub-link" href="https://doi.org/10.1016/j.compag.2024.108612" target="_blank" rel="noreferrer" data-i18n="link.paper">Paper</a><a class="pub-link" href="assets/citations/grape.bib" download>BibTeX</a></div>
+        </div></li>
+    </ul></div></section>
+
+  
+
+  <section id="experience">
+    <h2 class="section-title" data-i18n="section.experience">Research Experience</h2>
+    <ul class="exp-list">
+      <li class="exp-item" id="qiyuan">
+        <div class="exp-period"><time datetime="2026-09">Sep. 2026</time><span>—</span><span data-i18n="date.present">Present</span></div>
+        <img class="exp-logo" src="assets/logos/tsinghua-96.webp" alt="Tsinghua University" data-i18n-alt="image.tsinghua" width="720" height="720" srcset="assets/logos/tsinghua-96.webp 96w, assets/logos/tsinghua-168.webp 168w" sizes="(max-width: 660px) 48px, 60px" decoding="async" loading="lazy" fetchpriority="low">
+        <div class="exp-content">
+          <div class="org" data-i18n="experience.qiyuan">THUNLP &amp; <span class="keep">QIYUAN Lab</span>, Tsinghua University</div>
+          <div class="role" data-i18n="experience.qiyuanRole"><span class="role-main"><strong>Research Collaboration</strong></span><span class="role-extra">Mentored by <span class="keep">Zonghao Guo</span></span></div>
+          <div class="experience-desc"><p data-i18n="experience.qiyuanResearch"><strong>Multimodal models for Earth observation.</strong> At QIYUAN Lab, I study how general-purpose models adapt to geospatial tasks. I contributed to training and evaluating a remote sensing version of <strong>SenseNova</strong> on data our team curated, covering all downstream tasks in the project. We plan to open-source the model. I also compared <span class="keep">SenseNova-Vision</span>, BAGEL, and Cheers on referring segmentation and evaluated how well <span class="keep">SenseNova-Vision</span> transfers across datasets.</p><p data-i18n="experience.qiyuanMethods"><strong>Remote sensing agents.</strong> My work on trajectory distillation focuses on which tool-use demonstrations help agents learn to solve geospatial tasks. I sample execution traces and compare the original imagery, cropped regions, and tool outputs at each step to distinguish recognition errors from incomplete observations and faulty reasoning.</p></div></div>
+      </li>
+      <li class="exp-item" id="teleai">
+        <div class="exp-period"><time datetime="2026-03">Mar. 2026</time><span>—</span><time datetime="2026-09">Sep. 2026</time></div>
+        <img class="exp-logo" src="assets/logos/teleai-96.webp" alt="TeleAI" data-i18n-alt="image.teleai" width="720" height="720" srcset="assets/logos/teleai-96.webp 96w, assets/logos/teleai-168.webp 168w" sizes="(max-width: 660px) 48px, 60px" decoding="async" loading="lazy" fetchpriority="low">
+        <div class="exp-content">
+          <div class="org" data-i18n="experience.teleai"><span class="role-main">TeleAI, China Telecom</span><span class="role-extra"><span class="keep">Xingchen AGI Lab</span></span></div>
+          <div class="role" data-i18n="experience.teleaiRole"><span class="role-main"><strong>Research Intern, Visual Understanding R&amp;D Center</strong></span><span class="role-extra">Mentored by <span class="keep">Chuyi Wang</span></span></div>
+          <div class="experience-desc"><p data-i18n="experience.teleaiResearch">At TeleAI, <span class="keep">I studied</span> visual reasoning and multimodal <span class="keep">post-training</span>. I designed paired counterfactual tests for <span class="keep">CROSS-Bench</span> to measure whether a model ignores irrelevant cues and redirects its confidence when a cue supports a different answer.</p><p data-i18n="experience.teleaiMethods">I developed <a href="#rivet">RIVET</a> and compared it with a fusion baseline under matched training conditions to study the effect of grouping observations by candidate answer. <span class="keep">I evaluated</span> the method across four frozen backbones, including <span class="keep">Qwen2.5-VL</span> and <span class="keep">InternVL3.5</span>.</p></div></div>
+      </li>
+      <li class="exp-item" id="tecsu">
+        <div class="exp-period"><time datetime="2025-09">Sep. 2025</time><span>—</span><span data-i18n="date.present">Present</span></div>
+        <img class="exp-logo" src="assets/logos/tecsu-96.webp" alt="Technology and Engineering Center for Space Utilization" data-i18n-alt="image.tecsu" width="720" height="720" srcset="assets/logos/tecsu-96.webp 96w, assets/logos/tecsu-168.webp 168w" sizes="(max-width: 660px) 48px, 60px" decoding="async" loading="lazy" fetchpriority="low">
+        <div class="exp-content">
+          <div class="org" data-i18n="experience.tecsu">Technology and Engineering Center for Space Utilization, CAS</div>
+          <div class="role" data-i18n="experience.tecsuRole"><span class="role-main"><strong>Graduate Student Researcher</strong></span><span class="role-extra">Supervised by <span class="keep">Prof. Ye Li</span></span></div>
+          <div class="experience-desc"><p data-i18n="experience.tecsuResearch"><strong>Independent research.</strong> I initiated <a href="#selectrelay">SelectRelay</a> to investigate whether object selection rules learned from segmentation could transfer across editing operations. <span class="keep">I designed</span> a shared representation of the target and an attention router that selects source features for each operation. <span class="keep">I adapted</span> BAGEL and OmniGen2 with LoRA, ran controlled experiments, and scaled distributed training and inference to roughly <span class="keep">100 accelerators</span>.</p><p data-i18n="experience.planar"><strong>Visual perception and scientific imaging.</strong> My work on <a href="#ipsam"><span class="keep">IP-SAM</span></a> addressed automatic prompt generation, while <a href="#fgos"><span class="keep">FGOS-Net</span></a> focused on preserving the connectivity of thin structures. For the <span class="keep">Shenzhou-20</span> planarian regeneration experiment, <span class="keep">I developed</span> <strong><span class="keep">Planar-SAM</span></strong> to extract body contours from microscopy images. It combines automatic foreground and background prompts with multiscale boundary refinement to separate the contours from bubbles and ring artifacts, enabling quantitative analysis of changes in body shape.</p></div></div>
+      </li>
+    </ul>
+  </section>
+
+  
 
   <section id="education">
     <h2 class="section-title" data-i18n="section.education">Education</h2>
     <ul class="edu-list">
       <li class="edu-item">
         <div class="edu-years"><time datetime="2025-09">Sep. 2025</time><span>—</span><time datetime="2028-06">Jun. 2028</time></div>
-        <img class="edu-logo" src="assets/logos/normalized/ucas.png" alt="UCAS" data-i18n-alt="image.ucas">
+        <img class="edu-logo" src="assets/logos/ucas-96.webp" alt="UCAS" data-i18n-alt="image.ucas" width="720" height="720" srcset="assets/logos/ucas-96.webp 96w, assets/logos/ucas-168.webp 168w" sizes="(max-width: 660px) 48px, 60px" decoding="async" loading="lazy" fetchpriority="low">
         <div class="edu-content">
           <div class="school" data-i18n="education.ucas">University of Chinese Academy of Sciences (UCAS)</div>
-          <div class="dept" data-i18n="education.masters">M.S. Student in Computer Technology, supervised by Prof. Ye Li</div>
-          <div class="dept" data-i18n="education.scholarship"><strong>National Scholarship for Master's Students, 2026</strong></div>
-          <div class="degree" data-i18n="education.mastersFocus">Research in multimodal reasoning, foundation-model adaptation, and unified visual understanding and generation.</div>
+          <div class="dept" data-i18n="education.masters"><span class="role-main">M.S. in Computer Technology (expected 2028)</span><span class="role-extra">Advised by Prof. Ye Li</span></div>
+          
+          <div class="degree" data-i18n="education.mastersFocus">Graduate research at the <a href="#tecsu">Technology and Engineering Center for Space Utilization</a>, Chinese Academy of Sciences.</div>
         </div>
       </li>
       <li class="edu-item">
         <div class="edu-years"><time datetime="2021-09">Sep. 2021</time><span>—</span><time datetime="2025-06">Jun. 2025</time></div>
-        <img class="edu-logo" src="assets/logos/normalized/gxu.png" alt="Guangxi University" data-i18n-alt="image.gxu">
+        <img class="edu-logo" src="assets/logos/gxu-96.webp" alt="Guangxi University" data-i18n-alt="image.gxu" width="720" height="720" srcset="assets/logos/gxu-96.webp 96w, assets/logos/gxu-168.webp 168w" sizes="(max-width: 660px) 48px, 60px" decoding="async" loading="lazy" fetchpriority="low">
         <div class="edu-content">
           <div class="school" data-i18n="education.gxu">Guangxi University</div>
-          <div class="dept" data-i18n="education.bachelors">B.Eng. in Mechatronic Engineering, supervised by Prof. Jiqing Chen</div>
-          <div class="degree" data-i18n="education.bachelorsFocus">Background in mechatronic systems, computer vision, and robotics.</div>
+          <div class="dept" data-i18n="education.bachelors">B.Eng. in Mechatronic Engineering, supervised by <span class="keep">Prof. Jiqing Chen</span></div>
+          <div class="degree" data-i18n="education.bachelorsFocus">I ranked in the <strong>top 5%</strong> of my major. My undergraduate research in <span class="keep">machine vision</span> combined object detection and keypoint localization for <a href="#grape"><span class="keep">robotic harvesting</span></a>.</div>
         </div>
       </li>
     </ul>
   </section>
 
-  <hr class="unseen-section-divider">
+  
 
-  <section id="experience">
-    <h2 class="section-title" data-i18n="section.experience">Research Experience</h2>
-    <ul class="exp-list">
-      <li class="exp-item">
-        <div class="exp-period"><time datetime="2026-09">Sep. 2026</time><span>—</span><span data-i18n="date.present">Present</span></div>
-        <img class="exp-logo" src="assets/logos/normalized/tsinghua.png" alt="Tsinghua University" data-i18n-alt="image.tsinghua">
-        <div class="exp-content">
-          <div class="org" data-i18n="experience.qiyuan">THUNLP &amp; QIYUAN Lab, Tsinghua University</div>
-          <div class="role" data-i18n="experience.qiyuanRole"><strong>Research Collaboration</strong> · Mentored by Zonghao Guo</div>
-          <div class="experience-desc" data-i18n="experience.qiyuanResearch">Researching object grounding and spatial consistency across visual understanding, referring segmentation, and image editing, using BAGEL as the primary backbone; responsible for architecture design, implementation, training, and evaluation. This work is ongoing.</div>
-        </div>
-      </li>
-      <li class="exp-item">
-        <div class="exp-period"><time datetime="2026-03">Mar. 2026</time><span>—</span><time datetime="2026-09">Sep. 2026</time></div>
-        <img class="exp-logo" src="assets/logos/normalized/teleai.png" alt="TeleAI" data-i18n-alt="image.teleai">
-        <div class="exp-content">
-          <div class="org" data-i18n="experience.teleai">TeleAI, China Telecom · Xingchen AGI Lab</div>
-          <div class="role" data-i18n="experience.teleaiRole"><strong>Intern, Visual Understanding R&amp;D Center</strong> · Mentored by Chuyi Wang</div>
-          <div class="experience-desc" data-i18n="experience.teleaiResearch">Worked on multimodal reasoning and post-training. Developed CROSS-Bench evaluation protocols and RIVET to study whether visual evidence affects the candidate it supports, separating evidence binding from decision strength.</div>
-        </div>
-      </li>
-      <li class="exp-item">
-        <div class="exp-period"><time datetime="2025-09">Sep. 2025</time><span>—</span><span data-i18n="date.present">Present</span></div>
-        <img class="exp-logo" src="assets/logos/normalized/tecsu.png" alt="Technology and Engineering Center for Space Utilization" data-i18n-alt="image.tecsu">
-        <div class="exp-content">
-          <div class="org" data-i18n="experience.tecsu">Technology and Engineering Center for Space Utilization, CAS</div>
-          <div class="role" data-i18n="experience.tecsuRole"><strong>Graduate Student Researcher</strong> · Supervised by Prof. Ye Li</div>
-          <div class="experience-desc" data-i18n="experience.tecsuResearch">Research on prompt-conditioned foundation-model adaptation, cross-modal reasoning, and geometry-aware state-space models for camouflaged, medical, and remote-sensing image segmentation.</div>
-        </div>
-      </li>
-    </ul>
-  </section>
-
-  <hr class="unseen-section-divider">
-
-  <section id="publications">
-    <div class="section-heading">
-      <h2 class="section-title" data-i18n="section.publications">Selected Publications</h2>
-      <a class="section-head-link" href="https://scholar.google.com/citations?user=4-_ZxF8AAAAJ" target="_blank" rel="noreferrer" data-i18n="link.scholar">[My Google Scholar]</a>
-    </div>
-
-    <ul class="pub-list">
-      <!-- Recent acceptances, recent work, then earlier work. -->
-      <li class="pub-item" id="rivet" data-publication-date="2026-10-07">
-        <a class="pub-thumb" href="assets/figures/rivet-model.png?v=20261021" target="_blank" rel="noreferrer" aria-label="Open full-size RIVET architecture (opens in a new tab)" data-i18n-aria="figure.rivet.open"><img src="assets/figures/rivet-model.png?v=20261021" alt="RIVET model architecture from Figure 3 of the paper" data-i18n-alt="figure.rivet.alt" loading="lazy" decoding="async"></a>
-        <div class="pub-body">
-          <h3 class="pub-title" lang="en" translate="no"><a href="https://arxiv.org/abs/2610.09550" target="_blank" rel="noreferrer">Visual Evidence Under Cross-Examination: Evaluating and Controlling Decision-Level Evidence Use in Vision-Language Models</a></h3>
-          <div class="pub-authors" lang="en" translate="no"><span class="self">Huiyao Zhang</span>, Jin Bai, Zilong Su, Rui Guo, Chaofan Qin, Jinze Lv, Wenhui Yu, Hongfei Wang, Ye Li</div>
-          <div class="pub-venue" data-i18n="venue.rivet"><span class="venue-name">ICLR 2027</span> · First author</div>
-          <p class="pub-desc" data-i18n="paper.rivet">A model can read a visual clue correctly and still use it to support the wrong answer. CROSS-Bench tests where that influence goes when the evidence changes. RIVET organizes evidence for each candidate and controls how strongly it affects the decision.</p>
-          <div class="pub-links"><a class="pub-link" href="https://arxiv.org/pdf/2610.09550" target="_blank" rel="noreferrer" data-i18n="link.paper">Paper</a><a class="pub-link" href="https://arxiv.org/abs/2610.09550" target="_blank" rel="noreferrer">arXiv</a></div>
-        </div>
-      </li>
-      <li class="pub-item" id="terraweave">
-        <a class="pub-thumb" href="assets/figures/terraweave-model.png" target="_blank" rel="noreferrer" aria-label="Open the full-size TerraWeave figure in a new tab" data-i18n-aria="figure.terraweave.open"><img src="assets/figures/terraweave-model.png" alt="TerraWeave links verified execution states to policy learning and skill evaluation" data-i18n-alt="figure.terraweave.alt" loading="lazy" decoding="async"></a>
-        <div class="pub-body">
-          <h3 class="pub-title" lang="en" translate="no"><a href="https://openreview.net/forum?id=b70mkDXPZs" target="_blank" rel="noreferrer">TerraWeave: Grounding Policy-Skill Co-Evolution through Verified Execution for Earth Observation Agents</a></h3>
-          <div class="pub-authors" lang="en" translate="no">Jin Bai, Bingxian Wu, Zhounan Yu, <span class="self">Huiyao Zhang</span>, Tang Liu, Zonghao Guo, Maosong Sun</div>
-          <div class="pub-venue" data-i18n="venue.terraweave"><span class="venue-name">ICLR 2027</span> · Fourth author</div>
-          <p class="pub-desc" data-i18n="paper.terraweave">A tool call can succeed while leaving the next step without the data it needs. TerraWeave verifies which prerequisites are met, rewards progress, and tests each reusable skill by replaying the same task state with and without it.</p>
-          <div class="pub-links"><a class="pub-link" href="https://openreview.net/forum?id=b70mkDXPZs" target="_blank" rel="noreferrer">OpenReview</a><a class="pub-link" data-i18n="link.figure" href="assets/figures/terraweave-model.png" target="_blank" rel="noreferrer">Figure</a></div>
-        </div>
-      </li>
-      <li class="pub-item" id="selectrelay">
-        <a class="pub-thumb" href="assets/figures/selectrelay-model.png" target="_blank" rel="noreferrer" aria-label="Open the full-size SelectRelay figure in a new tab" data-i18n-aria="figure.selectrelay.open"><img src="assets/figures/selectrelay-model.png" alt="SelectRelay shares an object address across edits and routes image features for each operation" data-i18n-alt="figure.selectrelay.alt" loading="lazy" decoding="async"></a>
-        <div class="pub-body">
-          <h3 class="pub-title" lang="en" translate="no">From Perception to Image Editing: Learning Reusable Object Selection</h3>
-          <div class="pub-authors" lang="en" translate="no"><span class="self">Huiyao Zhang</span>, Jiale Qin, Jinze Lv, Jin Bai, Zixuan Shu, Junxiang Wang, Jian Liang, Rui Guo, Wenhui Yu, Zilong Su, Hongfei Wang, Ye Li</div>
-          <div class="pub-venue" data-i18n="venue.selectrelay"><span class="venue-name">Manuscript, 2026</span> · First author</div>
-          <p class="pub-desc" data-i18n="paper.selectrelay">Whether the request is to recolor or remove “the car closest to the pole,” the editor must find the same car. SelectRelay learns selection rules from referring masks and reuses them across edits without new editing pairs for each rule.</p>
-          <div class="pub-links"><a class="pub-link" data-i18n="link.figure" href="assets/figures/selectrelay-model.png" target="_blank" rel="noreferrer">Figure</a></div>
-        </div>
-      </li>
-      <li class="pub-item" id="geocooker">
-        <a class="pub-thumb" href="assets/figures/geocooker-model.png" target="_blank" rel="noreferrer" aria-label="Open the full-size GeoCooker figure in a new tab" data-i18n-aria="figure.geocooker.open"><img src="assets/figures/geocooker-model.png" alt="GeoCooker uses remote sensing diagnostics and measured gains to guide EO-UCT search" data-i18n-alt="figure.geocooker.alt" loading="lazy" decoding="async"></a>
-        <div class="pub-body">
-          <h3 class="pub-title" lang="en" translate="no"><a href="https://arxiv.org/abs/2612.23801" target="_blank" rel="noreferrer">GeoCooker: Gain-Aware Recipe Search for Remote Sensing Vision Models</a></h3>
-          <div class="pub-authors" lang="en" translate="no">Jin Bai, Bingxian Wu, Zhounan Yu, <span class="self">Huiyao Zhang</span>, Yidan Zhang, Tang Liu, Maosong Sun, Zonghao Guo</div>
-          <div class="pub-venue" data-i18n="venue.geocooker"><span class="venue-name">arXiv preprint, 2026</span> · Fourth author</div>
-          <p class="pub-desc" data-i18n="paper.geocooker">Which change to a remote sensing model is worth the next training run? GeoCooker diagnoses errors such as poor localization of small objects, proposes targeted changes, and uses measured gains to guide a tree search over model variants.</p>
-          <div class="pub-links"><a class="pub-link" data-i18n="link.paper" href="https://arxiv.org/pdf/2612.23801" target="_blank" rel="noreferrer">Paper</a><a class="pub-link" href="https://arxiv.org/abs/2612.23801" target="_blank" rel="noreferrer">arXiv</a></div>
-        </div>
-      </li>
-      <li class="pub-item" data-publication-date="2026-03-30">
-        <a class="pub-thumb" href="assets/figures/fgosnet-model.png" target="_blank" rel="noreferrer" aria-label="Open full-size FGOS-Net architecture (opens in a new tab)" data-i18n-aria="figure.fgos.open"><img src="assets/figures/fgosnet-model.png" alt="FGOS-Net model architecture" data-i18n-alt="figure.fgos.alt" loading="lazy" decoding="async"></a>
-        <div class="pub-body">
-          <h3 class="pub-title" lang="en" translate="no"><a href="https://arxiv.org/abs/2603.28503" target="_blank" rel="noreferrer">Bridging the Geometry Mismatch: Frequency-Aware Anisotropic Serialization for Thin-Structure SSMs</a></h3>
-          <div class="pub-authors" lang="en" translate="no">Jin Bai, <span class="self">Huiyao Zhang</span>, Qi Wen, Ningyang Li, Shengyang Li, Atta ur Rahman, Xiaolin Tian</div>
-          <div class="pub-venue" data-i18n="venue.fgos"><span class="venue-name">ECCV 2026</span> · Second author</div>
-          <p class="pub-desc" data-i18n="paper.fgos">Raster-style SSM scans propagate across rather than along thin structures. FGOS-Net couples frequency–geometry disentanglement with geometry-conditioned scanning to preserve directional continuity.</p>
-          <div class="pub-links"><a class="pub-link" href="https://arxiv.org/pdf/2603.28503" target="_blank" rel="noreferrer" data-i18n="link.paper">Paper</a><a class="pub-link" href="https://arxiv.org/abs/2603.28503" target="_blank" rel="noreferrer">arXiv</a></div>
-        </div>
-      </li>
-      <li class="pub-item" data-publication-date="2026-03-28">
-        <a class="pub-thumb" href="assets/figures/ipsam-model.png" target="_blank" rel="noreferrer" aria-label="Open full-size IP-SAM architecture (opens in a new tab)" data-i18n-aria="figure.ipsam.open"><img src="assets/figures/ipsam-model.png" alt="IP-SAM model architecture" data-i18n-alt="figure.ipsam.alt" loading="lazy" decoding="async"></a>
-        <div class="pub-body">
-          <h3 class="pub-title" lang="en" translate="no"><a href="https://arxiv.org/abs/2603.27250" target="_blank" rel="noreferrer">IP-SAM: Rethinking Prompt-Conditioned Segmentation for Prompt-Absent Deployment</a></h3>
-          <div class="pub-authors" lang="en" translate="no"><span class="self">Huiyao Zhang</span>, Jin Bai, Rui Guo, JianWen Tan, HongFei Wang, Ye Li</div>
-          <div class="pub-venue" data-i18n="venue.ipsam"><span class="venue-name">ECCV 2026</span> · First author</div>
-          <p class="pub-desc" data-i18n="paper.ipsam">IP-SAM restores SAM2's native prompt-conditioned decoding without user prompts, using intrinsic prompt generation and background gating; evaluations span camouflaged objects, salient objects, and medical polyps.</p>
-          <div class="pub-links"><a class="pub-link" href="https://arxiv.org/pdf/2603.27250" target="_blank" rel="noreferrer" data-i18n="link.paper">Paper</a><a class="pub-link" href="https://arxiv.org/abs/2603.27250" target="_blank" rel="noreferrer">arXiv</a></div>
-        </div>
-      </li>
-      <li class="pub-item" data-publication-date="2026-01-24">
-        <a class="pub-thumb" href="assets/figures/fluxamba-model.png" target="_blank" rel="noreferrer" aria-label="Open full-size Fluxamba architecture (opens in a new tab)" data-i18n-aria="figure.fluxamba.open"><img src="assets/figures/fluxamba-model.png" alt="Fluxamba model architecture" data-i18n-alt="figure.fluxamba.alt" loading="lazy" decoding="async"></a>
-        <div class="pub-body">
-          <h3 class="pub-title" lang="en" translate="no"><a href="https://arxiv.org/abs/2601.17288" target="_blank" rel="noreferrer">Fluxamba: Topology-Aware Anisotropic State Space Models for Geological Lineament Segmentation in Multi-Source Remote Sensing</a></h3>
-          <div class="pub-authors" lang="en" translate="no">Jin Bai, <span class="self">Huiyao Zhang</span>, Qi Wen, Shengyang Li, Xiaolin Tian, Atta ur Rahman</div>
-          <div class="pub-venue" data-i18n="venue.fluxamba"><span class="venue-name">arXiv preprint, 2026</span> · Second author · Under review</div>
-          <p class="pub-desc" data-i18n="paper.fluxamba">Rigid SSM scans fragment curved geological structures. Fluxamba uses topology-aware feature rectification and direction-sensitive context aggregation to preserve faint lineaments across planetary and terrestrial remote-sensing imagery.</p>
-          <div class="pub-links"><a class="pub-link" href="https://arxiv.org/pdf/2601.17288" target="_blank" rel="noreferrer" data-i18n="link.paper">Paper</a><a class="pub-link" href="https://arxiv.org/abs/2601.17288" target="_blank" rel="noreferrer">arXiv</a></div>
-        </div>
-      </li>
-      <li class="pub-item" data-publication-date="2025-08-25">
-        <a class="pub-thumb" href="assets/figures/arguscogito-model.png" target="_blank" rel="noreferrer" aria-label="Open full-size ArgusCogito architecture (opens in a new tab)" data-i18n-aria="figure.argus.open"><img src="assets/figures/arguscogito-model.png" alt="ArgusCogito reasoning framework" data-i18n-alt="figure.argus.alt" loading="lazy" decoding="async"></a>
-        <div class="pub-body">
-          <h3 class="pub-title" lang="en" translate="no"><a href="https://arxiv.org/abs/2508.18050" target="_blank" rel="noreferrer">ArgusCogito: Chain-of-Thought for Cross-Modal Synergy and Omnidirectional Reasoning in Camouflaged Object Segmentation</a></h3>
-          <div class="pub-authors" lang="en" translate="no">Jianwen Tan, <span class="self">Huiyao Zhang</span>, Rui Xiong, Han Zhou, Hongfei Wang, Ye Li</div>
-          <div class="pub-venue" data-i18n="venue.argus"><span class="venue-name">arXiv preprint, 2025</span> · Co-first author · Under review</div>
-          <p class="pub-desc" data-i18n="paper.argus">ArgusCogito addresses target–background ambiguity through zero-shot cross-modal reasoning: scene-level conjecture, focused localization, and iterative mask refinement, evaluated on camouflaged-object and medical segmentation.</p>
-          <div class="pub-links"><a class="pub-link" href="https://arxiv.org/pdf/2508.18050" target="_blank" rel="noreferrer" data-i18n="link.paper">Paper</a><a class="pub-link" href="https://zhang1huiyao.github.io/ArgusCogito/" target="_blank" rel="noreferrer" data-i18n="link.projectPage">Project Page</a></div>
-        </div>
-      </li>
-      <li class="pub-item" data-publication-date="2024-01-15">
-        <a class="pub-thumb" href="assets/figures/grape-model.png" target="_blank" rel="noreferrer" aria-label="Open full-size YOLOv8-GP architecture (opens in a new tab)" data-i18n-aria="figure.grape.open"><img src="assets/figures/grape-model.png" alt="YOLOv8-GP grape and picking-point detection architecture" data-i18n-alt="figure.grape.alt" loading="lazy" decoding="async"></a>
-        <div class="pub-body">
-          <h3 class="pub-title" lang="en" translate="no"><a href="https://doi.org/10.1016/j.compag.2024.108612" target="_blank" rel="noreferrer">Efficient and lightweight grape and picking point synchronous detection model based on key point detection</a></h3>
-          <div class="pub-authors" lang="en" translate="no">Jiqing Chen, Aoqiang Ma, Lixiang Huang, Hongwei Li, <span class="self">Huiyao Zhang</span>, Yang Huang, Tongtong Zhu</div>
-          <div class="pub-venue" data-i18n="venue.grape"><span class="venue-name">Computers and Electronics in Agriculture</span> · SCI Q1 · 2024</div>
-          <p class="pub-desc" data-i18n="paper.grape">Multi-step fruit detection and picking-point localization complicate robotic harvesting. YOLOv8-GP jointly predicts grape clusters and picking points in a lightweight keypoint-detection network.</p>
-          <div class="pub-links"><a class="pub-link" href="https://doi.org/10.1016/j.compag.2024.108612" target="_blank" rel="noreferrer" data-i18n="link.paper">Paper</a></div>
-        </div>
-      </li>
-    </ul>
-  </section>
-
-  <hr class="unseen-section-divider">
-
+  <section id="honors" aria-labelledby="awards-title"><h2 data-i18n="section.honors" id="awards-title" class="section-title">Selected Honors &amp; Awards</h2><div class="awards"><div><h3 data-i18n="awards.scholarships">Scholarships &amp; Distinctions</h3><ul><li><span class="yr">2026</span><span data-i18n="awards.scholarships0">National Scholarship for Master’s Students</span></li><li><span class="yr">2025–26</span><span data-i18n="awards.scholarships1">Merit Student, UCAS</span></li><li><span class="yr">2025</span><span data-i18n="awards.scholarships2">Outstanding Graduate, Guangxi University</span></li><li><span class="yr">2024</span><span data-i18n="awards.scholarships3">Guangxi Government Scholarship</span></li><li><span class="yr">2023</span><span data-i18n="awards.scholarships4">National Encouragement Scholarship</span></li></ul></div><div><h3 data-i18n="awards.teams">Paper &amp; Team Awards</h3><ul><li><span class="yr">2026</span><span data-i18n="awards.teams0">IPICE Best Paper Award · MouseAgent <small>(third author)</small></span></li><li><span class="yr">2024</span><span data-i18n="awards.teams1">iGEM · Bronze Medal <small>(student team lead)</small></span></li><li><span class="yr">2023–24</span><span data-i18n="awards.teams2">China International College Students’ Innovation Competition · Two national bronze awards</span></li><li><span class="yr">2023</span><span data-i18n="awards.teams3">Challenge Cup · National Silver Award</span></li><li><span class="yr">2023</span><span data-i18n="awards.teams4">National Energy Conservation and Emission Reduction Competition · Third Prize</span></li></ul></div></div><div class="meeting" id="activities"><h3 data-i18n="event.caption">Conference Presentation</h3><div data-i18n="event.poster" class="meeting-label"><b>ECCV 2026</b> · Malmö, Sweden · September 2026</div><p data-i18n="event.text">As first author, I presented <a href="#ipsam"><span class="keep">IP-SAM</span></a> at the main conference poster session. I discussed the design, experimental results, and limitations of automatic prompting with fellow researchers.</p></div></section>
   <section id="miscellaneous" class="personal-section" aria-labelledby="life-title">
     <h2 class="section-title" id="life-title" data-i18n="section.life">Beyond Research</h2>
     <div class="personal-prose">
-      <p data-i18n="life.tea">I really enjoy time to myself. Whether I am at my desk or at home, a pot of tea is often all I need to settle into something I enjoy for a long while. Sometimes that means studying, writing code, or thinking through my current research; other times, reading, watching a film, or catching a few episodes of anime. When a story really resonates with me, its characters and events tend to stay with me long after it ends.</p>
-      <p data-i18n="life.running">I also love being active, especially running. In the evenings, I put on my headphones and run to music, feeling the breeze on my face as my breathing and footsteps find their rhythm. I love that feeling, and have always enjoyed the running scenes in <em>Run with the Wind</em>. Beyond running, I play basketball, badminton, table tennis, and football, and occasionally shoot pool with friends.</p>
-      <p data-i18n="life.weekends">On weekends, I like going for walks with friends, without necessarily having a destination in mind. The Summer Palace is a favorite, especially on a clear day: a walk by the lake, a little sunshine, and a few photos of whatever catches my eye. Walking and talking with friends makes for the kind of unhurried afternoon I really enjoy.</p>
-      <p data-i18n="life.games">Gaming is another part of my life. I take <em>Honor of Kings</em> fairly seriously and reach over 50 stars every season; I also enjoy <em>Counter-Strike 2</em> and <em>Wuthering Waves</em>. Sometimes I play quietly on my own; other times, I team up with friends and get absorbed in a few matches.</p>
-      <p data-i18n="life.balance">This is the kind of everyday life I enjoy: quiet time on my own to do what I love, and, when I head out, the breeze, the sunshine, and friends.</p>
+      <p data-i18n="life.tea">I can happily spend an afternoon with a pot of tea and a problem I haven’t solved yet. Sometimes I end up writing code, sometimes reading a book or watching a few episodes of anime. The best stories tend to stay with me long after the credits roll.</p>
+      <p data-i18n="life.running">I like running in the evening, with music in my headphones and the wind on my face. There’s a moment when my breathing settles into the rhythm of my footsteps. It reminds me of the running scenes in <em>Run with the Wind</em>. I also play basketball, badminton, table tennis and football, and occasionally shoot pool with friends.</p>
+      <p data-i18n="life.weekends">On sunny weekends, I often walk around the Summer Palace with friends, stopping by the lake to take photos. We also play <em>Honor of Kings</em> online. I take it seriously enough to pass 50 stars each season. I enjoy <em>Counter-Strike 2</em> and <em>Wuthering Waves</em> too.</p>
+      
+      
     </div>
     <!-- Personal photographs can follow these notes when they are provided. -->
   </section>
 
-  <hr class="unseen-section-divider">
+  
 
   <section id="inspiration" class="personal-section" aria-labelledby="inspiration-title">
     <h2 class="section-title" id="inspiration-title" data-i18n="section.hero">My Hero · Lionel Messi</h2>
     <div class="personal-prose inspiration-intro">
-      <p data-i18n="hero.admiration">Lionel Messi has always been someone I deeply admire. I love his imagination on the pitch and his enduring dedication to football. His goals and achievements are extraordinary, but what I admire just as much is the person I see beyond the game: someone who cares about those around him, takes responsibility, and carries himself with kindness and warmth.</p>
-      <p data-i18n="hero.barcelona">I was fortunate enough to visit Barcelona and explore FC Barcelona's stadium and museum. Seeing the shirts, trophies, and moments I had known for so long through photographs and matches was a special experience. Standing there, surrounded by those memories and achievements, made the stories I had followed feel much closer. It is a visit I will always treasure.</p>
-      <p data-i18n="hero.research">I hope to pursue excellence in my own field, just as he has in his. For me, that field is research. I want to stay curious, explore new ideas, and have the courage to take on difficult problems. Beyond publishing papers, I hope to do research that is genuinely creative, meaningful, and worth the effort it takes.</p>
-      <p data-i18n="hero.aspiration">And beyond what I might achieve, I also care about the kind of person I become. I hope to remain kind and responsible, to treat the people around me well, and to be someone others can trust and feel comfortable around.</p>
-    </div>
-    <div class="messi-gallery">
+      <p data-i18n="hero.admiration">What I love about watching Lionel Messi is his imagination. Even after years of following his games, I still find myself surprised by the pass he sees or the space he finds. I admire the responsibility he takes for his team and the warmth he shows the people around him.</p>
+      <p data-i18n="hero.barcelona">In Barcelona, I visited FC Barcelona’s stadium and museum. Standing in front of the shirts and trophies, I kept remembering matches I had watched from far away. It felt strange and wonderful to be so close to objects I had known for years only through a screen.</p>
+      <p data-i18n="hero.research">In my own work, I hope to keep that sense of curiosity and the patience to stay with a difficult problem. I also hope to be someone my colleagues and friends can count on.</p>
+      
+    </div><div class="messi-gallery">
       <figure class="messi-photo">
-        <a href="assets/inspiration/messi-beginnings-full.webp" target="_blank" rel="noreferrer" aria-label="View full photo: Beginnings (opens in a new tab)" data-i18n-aria="photo.beginnings.open">
-          <img src="assets/inspiration/messi-beginnings.webp" width="640" height="965" alt="A young Lionel Messi celebrating on Ronaldinho's back" data-i18n-alt="photo.beginnings.alt" loading="lazy" decoding="async" style="object-position: 50% 28%">
-        </a>
-      </figure>
-      <figure class="messi-photo">
-        <a href="assets/inspiration/messi-lights-full.webp" target="_blank" rel="noreferrer" aria-label="View full photo: Under the lights (opens in a new tab)" data-i18n-aria="photo.lights.open">
-          <img src="assets/inspiration/messi-lights.webp" width="640" height="400" alt="Lionel Messi on a floodlit pitch, with the stands behind him" data-i18n-alt="photo.lights.alt" loading="lazy" decoding="async">
+        <a href="assets/photos/messi-beginnings-full.webp" target="_blank" rel="noreferrer" aria-label="View full photo: Beginnings (opens in a new tab)" data-i18n-aria="photo.beginnings.open">
+          <img src="assets/photos/messi-beginnings-400.webp" width="1194" height="1800" alt="A young Lionel Messi celebrating on Ronaldinho's back" data-i18n-alt="photo.beginnings.alt" loading="lazy" decoding="async" style="object-position: 50% 28%" srcset="assets/photos/messi-beginnings-400.webp 400w, assets/photos/messi-beginnings-720.webp 720w" sizes="(max-width: 660px) 48vw, (max-width: 1000px) 32vw, 312px" fetchpriority="low">
         </a>
       </figure>
       <figure class="messi-photo">
-        <a href="assets/inspiration/messi-long-road-full.webp" target="_blank" rel="noreferrer" aria-label="View full photo: The long road (opens in a new tab)" data-i18n-aria="photo.road.open">
-          <img src="assets/inspiration/messi-long-road.webp" width="640" height="427" alt="Lionel Messi walking past the World Cup trophy" data-i18n-alt="photo.road.alt" loading="lazy" decoding="async" style="object-position: 52% 50%">
+        <a href="assets/photos/messi-lights-full.webp" target="_blank" rel="noreferrer" aria-label="View full photo: Under the lights (opens in a new tab)" data-i18n-aria="photo.lights.open">
+          <img src="assets/photos/messi-lights-400.webp" width="1800" height="1125" alt="Lionel Messi on a floodlit pitch, with the stands behind him" data-i18n-alt="photo.lights.alt" loading="lazy" decoding="async" srcset="assets/photos/messi-lights-400.webp 400w, assets/photos/messi-lights-720.webp 720w" sizes="(max-width: 660px) 48vw, (max-width: 1000px) 32vw, 312px" fetchpriority="low">
         </a>
       </figure>
       <figure class="messi-photo">
-        <a href="assets/inspiration/messi-together-full.webp" target="_blank" rel="noreferrer" aria-label="View full photo: Better together (opens in a new tab)" data-i18n-aria="photo.together.open">
-          <img src="assets/inspiration/messi-together.webp" width="640" height="482" alt="Luis Suárez, Neymar, and Lionel Messi celebrating together" data-i18n-alt="photo.together.alt" loading="lazy" decoding="async">
+        <a href="assets/photos/messi-long-road-full.webp" target="_blank" rel="noreferrer" aria-label="View full photo: The long road (opens in a new tab)" data-i18n-aria="photo.road.open">
+          <img src="assets/photos/messi-long-road-400.webp" width="1800" height="1200" alt="Lionel Messi walking past the World Cup trophy" data-i18n-alt="photo.road.alt" loading="lazy" decoding="async" style="object-position: 52% 50%" srcset="assets/photos/messi-long-road-400.webp 400w, assets/photos/messi-long-road-720.webp 720w" sizes="(max-width: 660px) 48vw, (max-width: 1000px) 32vw, 312px" fetchpriority="low">
         </a>
       </figure>
       <figure class="messi-photo">
-        <a href="assets/inspiration/messi-ten-jersey.png" target="_blank" rel="noreferrer" aria-label="View full photo: The number 10 (opens in a new tab)" data-i18n-aria="photo.ten.open">
-          <img src="assets/inspiration/messi-ten-jersey.png" width="1200" height="675" alt="Lionel Messi holding up his number 10 Barcelona shirt" data-i18n-alt="photo.ten.alt" loading="lazy" decoding="async">
+        <a href="assets/photos/messi-together-full.webp" target="_blank" rel="noreferrer" aria-label="View full photo: Better together (opens in a new tab)" data-i18n-aria="photo.together.open">
+          <img src="assets/photos/messi-together-400.webp" width="1800" height="1357" alt="Luis Suárez, Neymar, and Lionel Messi celebrating together" data-i18n-alt="photo.together.alt" loading="lazy" decoding="async" srcset="assets/photos/messi-together-400.webp 400w, assets/photos/messi-together-720.webp 720w" sizes="(max-width: 660px) 48vw, (max-width: 1000px) 32vw, 312px" fetchpriority="low">
         </a>
       </figure>
       <figure class="messi-photo">
-        <a href="assets/inspiration/messi-joy-full.webp" target="_blank" rel="noreferrer" aria-label="View full photo: Still the same joy (opens in a new tab)" data-i18n-aria="photo.joy.open">
-          <img src="assets/inspiration/messi-joy.webp" width="640" height="683" alt="Lionel Messi smiling in an Argentina training shirt" data-i18n-alt="photo.joy.alt" loading="lazy" decoding="async" style="object-position: 50% 24%">
+        <a href="assets/photos/messi-ten-jersey-full.webp" target="_blank" rel="noreferrer" aria-label="View full photo: The number 10 (opens in a new tab)" data-i18n-aria="photo.ten.open">
+          <img src="assets/photos/messi-ten-jersey-400.webp" width="1200" height="675" alt="Lionel Messi holding up his number 10 Barcelona shirt" data-i18n-alt="photo.ten.alt" loading="lazy" decoding="async" srcset="assets/photos/messi-ten-jersey-400.webp 400w, assets/photos/messi-ten-jersey-720.webp 720w" sizes="(max-width: 660px) 48vw, (max-width: 1000px) 32vw, 312px" fetchpriority="low">
         </a>
       </figure>
-      <figure class="messi-photo personal-photo">
-        <a href="assets/inspiration/huiyao-barcelona-crest-full.webp" target="_blank" rel="noreferrer" aria-label="View full photo: Huiyao at the FC Barcelona crest (opens in a new tab)" data-i18n-aria="photo.crest.open">
-          <img src="assets/inspiration/huiyao-barcelona-crest.webp" width="640" height="853" alt="Huiyao standing beside a large FC Barcelona crest" data-i18n-alt="photo.crest.alt" loading="lazy" decoding="async" style="object-position: 50% 95%">
+      <figure class="messi-photo">
+        <a href="assets/photos/messi-joy-full.webp" target="_blank" rel="noreferrer" aria-label="View full photo: Still the same joy (opens in a new tab)" data-i18n-aria="photo.joy.open">
+          <img src="assets/photos/messi-joy-400.webp" width="1067" height="1139" alt="Lionel Messi smiling in an Argentina training shirt" data-i18n-alt="photo.joy.alt" loading="lazy" decoding="async" style="object-position: 50% 24%" srcset="assets/photos/messi-joy-400.webp 400w, assets/photos/messi-joy-720.webp 720w" sizes="(max-width: 660px) 48vw, (max-width: 1000px) 32vw, 312px" fetchpriority="low">
         </a>
       </figure>
-      <figure class="messi-photo personal-photo">
-        <a href="assets/inspiration/huiyao-messi-exhibition-full.webp" target="_blank" rel="noreferrer" aria-label="View full photo: Huiyao at the Messi exhibition (opens in a new tab)" data-i18n-aria="photo.exhibition.open">
-          <img src="assets/inspiration/huiyao-messi-exhibition.webp" width="640" height="480" alt="Huiyao looking at Messi's trophies and shirt beside a large photograph of Messi" data-i18n-alt="photo.exhibition.alt" loading="lazy" decoding="async">
+      
+      
+      
+    <figure class="messi-photo personal-photo">
+        <a href="assets/photos/huiyao-barcelona-crest-full.webp" target="_blank" rel="noreferrer" aria-label="View full photo: Huiyao at the FC Barcelona crest (opens in a new tab)" data-i18n-aria="photo.crest.open">
+          <img src="assets/photos/huiyao-barcelona-crest-400.webp" width="1350" height="1800" alt="Huiyao standing beside a large FC Barcelona crest" data-i18n-alt="photo.crest.alt" loading="lazy" decoding="async" style="object-position: 50% 95%" srcset="assets/photos/huiyao-barcelona-crest-400.webp 400w, assets/photos/huiyao-barcelona-crest-720.webp 720w" sizes="(max-width: 660px) 48vw, (max-width: 1000px) 32vw, 312px" fetchpriority="low">
         </a>
       </figure>
-      <figure class="messi-photo personal-photo">
-        <a href="assets/inspiration/huiyao-trophy-hall-full.webp" target="_blank" rel="noreferrer" aria-label="View full photo: Huiyao in the trophy hall (opens in a new tab)" data-i18n-aria="photo.trophies.open">
-          <img src="assets/inspiration/huiyao-trophy-hall.webp" width="640" height="853" alt="Huiyao standing between trophy displays in the FC Barcelona exhibition" data-i18n-alt="photo.trophies.alt" loading="lazy" decoding="async" style="object-position: 50% 85%">
+<figure class="messi-photo personal-photo">
+        <a href="assets/photos/huiyao-messi-exhibition-full.webp" target="_blank" rel="noreferrer" aria-label="View full photo: Huiyao at the Messi exhibition (opens in a new tab)" data-i18n-aria="photo.exhibition.open">
+          <img src="assets/photos/huiyao-messi-exhibition-400.webp" width="1800" height="1350" alt="Huiyao looking at Messi's trophies and shirt beside a large photograph of Messi" data-i18n-alt="photo.exhibition.alt" loading="lazy" decoding="async" srcset="assets/photos/huiyao-messi-exhibition-400.webp 400w, assets/photos/huiyao-messi-exhibition-720.webp 720w" sizes="(max-width: 660px) 48vw, (max-width: 1000px) 32vw, 312px" fetchpriority="low">
         </a>
       </figure>
-    </div>
+<figure class="messi-photo personal-photo">
+        <a href="assets/photos/huiyao-trophy-hall-full.webp" target="_blank" rel="noreferrer" aria-label="View full photo: Huiyao in the trophy hall (opens in a new tab)" data-i18n-aria="photo.trophies.open">
+          <img src="assets/photos/huiyao-trophy-hall-400.webp" width="1350" height="1800" alt="Huiyao standing between trophy displays in the FC Barcelona exhibition" data-i18n-alt="photo.trophies.alt" loading="lazy" decoding="async" style="object-position: 50% 85%" srcset="assets/photos/huiyao-trophy-hall-400.webp 400w, assets/photos/huiyao-trophy-hall-720.webp 720w" sizes="(max-width: 660px) 48vw, (max-width: 1000px) 32vw, 312px" fetchpriority="low">
+        </a>
+      </figure></div>
   </section>
 
-  <footer class="site-footer">
-    <p data-i18n="footer">© Huiyao Zhang &nbsp;·&nbsp; Last updated Dec. 2026 &nbsp;·&nbsp; <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noreferrer">Anonymous analytics</a></p>
+  <footer class="site-footer"><a href="#top"><span data-i18n="jump.top">Back to top ↑</span></a>
+    <p data-i18n="footer"><span>© Huiyao Zhang</span><span>Updated Dec. 2026</span><a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noreferrer">Anonymous analytics</a></p>
   </footer>
 </div>
 
 <p class="visually-hidden" id="language-status" role="status" aria-live="polite"></p>
-</body>
-</html>
+<dialog id="paper-zoom" aria-labelledby="figure-caption">
+  <header><strong id="figure-caption"></strong><button type="button" class="magnify" data-i18n="fig.zoom" aria-pressed="false">Zoom</button><button type="button" class="dismiss" data-i18n="fig.close">Close</button><a class="original" target="_blank" rel="noreferrer" data-i18n="fig.source">Full size ↗</a></header>
+  <div class="image-area" tabindex="0"><img alt="" decoding="async"></div>
+</dialog>
+</body></html>
