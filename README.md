@@ -48,13 +48,13 @@ For research details, experience, and life beyond the lab, visit my **[English h
     我的研究主要关注<b>多模态推理</b>与<b>统一视觉理解和生成</b>。我感兴趣的是模型如何利用视觉证据作出有依据的判断，以及如何在理解、分割和图像编辑等任务中建立准确、一致的对象对应关系。
   </p>
   <p>
-    <b>RIVET（第一作者）</b>与 <b>TerraWeave（第四作者）</b>获 <b>ICLR 2027</b> 录用。<b>IP-SAM（第一作者）</b>与 <b>FGOS-Net（第二作者）</b>均被 <b>ECCV 2026</b> 录用；获<b>2026 年硕士研究生国家奖学金</b>。<b>SelectRelay</b> 与 <b>GeoCooker</b> 已投稿至 CVPR 2027。
+    <b>RIVET（第一作者）</b>与 <b>TerraWeave（第四作者）</b>获 <b>ICLR 2027</b> 录用。<b>IP-SAM（第一作者）</b>与 <b>FGOS-Net（第二作者）</b>均被 <b>ECCV 2026</b> 录用；获<b>2026 年硕士研究生国家奖学金</b>。我们完成了 <b>SelectRelay</b> 和 <b>GeoCooker</b> 两项研究。
   </p>
 </details>
 
 ## 📑 Selected Publications
 
-> Recent acceptances, submissions, and earlier work. Research summaries and figures are available on the [homepage](https://zhang1huiyao.github.io/zhanghuiyao/#publications).
+> Recent and earlier work. Research summaries and figures are available on the [homepage](https://zhang1huiyao.github.io/zhanghuiyao/#publications).
 
 - **Visual Evidence Under Cross-Examination: Evaluating and Controlling Decision-Level Evidence Use in Vision-Language Models**<br>
   ICLR 2027 · **First author**<br>
@@ -65,11 +65,11 @@ For research details, experience, and life beyond the lab, visit my **[English h
   [[OpenReview](https://openreview.net/forum?id=b70mkDXPZs)] [[Figure](assets/figures/terraweave-model.png)]
 
 - **From Perception to Image Editing: Learning Reusable Object Selection**<br>
-  Submitted to CVPR 2027 · First author<br>
+  Manuscript, 2026 · First author<br>
   [[Figure](assets/figures/selectrelay-model.png)]
 
 - **GeoCooker: Gain-Aware Recipe Search for Remote Sensing Vision Models**<br>
-  Submitted to CVPR 2027 · Fourth author<br>
+  arXiv preprint, 2026 · Fourth author<br>
   [[Paper](https://arxiv.org/pdf/2612.23801)] [[arXiv](https://arxiv.org/abs/2612.23801)]
 
 - **Bridging the Geometry Mismatch: Frequency-Aware Anisotropic Serialization for Thin-Structure SSMs**<br>
