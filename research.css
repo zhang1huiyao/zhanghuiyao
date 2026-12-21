@@ -446,3 +446,12 @@
 @media(min-width:661px){
  .profile-details-body p {text-wrap:balance}
 }
+
+/* The portrait already contains the final lighting. Keep the two approved crops. */
+#about .bio-avatar img,#about .bio-avatar:hover img {
+  transform:scale(1.10);
+  transform-origin:50% 70%;
+}
+@media(max-width:759px) {
+  #about .bio-avatar img,#about .bio-avatar:hover img {transform-origin:50% 41%}
+}
