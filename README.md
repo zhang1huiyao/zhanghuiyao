@@ -1,119 +1,59 @@
-<h1 align="center">
-  Hi, I'm <a href="https://zhang1huiyao.github.io/zhanghuiyao/">Huiyao Zhang (张晖耀)</a> 👋
-</h1>
-
+<h1 align="center"><a href="https://zhang1huiyao.github.io/zhanghuiyao/">Huiyao Zhang · 张晖耀</a></h1>
+<p align="center"><b>Multimodal Reasoning &nbsp;·&nbsp; Unified Visual Understanding and Generation</b></p>
 <p align="center">
-  <img alt="GitHub stars" src="https://img.shields.io/github/stars/zhang1huiyao?style=flat-square">
-  <img alt="GitHub followers" src="https://img.shields.io/github/followers/zhang1huiyao?style=flat-square">
+  <a href="https://zhang1huiyao.github.io/zhanghuiyao/?lang=en"><b>English homepage</b></a> &nbsp;·&nbsp;
+  <a href="https://zhang1huiyao.github.io/zhanghuiyao/zh.html"><b>中文主页</b></a> &nbsp;·&nbsp;
+  <a href="https://scholar.google.com/citations?user=4-_ZxF8AAAAJ">Google Scholar</a> &nbsp;·&nbsp;
+  <a href="https://github.com/zhang1huiyao">GitHub profile</a>
 </p>
 
-<p align="center">
-  Master's Student at UCAS<br>
-  Multimodal Reasoning · Unified Visual Understanding &amp; Generation
-</p>
+<a href="https://zhang1huiyao.github.io/zhanghuiyao/"><img src="./assets/share-en.jpg" width="100%" alt="Huiyao Zhang, University of Chinese Academy of Sciences. Visit the academic homepage."></a>
 
-<p align="center">
-  <img src="./assets/logos/normalized/ucas.png" height="82" alt="University of Chinese Academy of Sciences">&emsp;&emsp;
-  <img src="./assets/logos/normalized/tsinghua.png" height="82" alt="Tsinghua University">&emsp;&emsp;
-  <img src="./assets/logos/normalized/teleai.png" height="82" alt="TeleAI">
-</p>
+I study how multimodal models acquire, transfer, and combine skills. I ask **which reasoning steps improve a decision** and **when learning to understand images helps a model generate or edit them**.
 
-<p align="center">
-  <a href="https://zhang1huiyao.github.io/zhanghuiyao/?lang=en"><b>Homepage</b></a> ·
-  <a href="https://zhang1huiyao.github.io/zhanghuiyao/?lang=zh"><b>中文主页</b></a> ·
-  <a href="https://scholar.google.com/citations?user=4-_ZxF8AAAAJ"><b>Google Scholar</b></a> ·
-  <a href="mailto:zhanghuiyao25@mails.ucas.ac.cn"><b>Email</b></a> ·
-  <a href="#contact"><b>WeChat</b></a>
-</p>
+I’m a master’s student at **UCAS**, advised by **Prof. Ye Li** at the Chinese Academy of Sciences. My research spans visual reasoning at [TeleAI](https://zhang1huiyao.github.io/zhanghuiyao/#teleai), independent work on unified models at [CAS](https://zhang1huiyao.github.io/zhanghuiyao/#tecsu), and research on Earth observation models and agents with [THUNLP and QIYUAN Lab at Tsinghua](https://zhang1huiyao.github.io/zhanghuiyao/#qiyuan).
 
-I am **Huiyao Zhang (张晖耀)**, a Master's student in Computer Technology at **UCAS**, conducting research at the **Technology and Engineering Center for Space Utilization, Chinese Academy of Sciences**, advised by **Ye Li**. Since **September 2026**, I have been collaborating with **THUNLP & QIYUAN Lab, Tsinghua University**, mentored by **Zonghao Guo**. Previously, I interned in the **Visual Understanding R&D Center** at **TeleAI's Xingchen AGI Lab** (**March–September 2026**), mentored by **Chuyi Wang**.
-
-My research focuses on **multimodal reasoning** and **unified visual understanding and generation**. I am interested in how models use visual evidence to make well-supported decisions, and how they maintain consistent object grounding across understanding, segmentation, and image editing.
-
-For research details, experience, and life beyond the lab, visit my **[English homepage](https://zhang1huiyao.github.io/zhanghuiyao/?lang=en)** or **[中文主页](https://zhang1huiyao.github.io/zhanghuiyao/?lang=zh)**.
-
-## 🔬 Research Highlights
-
-- **ICLR 2027** · **RIVET (first author)** and **TerraWeave (fourth author)** were accepted.
-- **ECCV 2026:** two accepted papers — **IP-SAM (first author)** and **FGOS-Net (second author)**.
-- **2026 National Scholarship for Master's Students.**
+[Research overview](https://zhang1huiyao.github.io/zhanghuiyao/#profile) · [Experience](https://zhang1huiyao.github.io/zhanghuiyao/#experience) · [Honors](https://zhang1huiyao.github.io/zhanghuiyao/#honors) · [Beyond research](https://zhang1huiyao.github.io/zhanghuiyao/#miscellaneous)
 
 <details>
-  <summary><b>中文介绍 · Chinese Profile</b></summary>
+<summary><b>中文介绍与主页导航</b></summary>
 
-  <p>
-    你好，我是<b>张晖耀</b>，目前在<b>中国科学院大学</b>攻读计算机技术硕士，在中国科学院空间应用工程与技术中心开展研究，由<b>李叶老师</b>指导。自 <b>2026 年 9 月</b>起，我与<b>清华大学 THUNLP 与启元实验室</b>开展<b>科研合作</b>，由<b>郭宗昊老师</b>指导；此前于 <b>2026 年 3 月至 9 月</b>在<b>中国电信 TeleAI · 星辰通用人工智能实验室</b>担任<b>视觉理解研发中心实习生</b>，由<b>王楚轶老师</b>指导。
-  </p>
-  <p>
-    我的研究主要关注<b>多模态推理</b>与<b>统一视觉理解和生成</b>。我感兴趣的是模型如何利用视觉证据作出有依据的判断，以及如何在理解、分割和图像编辑等任务中建立准确、一致的对象对应关系。
-  </p>
-  <p>
-    <b>RIVET（第一作者）</b>与 <b>TerraWeave（第四作者）</b>获 <b>ICLR 2027</b> 录用。<b>IP-SAM（第一作者）</b>与 <b>FGOS-Net（第二作者）</b>均被 <b>ECCV 2026</b> 录用；获<b>2026 年硕士研究生国家奖学金</b>。我们完成了 <b>SelectRelay</b> 和 <b>GeoCooker</b> 两项研究。
-  </p>
+我是张晖耀，中国科学院大学硕士研究生，在中科院空间应用中心师从李叶老师。我的研究聚焦于**多模态推理**和**视觉理解与生成的统一建模**。我关注模型在何种条件下能组合不同任务中学到的能力，以及如何通过实验区分影响预测的步骤和真正改善判断的步骤。
+
+我曾在中国电信 TeleAI 研究视觉推理与多模态后训练，在中科院自主开展了 SelectRelay 研究。目前与清华大学 THUNLP 及启元实验室合作，参与遥感版 SenseNova 的训练与评测，并在智能体组研究轨迹蒸馏。
+
+我的论文获 ICLR 2027 和 ECCV 2026 各录用两篇，其中 RIVET 与 IP-SAM 为第一作者工作。我曾获 2026 年硕士研究生国家奖学金，并获评中国科学院大学优秀学生。
+
+[研究概述](https://zhang1huiyao.github.io/zhanghuiyao/zh.html#profile) · [研究成果](https://zhang1huiyao.github.io/zhanghuiyao/zh.html#publications) · [科研经历](https://zhang1huiyao.github.io/zhanghuiyao/zh.html#experience) · [荣誉与奖励](https://zhang1huiyao.github.io/zhanghuiyao/zh.html#honors)
+
 </details>
 
-## 📑 Selected Publications
+## 🔬 Selected work
 
-> Recent and earlier work. Research summaries and figures are available on the [homepage](https://zhang1huiyao.github.io/zhanghuiyao/#publications).
+| [RIVET · ICLR 2027](https://arxiv.org/abs/2610.09550) | [SelectRelay · Manuscript](https://zhang1huiyao.github.io/zhanghuiyao/#selectrelay) |
+| :--- | :--- |
+| [![RIVET groups visual evidence by candidate answer](./assets/figures/rivet-model-960.webp)](./assets/figures/rivet-model.png) | [![SelectRelay Figure 1 shows how object selection transfers from segmentation to editing](./assets/figures/selectrelay-overview-960.webp)](./assets/figures/selectrelay-overview.png) |
+| **Multimodal reasoning** · First author | **Unified understanding and generation** · First author |
+| Higher accuracy can hide errors in how a model uses visual cues. On 5,600 CROSS-Bench questions, RIVET improved mean accuracy by **5.70 percentage points** across four frozen backbones versus their baselines without auxiliary evidence. | An editor can reuse selection rules learned from segmentation without new editing pairs for each rule. On BAGEL, the share of targets for which all four edits succeeded rose from **19.6% to 29.7%**. |
+| [Paper](https://arxiv.org/pdf/2610.09550) · [Experiments](https://zhang1huiyao.github.io/zhanghuiyao/#rivet-results) | [Figure 1](./assets/figures/selectrelay-overview.png) · [Experiments](https://zhang1huiyao.github.io/zhanghuiyao/#selectrelay-results) |
 
-- **Visual Evidence Under Cross-Examination: Evaluating and Controlling Decision-Level Evidence Use in Vision-Language Models**<br>
-  ICLR 2027 · **First author**<br>
-  [[Paper](https://arxiv.org/pdf/2610.09550)] [[arXiv](https://arxiv.org/abs/2610.09550)]
+## 📑 Papers and resources
 
-- **TerraWeave: Grounding Policy-Skill Co-Evolution through Verified Execution for Earth Observation Agents**<br>
-  ICLR 2027 · Fourth author<br>
-  [[OpenReview](https://openreview.net/forum?id=b70mkDXPZs)] [[Figure](assets/figures/terraweave-model.png)]
+### Multimodal reasoning and agents
 
-- **From Perception to Image Editing: Learning Reusable Object Selection**<br>
-  Manuscript, 2026 · First author<br>
-  [[Figure](assets/figures/selectrelay-model.png)]
+- **ICLR 2027** · [TerraWeave](https://openreview.net/forum?id=b70mkDXPZs) · Learning policies and reusable skills from verified tool use in Earth observation. [Experiments](https://zhang1huiyao.github.io/zhanghuiyao/#terraweave-results)
+- **arXiv 2026** · [GeoCooker](https://arxiv.org/abs/2612.23801) · Searching for training recipes using measured performance gains. [Experiments](https://zhang1huiyao.github.io/zhanghuiyao/#geocooker-results)
+- **arXiv 2025** · [ArgusCogito](https://arxiv.org/abs/2508.18050) · Cross-modal reasoning for camouflaged object segmentation. [Project](https://zhang1huiyao.github.io/ArgusCogito/) · [Code](https://github.com/FlyFlySheep/ArgusCogito)
 
-- **GeoCooker: Gain-Aware Recipe Search for Remote Sensing Vision Models**<br>
-  arXiv preprint, 2026 · Fourth author<br>
-  [[Paper](https://arxiv.org/pdf/2612.23801)] [[arXiv](https://arxiv.org/abs/2612.23801)]
+### Visual perception
 
-- **Bridging the Geometry Mismatch: Frequency-Aware Anisotropic Serialization for Thin-Structure SSMs**<br>
-  ECCV 2026 · **Second author**<br>
-  [[Paper](https://arxiv.org/pdf/2603.28503)] [[arXiv](https://arxiv.org/abs/2603.28503)]
+- **ECCV 2026** · [IP-SAM](https://doi.org/10.1007/978-3-032-37553-7_2) · Automatic segmentation without external prompts. [Project](https://zhang1huiyao.github.io/IP-SAM/) · [PDF](https://arxiv.org/pdf/2603.27250) · [BibTeX](./assets/citations/ipsam.bib)
+- **ECCV 2026** · [FGOS-Net](https://doi.org/10.1007/978-3-032-37369-4_28) · Geometry-aware scans for thin structures. [Code](https://github.com/kbaijin/FGOS-Net) · [PDF](https://arxiv.org/pdf/2603.28503) · [BibTeX](./assets/citations/fgos.bib)
+- **arXiv 2026** · [Fluxamba](https://arxiv.org/abs/2601.17288) · Topology-aware segmentation of geological lineaments in remote sensing imagery.
+- **Computers and Electronics in Agriculture, 2024** · [YOLOv8-GP](https://doi.org/10.1016/j.compag.2024.108612) · Joint detection of grape clusters and picking points for robotic harvesting. [BibTeX](./assets/citations/grape.bib)
 
-- **IP-SAM: Rethinking Prompt-Conditioned Segmentation for Prompt-Absent Deployment**<br>
-  ECCV 2026 · **First author**<br>
-  [[Paper](https://arxiv.org/pdf/2603.27250)] [[arXiv](https://arxiv.org/abs/2603.27250)]
+## About this repository
 
-- **Fluxamba: Topology-Aware Anisotropic State Space Models for Geological Lineament Segmentation in Multi-Source Remote Sensing**<br>
-  arXiv preprint, 2026 · **Second author**<br>
-  [[Paper](https://arxiv.org/pdf/2601.17288)] [[arXiv](https://arxiv.org/abs/2601.17288)]
+This repository hosts my bilingual academic website on GitHub Pages. Open [index.html](./index.html) for the English source or [zh.html](./zh.html) for Chinese. The [figures](./assets/figures) and [citations](./assets/citations) are available separately.
 
-- **ArgusCogito: Chain-of-Thought for Cross-Modal Synergy and Omnidirectional Reasoning in Camouflaged Object Segmentation**<br>
-  arXiv preprint, 2025 · **Co-first author**<br>
-  [[Paper](https://arxiv.org/pdf/2508.18050)] [[Project Page](https://zhang1huiyao.github.io/ArgusCogito/)]
-
-- **Efficient and lightweight grape and picking point synchronous detection model based on key point detection**<br>
-  Computers and Electronics in Agriculture · SCI Q1 · 2024 · **Coauthor**<br>
-  [[Paper](https://doi.org/10.1016/j.compag.2024.108612)]
-
-## Contact
-
-I am happy to connect over research, ideas, or shared interests. Email me at **[zhanghuiyao25@mails.ucas.ac.cn](mailto:zhanghuiyao25@mails.ucas.ac.cn)**, or add me on WeChat below.
-
-<details>
-  <summary><b>WeChat / 微信</b></summary>
-
-  <p align="center">
-    <a href="https://zhang1huiyao.github.io/zhanghuiyao/assets/contact/wechat-card.png">
-      <img src="https://zhang1huiyao.github.io/zhanghuiyao/assets/contact/wechat-card.png" width="240" alt="Huiyao Zhang's WeChat contact card">
-    </a>
-  </p>
-  <p>
-    Scan to add me on WeChat; please include a brief introduction.<br>
-    扫码添加微信，欢迎简单介绍一下自己。
-  </p>
-</details>
-
----
-
-<p align="center">
-  <a href="https://zhang1huiyao.github.io/zhanghuiyao/?lang=en">English Homepage</a> ·
-  <a href="https://zhang1huiyao.github.io/zhanghuiyao/?lang=zh">中文学术主页</a> ·
-  <a href="https://scholar.google.com/citations?user=4-_ZxF8AAAAJ">Google Scholar</a>
-</p>
+For research discussions, contact me by [email](mailto:zhanghuiyao25@mails.ucas.ac.cn) or [WeChat](./assets/contact/wechat-card.png).
