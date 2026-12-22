@@ -30,12 +30,32 @@ I’m a master’s student at **UCAS**, advised by **Prof. Ye Li** at the Chines
 
 ## 🔬 Selected work
 
-| [RIVET · ICLR 2027](https://arxiv.org/abs/2610.09550) | [SelectRelay · Manuscript](https://zhang1huiyao.github.io/zhanghuiyao/#selectrelay) |
-| :--- | :--- |
-| [![RIVET groups visual evidence by candidate answer](./assets/figures/rivet-model-960.webp)](./assets/figures/rivet-model.png) | [![SelectRelay Figure 1 shows how object selection transfers from segmentation to editing](./assets/figures/selectrelay-overview-960.webp)](./assets/figures/selectrelay-overview.png) |
-| **Multimodal reasoning** · First author | **Unified understanding and generation** · First author |
-| Higher accuracy can hide errors in how a model uses visual cues. On 5,600 CROSS-Bench questions, RIVET improved mean accuracy by **5.70 percentage points** across four frozen backbones versus their baselines without auxiliary evidence. | An editor can reuse selection rules learned from segmentation without new editing pairs for each rule. On BAGEL, the share of targets for which all four edits succeeded rose from **19.6% to 29.7%**. |
-| [Paper](https://arxiv.org/pdf/2610.09550) · [Experiments](https://zhang1huiyao.github.io/zhanghuiyao/#rivet-results) | [Figure 1](./assets/figures/selectrelay-overview.png) · [Experiments](https://zhang1huiyao.github.io/zhanghuiyao/#selectrelay-results) |
+<table>
+  <thead>
+    <tr>
+      <th width="50%" align="left"><a href="https://arxiv.org/abs/2610.09550">RIVET</a> · ICLR 2027</th>
+      <th width="50%" align="left"><a href="https://zhang1huiyao.github.io/zhanghuiyao/#selectrelay">SelectRelay</a> · Manuscript</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="50%"><a href="./assets/figures/rivet-model.png"><img width="100%" src="./assets/figures/rivet-model-960.webp" alt="RIVET groups visual evidence by candidate answer"></a></td>
+      <td width="50%"><a href="./assets/figures/selectrelay-overview.png"><img width="100%" src="./assets/figures/selectrelay-overview-960.webp" alt="SelectRelay Figure 1 shows how object selection transfers from segmentation to editing"></a></td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top"><b>Multimodal reasoning</b><br>First author</td>
+      <td width="50%" valign="top"><b>Unified understanding and generation</b><br>First author</td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">Higher accuracy can hide errors in how a model uses visual cues. On 5,600 CROSS-Bench questions, RIVET raised mean accuracy by <b>5.70 percentage points</b> across four frozen backbones compared with their baselines without auxiliary evidence.</td>
+      <td width="50%" valign="top">An editor can reuse selection rules learned from segmentation without new editing pairs for each rule. On BAGEL, the share of targets for which all four edits succeeded rose from <b>19.6% to 29.7%</b>.</td>
+    </tr>
+    <tr>
+      <td width="50%"><a href="https://arxiv.org/pdf/2610.09550">Paper</a> · <a href="https://zhang1huiyao.github.io/zhanghuiyao/#rivet-results">Experiments</a></td>
+      <td width="50%"><a href="./assets/figures/selectrelay-overview.png">Figure 1</a> · <a href="https://zhang1huiyao.github.io/zhanghuiyao/#selectrelay-results">Experiments</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 📑 Papers and resources
 
